@@ -34,6 +34,6 @@ Other types for slack, etc. will be added as they get supported.
               ]
             }
 
-This should support a carousel of multiple facebook-generics like this:
+This should support a carousel of multiple facebook-generics like below, as described in the above link and at https://developers.facebook.com/docs/messenger-platform/reference/template/generic:
 
 ![](https://scontent-lax3-1.xx.fbcdn.net/v/t39.2178-6/13178095_790767981060697_1148772092_n.png?_nc_cat=0&oh=f08329793ce2d55a59dbe3069b538d8c&oe=5B2AFAF6)
