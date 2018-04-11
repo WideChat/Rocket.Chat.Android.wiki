@@ -4,7 +4,6 @@ Below is an example of a facebook-messenger-like rich message payload received b
 
 Other types for slack, etc. will be added as they get supported.
 
-          "payload": {
             "richMessage": {
               "type": "facebook-generic",
               "elements": [
@@ -34,4 +33,3 @@ Other types for slack, etc. will be added as they get supported.
                 }
               ]
             }
-          },
