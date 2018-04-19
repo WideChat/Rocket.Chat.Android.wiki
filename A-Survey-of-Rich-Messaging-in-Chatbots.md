@@ -30,6 +30,8 @@ So far we've seen four types of actions that occur on click of buttons:
 
 Menu choices below the composer box.
 
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_below_composer_menu.png]][[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]][[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_below_composer_menu.png]][[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
+
 ### Integrated Webviews
 
 https://developers.facebook.com/docs/messenger-platform/webview
