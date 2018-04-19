@@ -47,5 +47,5 @@ Facebook quick reply and Rocket.chat command words (https://github.com/PropertyU
 
 These are clickable words with more styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
 
-
+https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview.png
 
