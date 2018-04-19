@@ -28,7 +28,9 @@ So far we've seen four types of actions that occur on click of buttons:
 
 ### Menu Above/Below Composer
 
-Menu choices above or below the composer box. In Kik and Messenger the menu is below the composer:
+Menu choices above or below the composer box. 
+
+In Kik and Messenger the menu is below the composer (Note: Metagon doesn't exist for Messenger so has a different menu than the others in the screenshot. But all Messenger ones follow this same pattern - a couple menu items and then "More" to others):
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_below_composer_menu.png]] 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
