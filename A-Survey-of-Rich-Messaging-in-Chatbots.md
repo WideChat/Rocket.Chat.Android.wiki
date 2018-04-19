@@ -36,7 +36,7 @@ https://developers.facebook.com/docs/messenger-platform/webview
 
 The pages displayed in FB messenger webviews can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
 
- !image-2018-04-13-14-45-59-900.png|thumbnail! 
+
 
 This makes the possibilities for rich message somewhat limitless.
 
