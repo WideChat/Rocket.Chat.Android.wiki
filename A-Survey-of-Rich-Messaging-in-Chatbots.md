@@ -1,4 +1,4 @@
-
+A survey of rich message types across popular chat platforms to get a sense of what is implemented and how they overlap. This also gives a name for each category or type of rich message piece -- quick replies versus attachments with buttons, etc. -- with screenshots to aid in deciding what should be added to Rocket.chat.
 
 
 
