@@ -36,7 +36,15 @@ https://developers.facebook.com/docs/messenger-platform/webview
 
 The pages displayed in FB messenger webviews can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
 
-
-
 This makes the possibilities for rich message somewhat limitless.
+
+### Clickable Words (Buttonized Words?)
+
+Facebook quick reply and Rocket.chat command words (https://github.com/PropertyUX/rocketchat-commandwords) are examples of this. But the idea is just a buttonized word that sends a message into the chat window when clicked.
+
+### Buttons
+
+These are clickable words with more styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
+
+
 
