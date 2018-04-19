@@ -16,3 +16,27 @@ This is an image with a button or buttons associated with it and when the button
 ### Carousel of Attachments
 
 An array of attachments can be displayed left to right -- Facebook recommends using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in.
+
+### Rich Message Actions
+
+So far we've seen four types of actions that occur on click of buttons:
+
+1. send a message into the chat window
+2. send a message back to the bot but do not display it in the chat window
+3. open up a new web page via a url
+4. a configurably sizable webview in front of the chat window
+
+### Menu Below Composer
+
+Menu choices below the composer box.
+
+### Integrated Webviews
+
+https://developers.facebook.com/docs/messenger-platform/webview
+
+The pages displayed in FB messenger webviews can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
+
+ !image-2018-04-13-14-45-59-900.png|thumbnail! 
+
+This makes the possibilities for rich message somewhat limitless.
+
