@@ -33,7 +33,7 @@ Menu choices above or below the composer box. In Kik and Messenger the menu is b
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_below_composer_menu.png]] 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
 
-In Slack and Telegram is appears above the composer:
+In Slack and Telegram the menu appears above the composer:
 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_below_composer_menu.png]] 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
