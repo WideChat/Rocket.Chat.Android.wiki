@@ -36,6 +36,7 @@ https://developers.facebook.com/docs/messenger-platform/webview
 
 The pages displayed in FB messenger webviews can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
 
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview.png]]
 
 This makes the possibilities for rich message somewhat limitless.
 
@@ -47,5 +48,5 @@ Facebook quick reply and Rocket.chat command words (https://github.com/PropertyU
 
 These are clickable words with more styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
 
-https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview.png
+
 
