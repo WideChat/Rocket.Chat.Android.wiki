@@ -80,4 +80,4 @@ Whereas Slack has all messages in the conversation left-aligned:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_ui_alignment_cropped.png]]
 
-
+_General Note on Slack: this link from last year noting what Slack is lacking in bot support still seems to be accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, quick reply buttons._
