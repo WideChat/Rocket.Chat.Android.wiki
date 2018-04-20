@@ -9,13 +9,13 @@ This is the simplest form of "rich message". It has no "buttons" that allow a us
 <May want to comment on the orientation of multiple attachments.>
 
 
-## Attachments With Buttons
+## Attachments Including Buttons
 
 This is an image with a button or buttons associated with it and when the button is clicked again it sends a message into the chat window or opens a url.
 
-## Carousel of Attachments
+## Carousel
 
-An array of attachments can be displayed left to right -- Facebook recommends using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in (https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic). Messenger supports up to ten templates/cards/attachments in a carousel.
+An array of attachments/cards can be displayed left to right -- Facebook recommends using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in (https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic). Messenger supports up to ten templates/cards/attachments in a carousel.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
