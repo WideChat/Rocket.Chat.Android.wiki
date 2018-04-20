@@ -64,17 +64,16 @@ A sampling of
 
 ## Buttons
 
-These are clickable words with more styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
+These are clickable words possibly with styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
 
-### Quick Reply-type Buttons
+Channels have their own versions of buttons. For example Slack calls them Message Buttons (https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59). Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
+
+### Quick Reply Buttons
 
 Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
-
-
-Other channels have their own versions of Quick Reply. For example Slack has one called Message Buttons (https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59) and Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
 
 ## Conversational UI Alignment
 
