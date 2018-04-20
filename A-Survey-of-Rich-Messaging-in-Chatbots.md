@@ -99,4 +99,4 @@ Microsoft's Bot Framework has a Channel Inspector in which you can see what diff
 
 ### Notes On Slack
 
-This link from last year noting what Slack is lacking in bot support still seems accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, and it says quick replies as well though as noted above Slack has a kind of version of those it calls Message Buttons: https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59
+This link from last year noting what Slack is lacking in bot support still seems accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, quick replies. 
