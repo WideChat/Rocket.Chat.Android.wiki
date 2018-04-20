@@ -75,6 +75,12 @@ Messenger has Quick Reply buttons that appear prominently above the composer. Th
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
+## Message Menus
+
+Slack has a feature called Message Menus which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc (https://api.slack.com/docs/message-menus).
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_message_menu.png]]
+
 ## Conversational UI Alignment
 
 Of the platforms surveyed thus far, only Slack does not support the conversation being aligned to opposite sides. For example Kik:
