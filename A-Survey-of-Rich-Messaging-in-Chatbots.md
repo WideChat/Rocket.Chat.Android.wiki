@@ -78,6 +78,6 @@ Of the platforms surveyed thus far, only Slack does not support the conversation
 
 Whereas Slack has all messages in the conversation left-aligned:
 
-
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_ui_alignment_cropped.png]]
 
 
