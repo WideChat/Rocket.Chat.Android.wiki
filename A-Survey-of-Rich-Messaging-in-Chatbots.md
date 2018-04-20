@@ -31,7 +31,7 @@ So far we've seen four types of actions that occur on click of buttons:
 
 ## Menu Above/Below Composer
 
-Menu choices above or below the composer box. 
+Menu choices above or below the composer box. In Messenger these are referred to as a Persistent Menu.
 
 In Kik and Messenger the menu is below the composer (Note: Metagon doesn't exist for Messenger so it has a different menu than the others in the screenshot. But all Messenger ones follow this same pattern - a couple menu items and then "More" to others):
 
