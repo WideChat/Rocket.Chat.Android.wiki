@@ -68,6 +68,13 @@ These are clickable words with more styling and an image/icon associated with it
 
 ### Quick Reply-type Buttons
 
+Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
+
+
+[[https://scontent-lax3-1.xx.fbcdn.net/v/t39.2365-6/14175277_1582251242076612_248078259_n.png?_nc_cat=0&oh=c1aedc675a59ff9a501d4f0f2fa6b227&oe=5B565AD6]]
+
+
+
 Facebook quick reply and Rocket.chat command words (https://github.com/PropertyUX/rocketchat-commandwords) are examples of this. But the idea is just a buttonized word that sends a message into the chat window when clicked.
 
 ## Conversational UI Alignment
