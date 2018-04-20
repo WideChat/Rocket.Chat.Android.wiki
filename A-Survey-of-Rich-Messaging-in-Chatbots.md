@@ -87,4 +87,12 @@ Whereas Slack has all messages in the conversation left-aligned:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_ui_alignment_cropped.png]]
 
-_General Note on Slack: this link from last year noting what Slack is lacking in bot support still seems to be accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, quick reply buttons._
+## Further Notes and Resources
+
+### Channel Inspector
+
+Microsoft's Bot Framework has a Channel Inspector in which you can see what different bot features -- carousel, buttons, etc -- look like in different channels: https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1
+
+### Notes On Slack
+
+This link from last year noting what Slack is lacking in bot support still seems to be accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, and it says quick replies as well though as noted above Slack has it a kind of version of those it calls Message Buttons: https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59
