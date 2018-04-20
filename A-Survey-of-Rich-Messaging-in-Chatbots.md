@@ -91,6 +91,10 @@ Whereas Slack has all messages in the conversation left-aligned:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_ui_alignment_cropped.png]]
 
+## Sender Actions
+
+Messenger, Slack, Telegram support a typing indicator to show that a response is being composed. Messenger (at least, probably more) also supports an option to send a receipt indicator communicating that a message was received.
+
 ## Further Notes and Resources
 
 ### Channel Inspector
