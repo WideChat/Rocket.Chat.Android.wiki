@@ -74,8 +74,7 @@ Messenger has Quick Reply buttons that appear prominently above the composer. Th
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
 
-
-Facebook quick reply and Rocket.chat command words (https://github.com/PropertyUX/rocketchat-commandwords) are examples of this. But the idea is just a buttonized word that sends a message into the chat window when clicked.
+Other channels have their own versions of Quick Reply. For example Slack has one called Message Buttons (https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59) and Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
 
 ## Conversational UI Alignment
 
@@ -95,4 +94,4 @@ Microsoft's Bot Framework has a Channel Inspector in which you can see what diff
 
 ### Notes On Slack
 
-This link from last year noting what Slack is lacking in bot support still seems to be accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, and it says quick replies as well though as noted above Slack has a kind of version of those it calls Message Buttons: https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59
+This link from last year noting what Slack is lacking in bot support still seems accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, and it says quick replies as well though as noted above Slack has a kind of version of those it calls Message Buttons: https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59
