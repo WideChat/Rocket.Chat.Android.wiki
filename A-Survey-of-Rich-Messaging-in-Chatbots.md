@@ -60,7 +60,7 @@ The pages displayed in FB messenger webviews can include a javascript SDK file, 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview.png]]
 
-This makes the possibilities for rich message somewhat limitless.
+A sampling of 
 
 ### Clickable Words (Buttonized Words?)
 
@@ -69,6 +69,15 @@ Facebook quick reply and Rocket.chat command words (https://github.com/PropertyU
 ### Buttons
 
 These are clickable words with more styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
+
+### Conversational UI Alignment
+
+Of the platforms surveyed thus far, only Slack does not support the conversation being aligned to opposite sides. For example Kik:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_ui_alignment_cropped.png]]
+
+Whereas Slack has all messages in the conversation left-aligned:
+
 
 
 
