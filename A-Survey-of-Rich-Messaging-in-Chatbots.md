@@ -95,7 +95,7 @@ Whereas Slack has all messages in the conversation left-aligned:
 
 ### Channel Inspector
 
-Microsoft's Bot Framework has a Channel Inspector in which you can see what different bot features -- carousel, buttons, etc -- look like in different channels: https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1
+Microsoft's Bot Framework site has a Channel Inspector in which you can see what different bot features -- carousel, buttons, etc -- look like in different channels: https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1
 
 ### Notes On Slack
 
