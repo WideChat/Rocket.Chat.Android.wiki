@@ -62,13 +62,13 @@ The pages displayed in FB messenger webviews can include a javascript SDK file, 
 
 A sampling of 
 
-### Clickable Words (Buttonized Words?)
-
-Facebook quick reply and Rocket.chat command words (https://github.com/PropertyUX/rocketchat-commandwords) are examples of this. But the idea is just a buttonized word that sends a message into the chat window when clicked.
-
-### Buttons
+## Buttons
 
 These are clickable words with more styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
+
+### Quick Reply-type Buttons
+
+Facebook quick reply and Rocket.chat command words (https://github.com/PropertyUX/rocketchat-commandwords) are examples of this. But the idea is just a buttonized word that sends a message into the chat window when clicked.
 
 ### Conversational UI Alignment
 
