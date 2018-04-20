@@ -2,25 +2,25 @@ A survey of rich message types across popular chat platforms to get a sense of w
 
 
 
-### Basic Attachments
+## Basic Attachments
 
 This is the simplest form of "rich message". It has no "buttons" that allow a user to send a message back in the chat but it does provide a hyperlink so the user can click and open up some web page.
 
 <May want to comment on the orientation of multiple attachments.>
 
 
-### Attachments With Buttons
+## Attachments With Buttons
 
 This is an image with a button or buttons associated with it and when the button is clicked again it sends a message into the chat window or opens a url.
 
-### Carousel of Attachments
+## Carousel of Attachments
 
 An array of attachments can be displayed left to right -- Facebook recommends using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in (https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic). Messenger supports up to ten templates/cards/attachments in a carousel.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
 
-### Rich Message Actions
+## Rich Message Actions
 
 So far we've seen four types of actions that occur on click of buttons:
 
@@ -29,7 +29,7 @@ So far we've seen four types of actions that occur on click of buttons:
 3. open up a new web page via a url
 4. a configurably sizable webview in front of the chat window
 
-### Menu Above/Below Composer
+## Menu Above/Below Composer
 
 Menu choices above or below the composer box. 
 
@@ -50,7 +50,7 @@ In Telegram (and perhaps others) the menu placement depends on the bot it seems.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]
 
-### Integrated Webviews
+## Integrated Webviews
 
 https://developers.facebook.com/docs/messenger-platform/webview
 
@@ -70,7 +70,7 @@ These are clickable words with more styling and an image/icon associated with it
 
 Facebook quick reply and Rocket.chat command words (https://github.com/PropertyUX/rocketchat-commandwords) are examples of this. But the idea is just a buttonized word that sends a message into the chat window when clicked.
 
-### Conversational UI Alignment
+## Conversational UI Alignment
 
 Of the platforms surveyed thus far, only Slack does not support the conversation being aligned to opposite sides. For example Kik:
 
