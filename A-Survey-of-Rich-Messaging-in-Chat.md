@@ -30,6 +30,8 @@ Below is another example of a carousel in Messenger with an attachment with butt
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_vertical.png]]
 
+Note: while documentation indicates horizontal carousel supported in other channels besides Messenger, thus far have not actually found an example in the wild. Will update if/when that changes.
+
 
 ## Rich Message Actions
 
