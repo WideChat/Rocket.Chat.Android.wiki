@@ -26,6 +26,10 @@ An array of attachments/cards can be displayed left to right -- Facebook recomme
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
+Below is another example of a carousel in Messenger with an attachment in list layout below it:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_vertical_card.png]]
+
 
 ## Rich Message Actions
 
