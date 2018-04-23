@@ -139,6 +139,12 @@ Microsoft's Bot Framework site has a Channel Inspector in which you can see what
 
 https://botlist.co/ has a searchable list of thousands of bots. The results list the channels in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across channels. You can also filter the search to only give bots supported in a desired channel (filter for Kik bots for example).
 
+### Viber/Messenger/Telegram Element Comparison
+
+A survey of elements of Viber, Messenger, and Telegram. Includes Audio and Video. Note: this refers to Quick Replies in Telegram. Will update the Quick Reply section above if this is confirmed elsewhere.
+
+https://singularika.com/chatbots/interface_elements/
+
 ### Notes On Slack
 
 This link from last year noting what Slack is lacking in bot support still seems accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, quick replies. 
