@@ -14,7 +14,7 @@ This is an image with a button or buttons associated with it and when the button
 
 Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as List Layout. When non-carousel (see below) this appears to be standard across channels.
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_list_layout.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_list_layout.png]]
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_list_layout.png]]   [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_list_layout.png]]
 
 ## Carousel
 
