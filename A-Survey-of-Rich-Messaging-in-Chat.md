@@ -10,6 +10,33 @@ This is the simplest form of "rich message". It has no "buttons" that allow a us
 
 This is an image with a button or buttons associated with it and when the button is clicked again it sends a message into the chat window or opens a url.
 
+## Buttons
+
+These are clickable words possibly with styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
+
+Channels have their own versions of buttons. For example Slack calls them Message Buttons (https://api.slack.com/docs/message-buttons). Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
+
+Messenger's general button template takes the below form. Attaching up to three of these is supported:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
+
+Messenger also has a number of similarly-formed pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) that then go to built-in follow-on actions like a checkout dialog in the case Buy.
+
+Telegram also has a couple of these that it calls special buttons. They request the user's phone number and/or location.
+
+### URL/Link Buttons
+
+Here are some examples of what are called URL or Link buttons depending on the platform that go to a URL. Below is Slack, Telegram, and Messenger.
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
+
+### Quick Reply Buttons
+
+Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). Thus far it seems that Messenger is the only channel that considers these a separate genre of button.
+
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
+
 ## List Layout (Vertical Display of Multiple Attachments/Cards)
 
 Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as list layout. When non-carousel (see below) this appears to be standard across channels. Here is list layout of some articles in Telegram and Slack:
@@ -84,32 +111,6 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 * Kik - opens a separate Kik window of as yet undetermined browser type. Has Share/Open in New Browser/Copy Link Address options
 * Hipchat - opens new chrome browser window
 
-## Buttons
-
-These are clickable words possibly with styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
-
-Channels have their own versions of buttons. For example Slack calls them Message Buttons (https://api.slack.com/docs/message-buttons). Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
-
-Messenger's general button template takes the below form. Attaching up to three of these is supported:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
-
-Messenger also has a number of similarly-formed pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) that then go to built-in follow-on actions like a checkout dialog in the case Buy.
-
-Telegram also has a couple of these that it calls special buttons. They request the user's phone number and/or location.
-
-### URL/Link Buttons
-
-Here are some examples of what are called URL or Link buttons depending on the platform that go to a URL. Below is Slack, Telegram, and Messenger.
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
-
-### Quick Reply Buttons
-
-Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). Thus far it seems that Messenger is the only channel that considers these a separate genre of button.
-
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
 ## Message Menus
 
