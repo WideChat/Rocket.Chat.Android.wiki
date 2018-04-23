@@ -1,6 +1,6 @@
 A survey of rich message types across popular chat platforms, often referred to as channels in the chatbot context, to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece -- quick replies versus attachments with buttons, etc. -- with screenshots to aid in deciding what should be added to Rocket.chat.
 
-Note: "Attachments" below are referred to as "cards" in many channels
+Note: "Attachments" below are referred to as "cards" in the documentation of many channels
 
 ## Basic Attachments
 
@@ -12,7 +12,7 @@ This is an image with a button or buttons associated with it and when the button
 
 ## List Layout (Vertical Display of Multiple Attachments/Cards)
 
-Multiple attachments vertically listed. The Microsoft Bot Framework docs refer to this as List Layout. When non-carousel (below) this appears to be standard across channels.
+Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as List Layout. When non-carousel (see below) this appears to be standard across channels.
 
 
 
@@ -63,13 +63,13 @@ The pages displayed in FB messenger webviews can include a javascript SDK file, 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview.png]]
 
-Thus far Messenger is the only chat with this webview functionality that we've seen. A sampling of other channel behaviors with links (with chrome as default):
+Thus far Messenger is the only chat with this webview functionality that we've seen. A sampling of other channel behaviors with links (with chrome as default browser):
 
 Riot - opens new chrome browser window
 Slack - opens a chrome custom tab in Slack
-Messender - webview, as noted
+Messenger - webview, as noted
 Telegram - opens a chrome custom tab in a new window
-Kik - opens a separate Kik window of as yet undetermined browser type. Has share/open in new browser/copy link address options
+Kik - opens a separate Kik window of as yet undetermined browser type. Has Share/Open in New Browser/Copy Link Address options
 
 ## Buttons
 
@@ -79,7 +79,7 @@ Channels have their own versions of buttons. For example Slack calls them Messag
 
 ### Quick Reply Buttons
 
-Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
+Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). Thus far it seems that Messenger is the only channel that considers these a separate genre of button.
 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
