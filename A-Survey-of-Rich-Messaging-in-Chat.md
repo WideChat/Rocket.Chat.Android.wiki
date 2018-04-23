@@ -24,7 +24,16 @@ Messenger also has a number of similarly-formed pre-defined button types for act
 
 Telegram also has a couple of these that it calls special buttons. Theirs request the user's phone number and/or location.
 
-### URL/Link Buttons
+### Rich Message Actions
+
+So far we've seen four types of actions that occur on click of buttons:
+
+1. send a message into the chat window
+2. send a message back to the bot but do not display it in the chat window
+3. open up a new web page via a url
+4. a configurably sizable webview in front of the chat window
+
+### URL/Link Button Examples
 
 Here are some examples of what are called URL or Link buttons depending on the platform that go to a URL. Below is Slack, Telegram, and Messenger.
 
@@ -60,16 +69,6 @@ Below is another example of a carousel in Messenger with an attachment with butt
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_vertical.png]]
 
 Note: while documentation indicates horizontal carousel supported in other channels besides Messenger, thus far have not actually found an example in the wild. Will update if/when that changes.
-
-
-## Rich Message Actions
-
-So far we've seen four types of actions that occur on click of buttons:
-
-1. send a message into the chat window
-2. send a message back to the bot but do not display it in the chat window
-3. open up a new web page via a url
-4. a configurably sizable webview in front of the chat window
 
 ## Menu Above/Below Composer
 
