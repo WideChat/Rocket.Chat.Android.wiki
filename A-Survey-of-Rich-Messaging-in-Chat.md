@@ -24,7 +24,7 @@ Messenger also has a number of similarly-formed pre-defined button types for act
 
 Telegram also has a couple of these that it calls special buttons. Theirs request the user's phone number and/or location.
 
-### Rich Message Actions
+### Actions Upon Button Click
 
 So far we've seen four types of actions that occur on click of buttons:
 
