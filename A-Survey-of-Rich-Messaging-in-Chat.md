@@ -88,6 +88,10 @@ These are clickable words possibly with styling and an image/icon associated wit
 
 Channels have their own versions of buttons. For example Slack calls them Message Buttons (https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59). Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
 
+Messenger has a number of pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons). For the most part these take this form:
+
+
+
 ### Quick Reply Buttons
 
 Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). Thus far it seems that Messenger is the only channel that considers these a separate genre of button.
