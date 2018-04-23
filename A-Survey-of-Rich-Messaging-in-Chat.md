@@ -88,7 +88,7 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 
 These are clickable words possibly with styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
 
-Channels have their own versions of buttons. For example Slack calls them Message Buttons (https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59). Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
+Channels have their own versions of buttons. For example Slack calls them Message Buttons (https://api.slack.com/docs/message-buttons). Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
 
 Messenger's general button template takes the below form. Attaching up to three of these is supported:
 
