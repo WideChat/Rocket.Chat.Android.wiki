@@ -1,17 +1,20 @@
-A survey of rich message types across popular chat platforms to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece -- quick replies versus attachments with buttons, etc. -- with screenshots to aid in deciding what should be added to Rocket.chat.
+A survey of rich message types across popular chat platforms, often referred to as channels in the chatbot context, to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece -- quick replies versus attachments with buttons, etc. -- with screenshots to aid in deciding what should be added to Rocket.chat.
 
-
+Note: "Attachments" below are referred to as "cards" in many channels
 
 ## Basic Attachments
 
 This is the simplest form of "rich message". It has no "buttons" that allow a user to send a message back in the chat but it does provide a hyperlink so the user can click and open up some web page.
 
-<May want to comment on the orientation of multiple attachments.>
-
-
 ## Attachments Including Buttons
 
 This is an image with a button or buttons associated with it and when the button is clicked again it sends a message into the chat window or opens a url.
+
+## List Layout (Vertical Display of Multiple Attachments/Cards)
+
+Multiple attachments vertically listed. The Microsoft Bot Framework docs refer to this as List Layout. When non-carousel (below) this appears to be standard across channels.
+
+
 
 ## Carousel
 
