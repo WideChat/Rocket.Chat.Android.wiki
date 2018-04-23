@@ -70,6 +70,7 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 * Messenger - webview, as noted
 * Telegram - opens a chrome custom tab in a new window
 * Kik - opens a separate Kik window of as yet undetermined browser type. Has Share/Open in New Browser/Copy Link Address options
+* Hipchat - opens new chrome browser window
 
 ## Buttons
 
@@ -92,7 +93,7 @@ Slack has a feature called Message Menus which supports a dropdown that can be p
 
 ## Conversational UI Alignment
 
-This is probably beyond the scope of rich messaging technically, but seems worth noting when considering layout decisions. Of the platforms surveyed thus far, only Slack and Rocket do not support the conversation being aligned to opposite sides. For example Kik:
+This is probably beyond the scope of rich messaging technically, but seems worth noting when considering layout decisions. Of the platforms surveyed thus far, Slack, Hipchat, and Rocket do not support the conversation being aligned to opposite sides, while the rest do. For example Kik:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_ui_alignment_cropped.png]]
 
