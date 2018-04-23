@@ -120,7 +120,7 @@ Microsoft's Bot Framework site has a Channel Inspector in which you can see what
 
 ### botlist.co
 
-https://botlist.co/ has a searchable list of thousands of bots. The results list the channels in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across channels. You can also filter the search to only give bots supported in a desired channel (filter for kik bots for example).
+https://botlist.co/ has a searchable list of thousands of bots. The results list the channels in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across channels. You can also filter the search to only give bots supported in a desired channel (filter for Kik bots for example).
 
 ### Notes On Slack
 
