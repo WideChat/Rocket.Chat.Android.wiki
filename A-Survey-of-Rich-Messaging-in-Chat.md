@@ -16,9 +16,9 @@ Multiple attachments vertically displayed. The Microsoft Bot Framework docs refe
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_list_layout.png]]   [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_list_layout.png]]
 
-It's perhaps worth noting that it's hard to find any example like this of articles or similar content displayed in list layout in Messenger as all content like this seems to be in horizontal carousel. But this below from Messenger is technically list layout -- an attachment/card with image, url, and buttons followed by two text-only attachments vertically below.
+Messenger calls its version of this List Template with a few different layout options (https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). 
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_layout.png]]
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
 
 ## Carousel
 
