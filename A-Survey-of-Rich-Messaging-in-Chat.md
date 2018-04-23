@@ -14,15 +14,7 @@ This is an image with a button or buttons associated with it and when the button
 
 These are clickable words possibly with styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
 
-Channels have their own versions of buttons. For example Slack calls them Message Buttons (https://api.slack.com/docs/message-buttons). Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
-
-Messenger's general button template takes the below form. Attaching up to three of these is supported:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
-
-Messenger also has a number of similarly-formed pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) that then go to built-in follow-on actions like a checkout dialog in the case Buy.
-
-Telegram also has a couple of these that it calls special buttons. Theirs request the user's phone number and/or location.
+Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
 
 ### Actions Upon Button Click
 
@@ -33,11 +25,19 @@ So far we've seen four types of actions that occur on click of buttons:
 3. open up a new web page via a url
 4. a configurably sizable webview in front of the chat window
 
-### URL/Link Button Examples
+### Button Examples
 
 Here are some examples of what are called URL or Link buttons depending on the platform that go to a URL. Below is Slack, Telegram, and Messenger.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
+
+Messenger's general button template takes the below form. Attaching up to three of these is supported:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
+
+Messenger also has a number of similarly-formed pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) that then go to built-in follow-on actions like a checkout dialog in the case of Buy.
+
+Telegram also has a couple of these that it calls special buttons. Theirs request the user's phone number and/or location.
 
 ### Quick Reply Buttons
 
