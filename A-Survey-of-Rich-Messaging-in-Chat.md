@@ -90,7 +90,9 @@ Channels have their own versions of buttons. For example Slack calls them Messag
 
 Messenger has a number of pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) that then go to built-in follow-on actions like a checkout dialog in the case Buy. For the most part these take this form:
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_call_button1.png]]
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
+
+Messenger general buttons also 
 
 ### Quick Reply Buttons
 
