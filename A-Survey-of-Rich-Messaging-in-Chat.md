@@ -74,7 +74,7 @@ Note: while documentation indicates horizontal carousel supported in other chann
 
 Menu choices above or below the composer box. In Messenger this is referred to as a Persistent Menu.
 
-In Kik and Messenger the menu is below the composer (Note: Metagon doesn't exist for Messenger so it has a different menu than the others in the screenshot. But all Messenger ones follow this same pattern - a couple menu items and then "More" to others):
+In Kik and Messenger the menu is below the composer (Note: Metagon doesn't exist for Messenger so it has a different menu example than the others in the screenshot. But all Messenger ones follow this same pattern - a couple menu items and then "More" to others):
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_below_composer_menu.png]] 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
