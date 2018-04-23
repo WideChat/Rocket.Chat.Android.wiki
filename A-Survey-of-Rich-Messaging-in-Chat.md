@@ -96,6 +96,12 @@ Messenger also has a number of similarly-formed pre-defined button types for act
 
 Telegram also has a couple of these that it calls special buttons. They request the user's phone number and/or location.
 
+### URL/Link Buttons
+
+Here are some examples of what are called URL or Link buttons depending on the platform. These go to a URL.
+
+
+
 ### Quick Reply Buttons
 
 Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). Thus far it seems that Messenger is the only channel that considers these a separate genre of button.
