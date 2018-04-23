@@ -12,9 +12,13 @@ This is an image with a button or buttons associated with it and when the button
 
 ## List Layout (Vertical Display of Multiple Attachments/Cards)
 
-Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as List Layout. When non-carousel (see below) this appears to be standard across channels.
+Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as list layout. When non-carousel (see below) this appears to be standard across channels. Here is list layout of some articles in Telegram and Slack:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_list_layout.png]]   [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_list_layout.png]]
+
+It's perhaps worth noting that it's hard to find any example like this of articles or similar content displayed in list layout in Messenger as all content like this seems to be in horizontal carousel. But this below from Messenger is technically list layout -- an attachment/card with image, url, and buttons followed by two text-only attachments vertically below.
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_layout.png]]
 
 ## Carousel
 
