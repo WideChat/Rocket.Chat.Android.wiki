@@ -63,7 +63,13 @@ The pages displayed in FB messenger webviews can include a javascript SDK file, 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview.png]]
 
-A sampling of 
+Thus far Messenger is the only chat with this webview functionality that we've seen. A sampling of other channel behaviors with links (with chrome as default):
+
+Riot - opens new chrome browser window
+Slack - opens a chrome custom tab in Slack
+Messender - webview, as noted
+Telegram - opens a chrome custom tab in a new window
+Kik - opens a separate Kik window of as yet undetermined browser type. Has share/open in new browser/copy link address options
 
 ## Buttons
 
@@ -86,7 +92,7 @@ Slack has a feature called Message Menus which supports a dropdown that can be p
 
 ## Conversational UI Alignment
 
-Of the platforms surveyed thus far, only Slack does not support the conversation being aligned to opposite sides. For example Kik:
+This is probably beyond the scope of rich messaging technically, but seems worth noting when considering layout decisions. Of the platforms surveyed thus far, only Slack and Rocket do not support the conversation being aligned to opposite sides. For example Kik:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_ui_alignment_cropped.png]]
 
@@ -94,9 +100,6 @@ Whereas Slack has all messages in the conversation left-aligned:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_ui_alignment_cropped.png]]
 
-## Sender Actions
-
-Messenger, Slack, Telegram support a typing indicator to show that a response is being composed. Messenger (at least, probably more) also supports an option to send a receipt indicator communicating that a message was received.
 
 ## Further Notes and Resources
 
