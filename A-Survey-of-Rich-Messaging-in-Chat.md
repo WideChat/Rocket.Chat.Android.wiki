@@ -65,11 +65,11 @@ The pages displayed in FB messenger webviews can include a javascript SDK file, 
 
 Thus far Messenger is the only chat with this webview functionality that we've seen. A sampling of other channel behaviors with links (with chrome as default browser):
 
-Riot - opens new chrome browser window
-Slack - opens a chrome custom tab in Slack
-Messenger - webview, as noted
-Telegram - opens a chrome custom tab in a new window
-Kik - opens a separate Kik window of as yet undetermined browser type. Has Share/Open in New Browser/Copy Link Address options
+* Riot - opens new chrome browser window
+* Slack - opens a chrome custom tab in Slack
+* Messenger - webview, as noted
+* Telegram - opens a chrome custom tab in a new window
+* Kik - opens a separate Kik window of as yet undetermined browser type. Has Share/Open in New Browser/Copy Link Address options
 
 ## Buttons
 
