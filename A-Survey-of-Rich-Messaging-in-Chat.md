@@ -112,11 +112,15 @@ Whereas Slack et al have all messages in the conversation left-aligned:
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_ui_alignment_cropped.png]]
 
 
-## Further Notes and Resources
+## Resources and Further Notes
 
 ### Channel Inspector
 
 Microsoft's Bot Framework site has a Channel Inspector in which you can see what different bot features -- carousel, buttons, etc -- look like in different channels: https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1
+
+### botlist.co
+
+https://botlist.co/ has a searchable list of thousands of bots. The results list the channels in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across channels. You can also filter the search to only give bots supported in a desired channel (filter for kik bots for example).
 
 ### Notes On Slack
 
