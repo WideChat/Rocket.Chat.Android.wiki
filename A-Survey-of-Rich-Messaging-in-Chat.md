@@ -98,9 +98,9 @@ Telegram also has a couple of these that it calls special buttons. They request 
 
 ### URL/Link Buttons
 
-Here are some examples of what are called URL or Link buttons depending on the platform. These go to a URL.
+Here are some examples of what are called URL or Link buttons depending on the platform that go to a URL.
 
-
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
 
 ### Quick Reply Buttons
 
