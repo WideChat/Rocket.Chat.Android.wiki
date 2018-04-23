@@ -88,9 +88,9 @@ These are clickable words possibly with styling and an image/icon associated wit
 
 Channels have their own versions of buttons. For example Slack calls them Message Buttons (https://slackhq.com/get-more-done-with-message-buttons-5fa5b283a59). Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
 
-Messenger has a number of pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons). For the most part these take this form:
+Messenger has a number of pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) that then go to built-in follow-on actions like a checkout dialog in the case Buy. For the most part these take this form:
 
-
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_call_button.png]]
 
 ### Quick Reply Buttons
 
