@@ -94,6 +94,8 @@ Messenger's general button template takes the below form. Attaching up to three 
 
 Messenger also has a number of similarly-formed pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) that then go to built-in follow-on actions like a checkout dialog in the case Buy.
 
+Telegram also has a couple of these that it calls special buttons. They request the user's phone number and/or location.
+
 ### Quick Reply Buttons
 
 Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). Thus far it seems that Messenger is the only channel that considers these a separate genre of button.
