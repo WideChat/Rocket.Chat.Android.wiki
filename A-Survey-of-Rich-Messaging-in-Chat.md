@@ -8,11 +8,11 @@ This is the simplest form of "rich message". It has no "buttons" that allow a us
 
 ## Attachments Including Buttons
 
-This is an image with a button or buttons associated with it and when the button is clicked again it sends a message into the chat window or opens a url.
+This is an image with a button or buttons associated with it and when the button is clicked it performs an action.
 
 ## Buttons
 
-These are clickable words possibly with styling and an image/icon associated with it. A button can open a web link or send a message into a chat window.
+These are clickable words possibly with styling and an image/icon associated with it. 
 
 Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
 
@@ -113,16 +113,6 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 Slack has a feature called Message Menus which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc (https://api.slack.com/docs/message-menus).
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_message_menu.png]]
-
-## Conversational UI Alignment
-
-This is probably beyond the scope of rich messaging technically, but seems worth noting when considering layout decisions. Of the platforms surveyed thus far, Slack, Hipchat, and Rocket do not support the conversation being aligned to opposite sides, while the rest do. For example Kik:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_ui_alignment_cropped.png]]
-
-Whereas Slack et al have all messages in the conversation left-aligned:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_ui_alignment_cropped.png]]
 
 <TODO: should stickers be added to this? (Telegram at the least: https://core.telegram.org/bots/2-0-intro#new-types-of-content)>
 <TODO: mention Kik's message types structure somewhere: https://dev.kik.com/#/docs/messaging#message-formats>
