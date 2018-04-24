@@ -14,7 +14,7 @@ This is an image with a button or buttons associated with it and when the button
 
 These are clickable words possibly with styling and an image/icon associated with it. 
 
-Currently Rocket.chat has command words (https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
+Currently Rocket.chat has [command words](https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
 
 ### Actions Upon Button Click
 
@@ -43,7 +43,7 @@ Telegram also has a couple of these that it calls special buttons. Theirs reques
 
 ### Quick Reply/Suggested Response Buttons
 
-Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). 
+Messenger has [Quick Reply](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies) buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
