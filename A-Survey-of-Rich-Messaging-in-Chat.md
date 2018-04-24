@@ -39,7 +39,7 @@ Messenger's general button template takes the below form. Attaching up to three 
 
 Messenger also has a number of similarly-formed pre-defined [message templates](https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) for actions like Buy, Share, Call, Play Game, etc that then go to built-in follow-on actions like a checkout dialog in the case of Buy.
 
-Telegram also has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location (https://core.telegram.org/bots/2-0-intro#locations-and-numbers).
+Telegram also has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location.
 
 ### Quick Reply/Suggested Response Buttons
 
