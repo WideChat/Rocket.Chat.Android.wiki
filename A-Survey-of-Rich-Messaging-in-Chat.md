@@ -29,6 +29,8 @@ So far we've seen four types of actions that occur on click of buttons:
 
 Here are some examples of what are called URL or Link buttons depending on the platform that go to a URL. Below is Slack, Telegram, and Messenger.
 
+<TODO: clean these up. Add more?>
+
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
 
 Messenger's general button template takes the below form. Attaching up to three of these is supported:
@@ -113,7 +115,6 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 * Kik - opens a separate Kik window of as yet undetermined browser type. Has Share/Open in New Browser/Copy Link Address options
 * Hipchat - opens new chrome browser window
 
-
 ## Message Menus
 
 Slack has a feature called Message Menus which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc (https://api.slack.com/docs/message-menus).
@@ -130,6 +131,9 @@ Whereas Slack et al have all messages in the conversation left-aligned:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_ui_alignment_cropped.png]]
 
+<TODO: should stickers be added to this? (Telegram at the least: https://core.telegram.org/bots/2-0-intro#new-types-of-content)>
+<TODO: mention Kik's message types structure somewhere: https://dev.kik.com/#/docs/messaging#message-formats>
+<TODO: add where slash command menus are supported?> 
 
 ## Resources and Further Notes
 
