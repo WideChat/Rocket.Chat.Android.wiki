@@ -47,7 +47,7 @@ Messenger has Quick Reply buttons that appear prominently above the composer. Th
 
 Kik has its own version of Quick Reply that it calls Suggested Responses. These appear below the composer and look like menu items:
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_below_composer_menu.png]] 
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_suggested_response.png]] 
 
 ## List Layout (Vertical Display of Multiple Attachments/Cards)
 
