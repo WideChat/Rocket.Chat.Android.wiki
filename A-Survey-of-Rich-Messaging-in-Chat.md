@@ -106,16 +106,9 @@ The pages displayed in FB messenger webviews can include a javascript SDK file, 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview.png]]
 
-Thus far Messenger is the only chat with this webview functionality that we've seen. A sampling of other channel behaviors with links (with chrome as default browser):
+Thus far Messenger is the only chat with this webview functionality that we've seen. 
 
-* Riot - opens new chrome browser window
-* Slack - opens a chrome custom tab in Slack
-* Messenger - webview, as noted
-* Telegram - opens a chrome custom tab in a new window
-* Kik - opens a separate Kik window of as yet undetermined browser type. Has Share/Open in New Browser/Copy Link Address options
-* Hipchat - opens new chrome browser window
-
-## Message Menus
+## Dropdown Menu
 
 Slack has a feature called Message Menus which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc (https://api.slack.com/docs/message-menus).
 
