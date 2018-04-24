@@ -37,9 +37,9 @@ Messenger's general button template takes the below form. Attaching up to three 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
 
-Messenger also has a number of similarly-formed pre-defined button types for actions like Buy, Share, Call, Play Game, etc (https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) that then go to built-in follow-on actions like a checkout dialog in the case of Buy.
+Messenger also has a number of similarly-formed pre-defined [message templates](https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) for actions like Buy, Share, Call, Play Game, etc that then go to built-in follow-on actions like a checkout dialog in the case of Buy.
 
-Telegram also has a couple of these that it calls special buttons. Theirs request the user's phone number and/or location (https://core.telegram.org/bots/2-0-intro#locations-and-numbers).
+Telegram also has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location (https://core.telegram.org/bots/2-0-intro#locations-and-numbers).
 
 ### Quick Reply/Suggested Response Buttons
 
@@ -57,13 +57,13 @@ Multiple attachments vertically displayed. The Microsoft Bot Framework docs refe
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_list_layout.png]]   [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_list_layout.png]]
 
-Messenger calls its version of this List Template with a few different layout options (https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). 
+Messenger calls its version of this [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list) with a few different layout options. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
 
 ## Carousel
 
-An array of attachments/cards can be displayed left to right -- Facebook recommends using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in (https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic). Messenger supports up to ten templates/cards/attachments in a carousel.
+An array of attachments/cards can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. Messenger supports up to ten templates/cards/attachments in a carousel.
 
 <TODO: change these to landscape view>
 
@@ -98,9 +98,7 @@ In Telegram (and perhaps others) the menu placement depends on the bot it seems.
 
 ## Integrated Webviews
 
-https://developers.facebook.com/docs/messenger-platform/webview
-
-The pages displayed in FB messenger webviews can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
+The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
 
 <TODO: get a clearer version of below>
 
@@ -110,7 +108,7 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 
 ## Dropdown Menu
 
-Slack has a feature called Message Menus which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc (https://api.slack.com/docs/message-menus).
+Slack has a feature called [Message Menus](https://api.slack.com/docs/message-menus) which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_message_menu.png]]
 
@@ -122,18 +120,16 @@ Slack has a feature called Message Menus which supports a dropdown that can be p
 
 ### Channel Inspector
 
-Microsoft's Bot Framework site has a Channel Inspector in which you can see what different bot features -- carousel, buttons, etc -- look like in different channels: https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1
+Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1) in which you can see what different bot features -- carousel, buttons, etc -- look like in different channels.
 
 ### botlist.co
 
-https://botlist.co/ has a searchable list of thousands of bots. The results list the channels in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across channels. You can also filter the search to only give bots supported in a desired channel (filter for Kik bots for example).
+[https://botlist.co/](https://botlist.co/) has a searchable list of thousands of bots. The results list the channels in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across channels. You can also filter the search to only give bots supported in a desired channel (filter for Kik bots for example).
 
 ### Viber/Messenger/Telegram Element Comparison
 
-A survey of elements of Viber, Messenger, and Telegram. Includes Audio and Video. Note: this refers to Quick Replies in Telegram. Will update the Quick Reply section above if this is confirmed elsewhere.
-
-https://singularika.com/chatbots/interface_elements/
+A [survey](https://singularika.com/chatbots/interface_elements/) of elements of Viber, Messenger, and Telegram. Includes Audio and Video. Note: this refers to Quick Replies in Telegram. Will update the Quick Reply section above if this is confirmed elsewhere.
 
 ### Notes On Slack
 
-This link from last year noting what Slack is lacking in bot support still seems accurate: http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, quick replies. 
+[This link](http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html) from last year noting what Slack is lacking in bot support still seems accurate. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, quick replies. 
