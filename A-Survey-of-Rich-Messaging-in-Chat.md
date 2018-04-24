@@ -92,7 +92,7 @@ In Slack and Telegram the menu appears above the composer for Metagon:
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
 
-In Telegram (and perhaps others) the menu placement depends on the bot it seems. For Swelly it's above the composer (note the icons in the buttons in this case):
+In Telegram (and perhaps others) the menu placement depends on the bot it seems. For Swelly it's below the composer (note the icons in the buttons in this case):
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]
 
