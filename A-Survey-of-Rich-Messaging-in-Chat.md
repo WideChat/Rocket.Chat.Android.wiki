@@ -39,12 +39,15 @@ Messenger also has a number of similarly-formed pre-defined button types for act
 
 Telegram also has a couple of these that it calls special buttons. Theirs request the user's phone number and/or location.
 
-### Quick Reply Buttons
+### Quick Reply/Suggested Response Buttons
 
-Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). Thus far it seems that Messenger is the only channel that considers these a separate genre of button.
-
+Messenger has Quick Reply buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation  (https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies). 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
+
+Kik has its own version of Quick Reply that it calls Suggested Responses. These appear below the composer and look like menu items:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_below_composer_menu.png]] 
 
 ## List Layout (Vertical Display of Multiple Attachments/Cards)
 
