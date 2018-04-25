@@ -114,9 +114,13 @@ In Slack and Telegram the menu appears above the composer for Metagon:
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
 
-In Telegram (and perhaps others) the menu placement depends on the bot it seems. For Swelly it's below the composer (note the icons in the buttons in this case):
+In Telegram and others the menu placement depends on the bot it seems. For Swelly it's below the composer (note the icons in the buttons in this case):
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]
+
+As [this](https://www.viber.com/blog/2017-06-12/best-viber-chatbots-you-should-already-be-following/) shows,
+Viber chatbots are also extensively using the real estate below the composer for buttons, menus, and images.
+
 
 <a name="integrated_webviews"></a>
 ## Integrated Webviews 
