@@ -53,7 +53,8 @@ Messenger's general button template takes the below form. Attaching up to three 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
 
-### Special Buttons <a name="special_buttons"></a>
+<a name="special_buttons"></a>
+### Special Buttons 
 
 Messenger has a number of similarly-formed pre-defined [message templates](https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) for actions like Buy, Share, Call, Play Game, etc that then go to built-in follow-on actions like a checkout dialog in the case of Buy.
 
@@ -71,7 +72,8 @@ Kik has its own version of Quick Reply that it calls Suggested Responses. These 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_suggested_response.png]] 
 
-## List Template <a name="list_template"></a>
+<a name="list_template"></a>
+## List Template 
 
 Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as list layout. When non-carousel (see below) this appears to be standard across platforms. Here is list layout of some articles in Telegram and Slack:
 
@@ -81,7 +83,8 @@ Messenger calls its version of this [list template](https://developers.facebook.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
 
-## Carousel <a name="carousel"></a>
+<a name="carousel"></a>
+## Carousel 
 
 An array of attachments/cards can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. Messenger supports up to ten templates/cards/attachments in a carousel.
 
@@ -95,7 +98,8 @@ Below is another example of a carousel in Messenger with an attachment with butt
 
 Note: while documentation indicates horizontal carousel supported in other platforms besides Messenger, thus far have not actually found an example in the wild. Will update if/when that changes.
 
-## Menu Above/Below Composer <a name="composer_menu"></a>
+<a name="composer_menu"></a>
+## Menu Above/Below Composer 
 
 Menu choices above or below the composer box. In Messenger this is referred to as a Persistent Menu.
 
@@ -116,7 +120,8 @@ In Telegram (and perhaps others) the menu placement depends on the bot it seems.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]
 
-## Integrated Webviews <a name="integrated_webviews"></a>
+<a name="integrated_webviews"></a>
+## Integrated Webviews 
 
 The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
 
