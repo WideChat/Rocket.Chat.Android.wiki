@@ -1,4 +1,4 @@
-A survey of rich message types across popular chat platforms, sometimes referred to as channels in the chatbot context, to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece with select screenshots to aid in deciding what should be added to Rocket.chat.
+A survey of rich message types across popular chat platforms -- sometimes referred to as channels in the chatbot context -- to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece with select screenshots to aid in deciding what should be added to Rocket.chat.
 
 Note: "Attachments" below are referred to as "cards" in the documentation of many platforms.
 
