@@ -57,7 +57,7 @@ The following are two examples of buttons listed vertically at the bottom of att
 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
 
-Messenger's general button template uses vertical buttons. Attaching up to three of these is supported in Messenger, but other platforms don't seem to have that limitation on the number of vertically listed buttons:
+Messenger's general button template uses vertical buttons. While attaching three of these is supported in Messenger, other platforms don't seem to have that limitation on the number of vertically listed buttons:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
 
@@ -69,16 +69,6 @@ Messenger has a number of similarly-formed pre-defined [message templates](https
 Telegram has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location.
 
 One of Kik's Suggested Response button options is something called [Friend Picker](https://dev.kik.com/#/docs/messaging#friend-picker-response-object) that can be used to invite friends to a bot.
-
-### Quick Reply/Suggested Response Buttons
-
-Messenger has [Quick Reply](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies) buttons that appear prominently above the composer. These have a title and an optional image. Upon click the button(s) is dismissed and a message is sent to the conversation. 
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
-
-Kik has its own version of Quick Reply that it calls Suggested Responses. These appear below the composer and look like menu items:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_suggested_response.png]] 
 
 <a name="list_template"></a>
 ## List Template 
