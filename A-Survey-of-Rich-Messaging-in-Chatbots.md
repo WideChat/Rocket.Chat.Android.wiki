@@ -86,8 +86,6 @@ Messenger calls its version of this [list template](https://developers.facebook.
 
 An array of attachments/cards can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. Messenger supports up to ten templates/cards/attachments in a carousel.
 
-<TODO: change these to landscape view>
-
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
 Below is another example of a carousel in Messenger with an attachment with buttons in list layout immediately below it:
