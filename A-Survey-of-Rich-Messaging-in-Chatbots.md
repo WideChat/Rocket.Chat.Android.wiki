@@ -1,6 +1,6 @@
-A survey of rich message types across popular chat platforms, often referred to as channels in the chatbot context, to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece -- quick replies versus attachments with buttons, etc. -- with screenshots to aid in deciding what should be added to Rocket.chat.
+A survey of rich message types across popular chat platforms, sometimes referred to as channels in the chatbot context, to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece with select screenshots to aid in deciding what should be added to Rocket.chat.
 
-Note: "Attachments" below are referred to as "cards" in the documentation of many channels
+Note: "Attachments" below are referred to as "cards" in the documentation of many platforms.
 
 ## Basic Attachments
 
@@ -57,7 +57,7 @@ Kik has its own version of Quick Reply that it calls Suggested Responses. These 
 
 ## List Layout (Vertical Display of Multiple Attachments/Cards)
 
-Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as list layout. When non-carousel (see below) this appears to be standard across channels. Here is list layout of some articles in Telegram and Slack:
+Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as list layout. When non-carousel (see below) this appears to be standard across platforms. Here is list layout of some articles in Telegram and Slack:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_list_layout.png]]   [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_list_layout.png]]
 
@@ -77,7 +77,7 @@ Below is another example of a carousel in Messenger with an attachment with butt
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_vertical.png]]
 
-Note: while documentation indicates horizontal carousel supported in other channels besides Messenger, thus far have not actually found an example in the wild. Will update if/when that changes.
+Note: while documentation indicates horizontal carousel supported in other platforms besides Messenger, thus far have not actually found an example in the wild. Will update if/when that changes.
 
 ## Menu Above/Below Composer
 
@@ -124,11 +124,11 @@ Slack has a feature called [Message Menus](https://api.slack.com/docs/message-me
 
 ### Channel Inspector
 
-Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1) in which you can see what different bot features -- carousel, buttons, etc -- look like in different channels.
+Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1) in which you can see what different bot features -- carousel, buttons, etc -- look like in different platforms.
 
 ### botlist.co
 
-[https://botlist.co/](https://botlist.co/) has a searchable list of thousands of bots. The results list the channels in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across channels. You can also filter the search to only give bots supported in a desired channel (filter for Kik bots for example).
+[https://botlist.co/](https://botlist.co/) has a searchable list of thousands of bots. The results list the platforms in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across platforms. You can also filter the search to only give bots supported in a desired platform (filter for Kik bots for example).
 
 ### Viber/Messenger/Telegram Element Comparison
 
