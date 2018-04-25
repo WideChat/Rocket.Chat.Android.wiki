@@ -41,11 +41,18 @@ So far we've seen four types of actions that occur on click of buttons:
 
 ### Button Examples
 
-Here are some examples of what are called URL or Link buttons depending on the platform that go to a URL. Below is Slack, Telegram, and Messenger.
+Buttons in chatbots have a wide range of styles and placements.
 
-<TODO: clean these up. Add more?>
+#### Horizontal Buttons
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
+Here's an example of horizontal buttons in Slack. And below that are more in Messenger's [Quick Replies](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
+
+
+ [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
 
 Messenger's general button template takes the below form. Attaching up to three of these is supported:
 
