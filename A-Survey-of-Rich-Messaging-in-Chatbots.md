@@ -2,6 +2,13 @@ A survey of rich message types across popular chat platforms, sometimes referred
 
 Note: "Attachments" below are referred to as "cards" in the documentation of many platforms.
 
+## Table of Common Components
+
+| Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Basic Attachments|           |     |
+| Attachments Including Buttons|           |      |
+
 ## Basic Attachments
 
 This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does provide a hyperlink so the user can click and open up some web page.
