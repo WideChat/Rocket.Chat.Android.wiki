@@ -61,7 +61,7 @@ Messenger's general button template uses vertical buttons. While attaching three
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
 
-More examples vertically listed buttons are below in [Menu Above/Below Composer](#composer_menu).
+More vertically listed button examples below at [Menu Above/Below Composer](#composer_menu).
 
 <a name="special_buttons"></a>
 ### Special Buttons 
