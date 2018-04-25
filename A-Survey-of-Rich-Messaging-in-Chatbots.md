@@ -2,19 +2,17 @@ A survey of rich message types across popular chat platforms, sometimes referred
 
 Note: "Attachments" below are referred to as "cards" in the documentation of many platforms.
 
-## Table of Common Components
-
 | Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [Basic Attachments](#basic_attachments)|           |     |
-| [Attachments Including Buttons](#attachments_including_buttons)| | | | | |
-| [Buttons](#buttons)| | | | | |
-| [Special Buttons](#special_buttons)| | | | | |
-| [List Template](#list_template)| | | | | |
-| [Carousel](#carousel)| | | | | |
-| [Menu Above/Below Composer](#composer_menu)| | | | | |
-| [Integrated Webviews](#integrated_webviews)| | | | | |
-| [Dropdown Menu](#dropdown_menu)| | | | | |
+| [Basic Attachments](#basic_attachments)|x|x|x|x|x|
+| [Attachments Including Buttons](#attachments_including_buttons)|x|x|x|x|x|
+| [Buttons](#buttons)|x|x|x|x|x|
+| [Special Buttons](#special_buttons)|x|x|x| | |
+| [List Template](#list_template)|x| | | | |
+| [Carousel](#carousel)|x| | | |x|
+| [Menu Above/Below Composer](#composer_menu)|x|x|x|x|x|
+| [Integrated Webviews](#integrated_webviews)|x| | | | |
+| [Dropdown Menu](#dropdown_menu)| | | |x| |
 
 <a name="basic_attachments"></a>
 ## Basic Attachments 
