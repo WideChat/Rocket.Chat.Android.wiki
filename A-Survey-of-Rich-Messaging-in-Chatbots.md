@@ -92,7 +92,7 @@ Below is another example of a carousel in Messenger with an attachment with butt
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_vertical.png]]
 
-Note: while documentation indicates horizontal carousel supported in other platforms besides Messenger, thus far have not actually found an example in the wild. Will update if/when that changes.
+Note: the documentation of some platforms calls vertical displays of attachments/cards also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
 
 <a name="composer_menu"></a>
 ## Menu Above/Below Composer 
