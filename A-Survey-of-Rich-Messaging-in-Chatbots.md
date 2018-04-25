@@ -6,10 +6,10 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 
 | Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Basic Attachments|           |     |
+| [Basic Attachments](#basic_attachments)|           |     |
 | Attachments Including Buttons|           |      |
 
-## Basic Attachments
+## Basic Attachments <a name="basic_attachments"></a>
 
 This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does provide a hyperlink so the user can click and open up some web page.
 
