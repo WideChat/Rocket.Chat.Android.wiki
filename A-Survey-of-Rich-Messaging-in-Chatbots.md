@@ -75,11 +75,7 @@ One of Kik's Suggested Response button options is something called [Friend Picke
 <a name="list_template"></a>
 ## List Template 
 
-Multiple attachments vertically displayed. The Microsoft Bot Framework docs refer to this as list layout. When non-carousel (see below) this appears to be standard across platforms. Here is list layout of some articles in Telegram and Slack:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_list_layout.png]]   [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_list_layout.png]]
-
-Messenger calls its version of this [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list) with a few different layout options. 
+Messenger has a template for more elaborately displaying attachments/cards vertically than the standard list layout -- which is just attachments/cards displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
 
@@ -121,13 +117,10 @@ In Telegram and others the menu placement depends on the bot it seems. For Swell
 As [this](https://www.viber.com/blog/2017-06-12/best-viber-chatbots-you-should-already-be-following/) shows,
 Viber chatbots are also extensively using the real estate below the composer for buttons, menus, and images.
 
-
 <a name="integrated_webviews"></a>
 ## Integrated Webviews 
 
 The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
-
-<TODO: get a clearer version of below>
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview.png]]
 
@@ -139,10 +132,6 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 Slack has a feature called [Message Menus](https://api.slack.com/docs/message-menus) which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_message_menu.png]]
-
-<TODO: should stickers be added to this? (Telegram at the least: https://core.telegram.org/bots/2-0-intro#new-types-of-content)>
-<TODO: mention Kik's message types structure somewhere: https://dev.kik.com/#/docs/messaging#message-formats>
-<TODO: add where slash command menus are supported?> 
 
 ## Resources and Further Notes
 
