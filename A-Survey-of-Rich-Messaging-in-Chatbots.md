@@ -45,7 +45,7 @@ Buttons in chatbots have a wide range of styles and placements.
 
 #### Horizontal Buttons
 
-Here's an example of horizontal buttons in Slack. And below that are more in Messenger's [Quick Replies](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
+Below are a couple horizontal buttons in Slack followed by other examples from Messenger's [Quick Replies](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]
 
