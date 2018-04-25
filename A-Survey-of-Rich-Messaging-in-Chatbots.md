@@ -41,7 +41,7 @@ So far we've seen four types of actions that occur on click of buttons:
 
 ### Button Examples
 
-Buttons in chatbots have a wide range of styles and placements. Besides these examples of horizontal and vertically aligned buttons, there is also variation in where buttons appear in relation to the composer. Bots in Telegram, Kick, and Viber seem to be making extensive use of buttons below the composer. Examples of this below under [Menu Above/Below Composer](#composer_menu).  
+Buttons in chatbots have a wide range of styles and placements. Besides these examples of horizontal and vertically aligned buttons, there is also variation in where buttons appear in relation to the composer. Bots in Telegram, Kick, and Viber seem to be making extensive use of buttons below the composer. See [Menu Above/Below Composer](#composer_menu) for examples.  
 
 #### Horizontal Buttons
 
