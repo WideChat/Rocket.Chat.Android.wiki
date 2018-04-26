@@ -57,7 +57,7 @@ Here's an example from Telegram of buttons listed vertically at the bottom of an
 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
-Messenger's [button template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/button) uses vertical buttons. Attaching three of these is supported in Messenger. Other platforms don't seem to have that limitation on the number of vertically listed buttons:
+Messenger's [button template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/button) uses vertical buttons. Attaching three of these is supported in Messenger (Other platforms don't seem to have that limitation on the number of vertically listed buttons):
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
 
