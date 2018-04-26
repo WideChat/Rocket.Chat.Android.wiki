@@ -93,7 +93,7 @@ Note: the documentation of some platforms calls vertical displays of attachments
 <a name="content_below_composer"></a>
 ## Content Below Composer 
 
-Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer.
+Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer. Here are examples from Telegram and Viber:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
 
