@@ -70,7 +70,7 @@ Messenger has a number of similarly-formed pre-defined [message templates](https
 
 Telegram has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location.
 
-One of Kik's Suggested Response button options is something called [Friend Picker](https://dev.kik.com/#/docs/messaging#friend-picker-response-object) that can be used to invite friends to a bot.
+One of Kik's [Suggested Repsonses](https://dev.kik.com/#/docs/messaging#suggested-response-keyboard) button options is something called [Friend Picker](https://dev.kik.com/#/docs/messaging#friend-picker-response-object) that can be used to invite friends to a bot.
 
 <a name="list_template"></a>
 ## List Template 
