@@ -10,7 +10,7 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | [Special Buttons](#special_buttons)|x|x|x| | |
 | [List Template](#list_template)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
-| [Menu Above/Below Composer](#composer_menu)|x|x|x|x|x|
+| [Content Below Composer](#content_below_composer)|x|x|x|x|x|
 | [Integrated Webviews](#integrated_webviews)|x| | | | |
 | [Dropdown Menu](#dropdown_menu)| | | |x| |
 
@@ -90,8 +90,8 @@ Below is another example of a carousel in Messenger with an attachment with butt
 
 Note: the documentation of some platforms calls vertical displays of attachments/cards also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
 
-<a name="composer_menu"></a>
-## Menu Above/Below Composer 
+<a name="content_below_composer"></a>
+## Content Below Composer 
 
 Menu choices above or below the composer box. In Messenger this is referred to as a Persistent Menu.
 
