@@ -102,7 +102,7 @@ Messenger by contrast supports what it calls a [Persistent Menu](https://develop
 
 The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_swelly_profile.png]]
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
 
 Thus far Messenger is the only chat with this webview functionality that we've seen. 
 
