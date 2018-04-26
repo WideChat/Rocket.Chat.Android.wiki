@@ -93,20 +93,15 @@ Note: the documentation of some platforms calls vertical displays of attachments
 <a name="content_below_composer"></a>
 ## Content Below Composer 
 
-Menu choices above or below the composer box. In Messenger this is referred to as a Persistent Menu.
+Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer.
 
-In Kik and Messenger the menu is below the composer (Note: Metagon doesn't exist for Messenger so it has a different menu example than the others in the screenshot. But all Messenger ones follow this same pattern - a couple menu items and then "More" to others):
+
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/kik_below_composer_menu.png]] 
+
+Messenger by contrast has what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) -- an always-on menu. It follows the below pattern of a couple menu items and then "More" with arrow to others):
+
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
-
-
-In Slack and Telegram the menu appears above the composer for Metagon:
-
-
- [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_below_composer_menu.png]] 
- [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
-
 
 In Telegram and others the menu placement depends on the bot it seems. For Swelly it's below the composer (note the icons in the buttons in this case):
 
