@@ -95,7 +95,7 @@ Note: the documentation of some platforms calls vertical displays of attachments
 
 Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer.
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]] 
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
 
 Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with arrow to others):
 
