@@ -53,15 +53,13 @@ Below are a couple horizontal buttons in Slack followed by other examples from M
 
 #### Vertical Buttons
 
-The following are two examples of buttons listed vertically at the bottom of attachments/cards in Telegram and Messenger. 
+Here's an example from Telegram of buttons listed vertically at the bottom of an attachment/card. 
 
- [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_url_button.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_url_button.png]]
+ [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
-Messenger's general button template uses vertical buttons. While attaching three of these is supported in Messenger, other platforms don't seem to have that limitation on the number of vertically listed buttons:
+Messenger's [button template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/button) uses vertical buttons. Attaching three of these is supported in Messenger, other platforms don't seem to have that limitation on the number of vertically listed buttons:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
-
-More vertically listed button examples below at [Menu Above/Below Composer](#composer_menu).
 
 <a name="special_buttons"></a>
 ### Special Buttons 
