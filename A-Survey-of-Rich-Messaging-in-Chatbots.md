@@ -10,7 +10,7 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | [Special Buttons](#special_buttons)|x|x|x| | |
 | [List Template](#list_template)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
-| [Content Below Composer](#content_below_composer)|x|x|x| |x|
+| [Rich Messages Below Composer](#rich_messages_below_composer)|x|x|x| |x|
 | [Integrated Webviews](#integrated_webviews)|x| | | | |
 | [Dropdown Menu](#dropdown_menu)| | | |x| |
 
@@ -29,15 +29,6 @@ This is an image with a button or buttons associated with it and when the button
 These are clickable words possibly with styling and an image/icon associated with it. 
 
 Currently Rocket.chat has [command words](https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
-
-### Actions Upon Button Click
-
-So far we've seen four types of actions that occur on click of buttons:
-
-1. send a message into the chat window
-2. send a message back to the bot but do not display it in the chat window
-3. open up a new web page via a url
-4. a configurably sizable webview in front of the chat window
 
 ### Button Examples
 
@@ -60,6 +51,15 @@ Here's an example from Telegram of buttons listed vertically at the bottom of an
 Messenger's [button template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/button) uses vertical buttons. Attaching three of these is supported in Messenger (Other platforms don't seem to have that limitation on the number of vertically listed buttons):
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
+
+### Actions Upon Button Click
+
+So far we've seen four types of actions that occur on click of buttons:
+
+1. send a message into the chat window
+2. send a message back to the bot but do not display it in the chat window
+3. open up a new web page via a url
+4. a configurably sizable webview in front of the chat window
 
 <a name="special_buttons"></a>
 ### Special Buttons 
@@ -86,8 +86,8 @@ An array of attachments/cards can be displayed left to right with a slider -- [F
 
 Note: the documentation of some platforms calls vertical displays of attachments/cards also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
 
-<a name="content_below_composer"></a>
-## Content Below Composer 
+<a name="rich_messages_below_composer"></a>
+## Rich Messages Below Composer 
 
 Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer. Here are examples from Telegram and Viber:
 
@@ -100,7 +100,7 @@ Messenger by contrast supports what it calls a [Persistent Menu](https://develop
 <a name="integrated_webviews"></a>
 ## Integrated Webviews 
 
-The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc.
+The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc. The height of the webview when it opens is configurable:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
 
