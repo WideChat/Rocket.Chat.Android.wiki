@@ -10,7 +10,7 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | [Special Buttons](#special_buttons)|x|x|x| | |
 | [List Template](#list_template)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
-| [Content Below Composer](#content_below_composer)|x|x|x|x|x|
+| [Content Below Composer](#content_below_composer)|x|x|x| |x|
 | [Integrated Webviews](#integrated_webviews)|x| | | | |
 | [Dropdown Menu](#dropdown_menu)| | | |x| |
 
@@ -97,16 +97,9 @@ Of the surveyed platforms, only Slack doesn't appear to support bot content belo
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]] 
 
-Messenger by contrast has what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) -- an always-on menu. It follows the below pattern of a couple menu items and then "More" with arrow to others):
+Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with arrow to others):
 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
-
-In Telegram and others the menu placement depends on the bot it seems. For Swelly it's below the composer (note the icons in the buttons in this case):
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]
-
-As [this](https://www.viber.com/blog/2017-06-12/best-viber-chatbots-you-should-already-be-following/) shows,
-Viber chatbots are also extensively using the real estate below the composer for buttons, menus, and images.
 
 <a name="integrated_webviews"></a>
 ## Integrated Webviews 
