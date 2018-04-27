@@ -53,10 +53,10 @@ Messenger's [button template](https://developers.facebook.com/docs/messenger-pla
 
 So far we've seen four types of actions that occur on click of buttons:
 
-1. send a message into the chat window
-2. send a message back to the bot but do not display it in the chat window
-3. open up a new web page via a url
-4. [a configurably sizable webview](#integrated_webviews) in front of the chat window
+1. Send a message into the chat window
+2. Send a message back to the bot but do not display it in the chat window
+3. Open up a new web page via a url
+4. A configurably sizable webview in front of the chat window. See [Integrated Webview](#integrated_webviews) below.
 
 <a name="special_buttons"></a>
 ### Special Buttons 
