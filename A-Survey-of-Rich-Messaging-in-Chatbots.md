@@ -7,7 +7,6 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | [Basic Attachments](#basic_attachments)|x|x|x|x|x|
 | [Attachments Including Buttons](#attachments_including_buttons)|x|x|x|x|x|
 | [Buttons](#buttons)|x|x|x|x|x|
-| [Special Buttons](#special_buttons)|x|x|x| | |
 | [List Template](#list_template)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
 | [Rich Messages Below Composer](#rich_messages_below_composer)|x|x|x| |x|
@@ -57,7 +56,7 @@ So far we've seen four types of actions that occur on click of buttons:
 1. send a message into the chat window
 2. send a message back to the bot but do not display it in the chat window
 3. open up a new web page via a url
-4. a configurably sizable webview in front of the chat window
+4. [a configurably sizable webview](#integrated_webviews) in front of the chat window
 
 <a name="special_buttons"></a>
 ### Special Buttons 
