@@ -6,7 +6,7 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [Basic Attachments](#basic_attachments)|x|x|x|x|x|
 | [Attachments With Buttons](#attachments_with_buttons)|x|x|x|x|x|
-| [Attachments With Audio/Video](#attachments_with_audio_video)|x| | | | |
+| [Attachments With Audio/Video](#attachments_with_audio_video)|x|x|x|x|x|
 | [Attachments With Embedded List](#attachments_with_embedded_list)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
 | [Buttons](#buttons)|x|x|x|x|x|
