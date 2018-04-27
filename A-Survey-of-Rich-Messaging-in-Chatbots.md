@@ -6,11 +6,11 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [Basic Attachments](#basic_attachments)|x|x|x|x|x|
 | [Attachments Including Buttons](#attachments_including_buttons)|x|x|x|x|x|
-| [Buttons](#buttons)|x|x|x|x|x|
 | [List Template](#list_template)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
 | [Rich Messages Below Composer](#rich_messages_below_composer)|x|x|x| |x|
 | [Integrated Webviews](#integrated_webviews)|x| | | | |
+| [Buttons](#buttons)|x|x|x|x|x|
 | [Dropdown Menu](#dropdown_menu)| | | |x| |
 
 <a name="basic_attachments"></a>
@@ -25,6 +25,42 @@ This is the simplest form of rich message. It has no buttons that allow a user t
 This is an image with a button or buttons associated with it and when the button is clicked it performs an action:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
+
+<a name="list_template"></a>
+## List Template 
+
+Messenger has a template for more elaborately displaying attachments/cards vertically than the standard list layout -- which is just attachments/cards displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
+
+<a name="carousel"></a>
+## Carousel 
+
+An array of attachments/cards can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. Messenger supports up to ten templates/cards/attachments in a carousel.
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
+
+Note: the documentation of some platforms calls vertical displays of attachments/cards also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
+
+<a name="rich_messages_below_composer"></a>
+## Rich Messages Below Composer 
+
+Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer. Here are examples from Telegram and Viber:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
+
+Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with an arrow to others):
+
+ [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
+
+<a name="integrated_webviews"></a>
+## Integrated Webviews 
+
+The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc. The height of the webview when it opens is configurable:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
+
+Thus far Messenger is the only chat with this webview functionality that we've seen.
 
 <a name="buttons"></a>
 ## Buttons 
@@ -65,43 +101,7 @@ Messenger has a number of similarly-formed pre-defined [message templates](https
 
 Telegram has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location.
 
-One of Kik's [Suggested Repsonses](https://dev.kik.com/#/docs/messaging#suggested-response-keyboard) button options is something called [Friend Picker](https://dev.kik.com/#/docs/messaging#friend-picker-response-object) that can be used to invite friends to a bot.
-
-<a name="list_template"></a>
-## List Template 
-
-Messenger has a template for more elaborately displaying attachments/cards vertically than the standard list layout -- which is just attachments/cards displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
-
-<a name="carousel"></a>
-## Carousel 
-
-An array of attachments/cards can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. Messenger supports up to ten templates/cards/attachments in a carousel.
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
-
-Note: the documentation of some platforms calls vertical displays of attachments/cards also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
-
-<a name="rich_messages_below_composer"></a>
-## Rich Messages Below Composer 
-
-Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer. Here are examples from Telegram and Viber:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
-
-Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with an arrow to others):
-
- [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
-
-<a name="integrated_webviews"></a>
-## Integrated Webviews 
-
-The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc. The height of the webview when it opens is configurable:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
-
-Thus far Messenger is the only chat with this webview functionality that we've seen. 
+One of Kik's [Suggested Repsonses](https://dev.kik.com/#/docs/messaging#suggested-response-keyboard) button options is something called [Friend Picker](https://dev.kik.com/#/docs/messaging#friend-picker-response-object) that can be used to invite friends to a bot. 
 
 <a name="dropdown_menu"></a>
 ## Dropdown Menu 
