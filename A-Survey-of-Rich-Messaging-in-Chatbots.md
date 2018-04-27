@@ -30,15 +30,9 @@ This is an image with a button or buttons associated with it and when the button
 <a name="buttons"></a>
 ## Buttons 
 
-These are clickable words possibly with styling and an image/icon associated with it. 
+These are clickable words or graphics possibly with styling and an image/icon associated with it. Currently Rocket.chat has command words that operates similarly in a rudimentary way. Buttons in chatbots have a wide range of styles and placements. 
 
-Currently Rocket.chat has [command words](https://github.com/PropertyUX/rocketchat-commandwords) that operates similarly in a rudimentary way.
-
-### Button Examples
-
-Buttons in chatbots have a wide range of styles and placements. Besides these examples of horizontal and vertically aligned buttons, there is also variation in where buttons appear in relation to the composer. Bots in Telegram, Kick, and Viber seem to be making extensive use of buttons below the composer. See [Menu Above/Below Composer](#composer_menu) for examples.  
-
-#### Horizontal Buttons
+### Horizontal Buttons
 
 Below are a couple horizontal buttons in Slack followed by other examples from Messenger's [Quick Replies](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
 
@@ -46,7 +40,7 @@ Below are a couple horizontal buttons in Slack followed by other examples from M
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
-#### Vertical Buttons
+### Vertical Buttons
 
 Here's an example from Telegram of buttons listed vertically at the bottom of an attachment/card. 
 
