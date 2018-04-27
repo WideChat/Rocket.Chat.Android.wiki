@@ -6,7 +6,7 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [Basic Attachments](#basic_attachments)|x|x|x|x|x|
 | [Attachments Including Buttons](#attachments_including_buttons)|x|x|x|x|x|
-| [List Template](#list_template)|x| | | | |
+| [Attachments With Embedded List](#attachments_with_embedded_list)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
 | [Rich Messages Below Composer](#rich_messages_below_composer)|x|x|x| |x|
 | [Integrated Webviews](#integrated_webviews)|x| | | | |
@@ -26,8 +26,8 @@ This is an image with a button or buttons associated with it and when the button
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
 
-<a name="list_template"></a>
-## List Template 
+<a name="attachments_with_embedded_list"></a>
+## Attachments With Embedded List 
 
 Messenger has a template for more elaborately displaying attachments/cards vertically than the standard list layout -- which is just attachments/cards displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
 
