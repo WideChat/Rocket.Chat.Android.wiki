@@ -128,7 +128,7 @@ Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframewo
 
 ### Viber/Messenger/Telegram Element Comparison
 
-A [survey](https://singularika.com/chatbots/interface_elements/) of elements of Viber, Messenger, and Telegram. Includes Audio and Video. Note: this refers to Quick Replies in Telegram. Will update the Quick Reply section above if this is confirmed elsewhere.
+A [survey](https://singularika.com/chatbots/interface_elements/) of elements of Viber, Messenger, and Telegram. Includes Audio and Video. 
 
 ### Notes On Slack
 
