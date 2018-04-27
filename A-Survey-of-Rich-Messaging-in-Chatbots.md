@@ -8,10 +8,10 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | [Attachments Including Buttons](#attachments_including_buttons)|x|x|x|x|x|
 | [Attachments With Embedded List](#attachments_with_embedded_list)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
-| [Rich Messages Below Composer](#rich_messages_below_composer)|x|x|x| |x|
-| [Integrated Webviews](#integrated_webviews)|x| | | | |
 | [Buttons](#buttons)|x|x|x|x|x|
 | [Dropdown Menu](#dropdown_menu)| | | |x| |
+| [Rich Messages Below Composer](#rich_messages_below_composer)|x|x|x| |x|
+| [Integrated Webviews](#integrated_webviews)|x| | | | |
 
 <a name="basic_attachments"></a>
 ## Basic Attachments 
@@ -20,7 +20,8 @@ This is the simplest form of rich message. It has no buttons that allow a user t
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_basic_attachment1.png]]
 
-## Attachments Including Buttons <a name="attachments_including_buttons"></a>
+<a name="attachments_including_buttons"></a>
+## Attachments Including Buttons 
 
 This is an image with a button or buttons associated with it and when the button is clicked it performs an action:
 
@@ -41,26 +42,6 @@ An array of attachments/cards can be displayed left to right with a slider -- [F
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
 Note: the documentation of some platforms calls vertical displays of attachments/cards also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
-
-<a name="rich_messages_below_composer"></a>
-## Rich Messages Below Composer 
-
-Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer. Here are examples from Telegram and Viber:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
-
-Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with an arrow to others):
-
- [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
-
-<a name="integrated_webviews"></a>
-## Integrated Webviews 
-
-The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc. The height of the webview when it opens is configurable:
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
-
-Thus far Messenger is the only chat with this webview functionality that we've seen.
 
 <a name="buttons"></a>
 ## Buttons 
@@ -109,6 +90,27 @@ One of Kik's [Suggested Repsonses](https://dev.kik.com/#/docs/messaging#suggeste
 Slack has a feature called [Message Menus](https://api.slack.com/docs/message-menus) which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_message_menu.png]]
+
+
+<a name="rich_messages_below_composer"></a>
+## Rich Messages Below Composer 
+
+Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer. Here are examples from Telegram and Viber:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
+
+Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with an arrow to others):
+
+ [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
+
+<a name="integrated_webviews"></a>
+## Integrated Webviews 
+
+The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc. The height of the webview when it opens is configurable:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
+
+Thus far Messenger is the only chat with this webview functionality that we've seen.
 
 ## Resources and Further Notes
 
