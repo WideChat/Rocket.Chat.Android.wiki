@@ -24,10 +24,10 @@ This is the simplest form of rich message. It has no buttons that allow a user t
 
 This is an image with a button or buttons associated with it and when the button is clicked it performs an action:
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
-
 <a name="attachments_with_embedded_list"></a>
 ## Attachments With Embedded List 
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
 
 Messenger has a template for more elaborately displaying attachments/cards vertically than the standard list layout -- which is just attachments/cards displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
 
