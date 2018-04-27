@@ -5,7 +5,8 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [Basic Attachments](#basic_attachments)|x|x|x|x|x|
-| [Attachments Including Buttons](#attachments_including_buttons)|x|x|x|x|x|
+| [Attachments With Buttons](#attachments_with_buttons)|x|x|x|x|x|
+| [Attachments With Audio/Video](#attachments_with_audio_video)|x| | | | |
 | [Attachments With Embedded List](#attachments_with_embedded_list)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
 | [Buttons](#buttons)|x|x|x|x|x|
@@ -20,10 +21,13 @@ This is the simplest form of rich message. It has no buttons that allow a user t
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_basic_attachment1.png]]
 
-<a name="attachments_including_buttons"></a>
-## Attachments Including Buttons 
+<a name="attachments_with_buttons"></a>
+## Attachments With Buttons 
 
 This is an image with a button or buttons associated with it and when the button is clicked it performs an action:
+
+<a name="attachments_with_audio_video"></a>
+## Attachments With Audio/Video 
 
 <a name="attachments_with_embedded_list"></a>
 ## Attachments With Embedded List 
