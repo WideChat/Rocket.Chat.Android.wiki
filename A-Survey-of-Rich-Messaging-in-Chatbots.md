@@ -17,7 +17,9 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 <a name="basic_attachments"></a>
 ## Basic Attachments 
 
-This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does provide a hyperlink so the user can click and open up some web page.
+This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does provide a hyperlink so the user can click and open up some web page:
+
+https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_basic_attachment.png
 
 ## Attachments Including Buttons <a name="attachments_including_buttons"></a>
 
