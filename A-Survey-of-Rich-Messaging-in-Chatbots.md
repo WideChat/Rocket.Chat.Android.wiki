@@ -26,6 +26,8 @@ This is the simplest form of rich message. It has no buttons that allow a user t
 
 This is an image with a button or buttons associated with it and when the button is clicked it performs an action:
 
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_attachment_with_buttons.png]]
+
 <a name="attachments_with_audio_video"></a>
 ## Attachments With Audio/Video 
 
