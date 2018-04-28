@@ -32,7 +32,9 @@ This is an image with a button or buttons associated with it and when the button
 ## Attachments With Audio/Video 
 
 <a name="attachments_with_embedded_list"></a>
-## Attachments With Embedded List 
+## Attachments With Embedded List
+
+Explanation text
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
 
