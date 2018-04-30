@@ -130,11 +130,11 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 
 ### Message Specifications
 
-[Kik](https://dev.kik.com/#/docs/messaging)
-[Messenger](https://developers.facebook.com/docs/messenger-platform/send-messages)
-[Slack](https://api.slack.com/docs/messages)
-[Telegram](https://core.telegram.org/bots/api)
-[Viber](https://developers.viber.com/docs/api/rest-bot-api/)
+[Kik](https://dev.kik.com/#/docs/messaging)<br/>
+[Messenger](https://developers.facebook.com/docs/messenger-platform/send-messages)<br/>
+[Slack](https://api.slack.com/docs/messages)<br/>
+[Telegram](https://core.telegram.org/bots/api)<br/>
+[Viber](https://developers.viber.com/docs/api/rest-bot-api/)<br/>
 
 ### Channel Inspector
 
