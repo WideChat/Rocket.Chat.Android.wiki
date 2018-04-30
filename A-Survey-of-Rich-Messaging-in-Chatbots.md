@@ -122,6 +122,14 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 
 ## Resources and Further Notes
 
+### Message Specifications
+
+[Kik](https://dev.kik.com/#/docs/messaging)
+[Messenger](https://developers.facebook.com/docs/messenger-platform/send-messages)
+[Slack](https://api.slack.com/docs/messages)
+[Telegram](https://core.telegram.org/bots/api)
+[Viber](https://developers.viber.com/docs/api/rest-bot-api/)
+
 ### Channel Inspector
 
 Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1) in which you can see what different bot features -- carousel, buttons, etc -- look like in different platforms.
