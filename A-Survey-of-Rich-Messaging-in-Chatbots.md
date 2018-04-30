@@ -31,6 +31,10 @@ This is an image with a button or buttons associated with it and when the button
 <a name="attachments_with_audio_video"></a>
 ## Attachments With Audio/Video 
 
+A Telegram rich message with audio:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_audio_message.png]]
+
 <a name="attachments_with_embedded_list"></a>
 ## Attachments With Embedded List
 
