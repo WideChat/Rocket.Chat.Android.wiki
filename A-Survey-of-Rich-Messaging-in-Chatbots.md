@@ -100,12 +100,18 @@ Slack has a feature called [Message Menus](https://api.slack.com/docs/message-me
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_message_menu.png]]
 
 
-<a name="rich_messages_below_composer"></a>
-## Rich Messages Below Composer 
+<a name="rich_messaging_below_composer"></a>
+## Rich Messaging Below Composer 
 
-Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer. Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer. Here are examples from Telegram and Viber:
+Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer.
+
+### Custom Keyboard
+
+Kik, Telegram, and Viber make extensive use of this real estate. In these platforms the content below the composer often changes based on button selection or what the user enters in the composer. Here are examples from Telegram and Viber:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
+
+### Persistent Menu
 
 Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with an arrow to others):
 
