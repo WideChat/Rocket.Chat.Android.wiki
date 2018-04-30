@@ -11,7 +11,7 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | [Carousel](#carousel)|x| | | |x|
 | [Buttons](#buttons)|x|x|x|x|x|
 | [Dropdown Menu](#dropdown_menu)| | | |x| |
-| [Rich Messages Below Composer](#rich_messages_below_composer)|x|x|x| |x|
+| [Rich Messaging Below Composer](#rich_messaging_below_composer)|x|x|x| |x|
 | [Integrated Webviews](#integrated_webviews)|x| | | | |
 
 <a name="basic_attachments"></a>
