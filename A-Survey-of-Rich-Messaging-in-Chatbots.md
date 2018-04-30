@@ -4,10 +4,10 @@ Note: The terms used for rich message pieces varies across platforms. "Attachmen
 
 | Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| [Basic Attachments](#basic_attachments)|x|x|x|x|x|
-| [Attachments With Buttons](#attachments_with_buttons)|x|x|x|x|x|
-| [Attachments With Audio/Video](#attachments_with_audio_video)|x|x|x|x|x|
-| [Attachments With Embedded List](#attachments_with_embedded_list)|x| | | | |
+| [Basic Rich Message](#basic_rich_message)|x|x|x|x|x|
+| [Rich Message With Buttons](#rich_message_with_buttons)|x|x|x|x|x|
+| [Rich Message With Audio/Video](#rich_message_with_audio_video)|x|x|x|x|x|
+| [Rich Message With Embedded List](#rich_message_with_embedded_list)|x| | | | |
 | [Carousel](#carousel)|x| | | |x|
 | [Buttons](#buttons)|x|x|x|x|x|
 | [Dropdown Menu](#dropdown_menu)| | | |x| |
@@ -39,25 +39,25 @@ A viber message with video:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_video_message.png]]
 
-<a name="attachments_with_embedded_list"></a>
+<a name="rich_message_with_embedded_list"></a>
 ## Rich Message With Embedded List
 
 Rich messages can contain multiple UI items, and how these items are referred to varies across platforms. We're using the term Embedded List for messages with a list of elements. In the below example from Messenger 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
 
-Messenger has a template for more elaborately displaying attachments/cards/slides vertically than the standard list layout -- which is just attachments/cards displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
+Messenger has a template for more elaborately displaying elements vertically than the standard list layout -- list layout being just cards/attachments/slides displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
 
 <a name="carousel"></a>
 ## Carousel 
 
-A list of attachments/cards can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. 
+A list of cards/attachments/slides can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
-Note: the documentation of some platforms calls vertical displays of attachments/cards also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
+Note: the documentation of some platforms calls vertical displays of cards/attachments/slides also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
 
 <a name="buttons"></a>
 ## Buttons 
@@ -74,7 +74,7 @@ Below are a couple horizontal buttons in Slack followed by other examples from M
 
 ### Vertical Buttons
 
-Here's an example from Telegram of buttons listed vertically at the bottom of an attachment/card. 
+Here's an example from Telegram of buttons listed vertically. 
 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
@@ -148,7 +148,7 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 
 Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1) in which you can see what different bot features -- carousel, buttons, etc -- look like in different platforms.
 
-### bot list sites
+### Bot List Sites
 
 [https://chatbottle.co/](https://chatbottle.co/) and [https://botlist.co/](https://botlist.co/) have a searchable list of thousands of bots. The results list the platforms in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across platforms. You can also filter the search to only give bots supported in a desired platform (filter for Kik bots for example).
 
