@@ -1,7 +1,5 @@
 This is a survey of rich message types across popular chat platforms -- sometimes referred to as channels in the chatbot context -- to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece with select screenshots to aid in deciding what should be added to Rocket.chat.
 
-Note: The terms used for rich message pieces varies across platforms. "Attachment", "card", "slide" in the documentation of many platforms.
-
 | Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [Basic Rich Message](#basic_rich_message)|x|x|x|x|x|
@@ -46,7 +44,7 @@ Rich messages often contain multiple UI items, and how these items are referred 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
 
-Messenger has a template for more elaborately displaying elements vertically than the standard list layout -- list layout being just cards/attachments/slides displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
+Messenger has a template for more elaborately displaying elements vertically than the standard list layout -- list layout being just cards/slides displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
 
@@ -55,11 +53,11 @@ Slack uses the term attachments for its list of items in a message. For example 
 <a name="carousel"></a>
 ## Carousel 
 
-A list of cards/attachments/slides can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. 
+A list of cards/slides can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
-Note: the documentation of some platforms calls vertical displays of cards/attachments/slides also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
+Note: the documentation of some platforms calls vertical displays of cards/slides also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
 
 <a name="buttons"></a>
 ## Buttons 
