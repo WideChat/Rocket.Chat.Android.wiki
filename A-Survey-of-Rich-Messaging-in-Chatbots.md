@@ -105,7 +105,7 @@ Slack has a feature called [Message Menus](https://api.slack.com/docs/message-me
 
 Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer.
 
-### Custom Keyboard
+### Custom Keyboards
 
 Kik, Telegram, and Viber have a feature called custom keyboards which is a special keyboard with predefined reply options or actions. Here are a couple examples from Telegram and Viber:
 
