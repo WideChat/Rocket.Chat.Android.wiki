@@ -15,7 +15,7 @@ This is a survey of rich message types across popular chat platforms -- sometime
 <a name="basic_rich_message"></a>
 ## Basic Rich Message
 
-This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, and link:
+This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, and link and is variously referred to as card or slide or attachment. We've chosen to stay away from attachment below in order to distinguish it from a file that a user may upload into a chat window.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_basic_attachment1.png]]
 
