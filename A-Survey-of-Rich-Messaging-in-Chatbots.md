@@ -98,7 +98,7 @@ So far we've seen four types of actions that occur on click of buttons:
 
 Messenger has a number of similarly-formed pre-defined [message templates](https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) for actions like Buy, Share, Call, Play Game, etc that then go to built-in follow-on actions like a checkout dialog in the case of Buy.
 
-Telegram has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location.
+Telegram has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location. Another Telegram example is if a message is sent with a game content type then there is a built in "play _GameName_" button.
 
 One of Kik's [Suggested Repsonses](https://dev.kik.com/#/docs/messaging#suggested-response-keyboard) button options is something called [Friend Picker](https://dev.kik.com/#/docs/messaging#friend-picker-response-object) that can be used to invite friends to a bot. 
 
