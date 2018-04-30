@@ -42,7 +42,7 @@ A viber message with video:
 <a name="rich_message_with_embedded_list"></a>
 ## Rich Message With Embedded List
 
-Rich messages often contain multiple UI items, and how these items are referred to varies across platforms. We're using the term Embedded List for messages with a list of items. In the below example from Messenger the message contains an image, title, subtitle, url, three vertical buttons, and three horizontal buttons.
+Rich messages often contain multiple UI items, and how these items are referred to varies across platforms. We're using the term Embedded List for messages that contain a list of items. In the below example from Messenger the message contains an image, title, subtitle, url, three vertical buttons, and three horizontal buttons.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
 
