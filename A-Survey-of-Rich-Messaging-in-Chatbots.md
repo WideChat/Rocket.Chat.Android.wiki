@@ -5,7 +5,7 @@ This is a survey of rich message types across popular chat platforms -- sometime
 | [Basic Rich Message](#basic_rich_message)|x|x|x|x|x|
 | [Rich Message With Buttons](#rich_message_with_buttons)|x|x|x|x|x|
 | [Rich Message With Audio/Video](#rich_message_with_audio_video)|x|x|x|x|x|
-| [Rich Message With Embedded List](#rich_message_with_embedded_list)|x| | | | |
+| [Rich Message With Embedded List](#rich_message_with_embedded_list)|x|x|x|x|x|
 | [Carousel](#carousel)|x| | | |x|
 | [Buttons](#buttons)|x|x|x|x|x|
 | [Dropdown Menu](#dropdown_menu)| | | |x| |
@@ -49,6 +49,8 @@ Messenger has a template for more elaborately displaying elements vertically tha
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
 
 Slack uses the term attachments for its list of items in a message. For example a url or a button are attachments. How Slack builds its messages with attachments can be seen and tried out with their [Message Builder](https://api.slack.com/docs/messages/builder?msg=%7B%22text%22%3A%22Would%20you%20like%20to%20play%20a%20game%3F%22%2C%22attachments%22%3A%5B%7B%22text%22%3A%22Choose%20a%20game%20to%20play%22%2C%22fallback%22%3A%22You%20are%20unable%20to%20choose%20a%20game%22%2C%22callback_id%22%3A%22wopr_game%22%2C%22color%22%3A%22%233AA3E3%22%2C%22attachment_type%22%3A%22default%22%2C%22actions%22%3A%5B%7B%22name%22%3A%22game%22%2C%22text%22%3A%22Chess%22%2C%22type%22%3A%22button%22%2C%22value%22%3A%22chess%22%7D%2C%7B%22name%22%3A%22game%22%2C%22text%22%3A%22Falken%27s%20Maze%22%2C%22type%22%3A%22button%22%2C%22value%22%3A%22maze%22%7D%2C%7B%22name%22%3A%22game%22%2C%22text%22%3A%22Thermonuclear%20War%22%2C%22style%22%3A%22danger%22%2C%22type%22%3A%22button%22%2C%22value%22%3A%22war%22%2C%22confirm%22%3A%7B%22title%22%3A%22Are%20you%20sure%3F%22%2C%22text%22%3A%22Wouldn%27t%20you%20prefer%20a%20good%20game%20of%20chess%3F%22%2C%22ok_text%22%3A%22Yes%22%2C%22dismiss_text%22%3A%22No%22%7D%7D%5D%7D%5D%7D).
+
+While Viber, Kik, and Telegram also support Embedded List messages their emphasis seems to be more on using Custom Keyboards for things like buttons, images, etc. See [Custom Keyboards](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots#custom-keyboards) below.
 
 <a name="carousel"></a>
 ## Carousel 
