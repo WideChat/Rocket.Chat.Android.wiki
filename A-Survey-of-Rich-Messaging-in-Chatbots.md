@@ -1,6 +1,6 @@
 This is a survey of rich message types across popular chat platforms -- sometimes referred to as channels in the chatbot context -- to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece with select screenshots to aid in deciding what should be added to Rocket.chat.
 
-Note: "Attachments" below are referred to as "cards" in the documentation of many platforms.
+Note: The terms used for rich message pieces varies across platforms. "Attachment", "card", "slide" in the documentation of many platforms.
 
 | Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -14,22 +14,22 @@ Note: "Attachments" below are referred to as "cards" in the documentation of man
 | [Rich Messaging Below Composer](#rich_messaging_below_composer)|x|x|x| |x|
 | [Integrated Webviews](#integrated_webviews)|x| | | | |
 
-<a name="basic_attachments"></a>
-## Basic Attachments 
+<a name="basic_rich_message"></a>
+## Basic Rich Message
 
 This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, and link:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_basic_attachment1.png]]
 
-<a name="attachments_with_buttons"></a>
-## Attachments With Buttons 
+<a name="rich_message_with_buttons"></a>
+## Rich Message With Buttons 
 
 This is an image with a button or buttons associated with it and when the button is clicked it performs an action:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_attachment_with_buttons1.png]]
 
-<a name="attachments_with_audio_video"></a>
-## Attachments With Audio/Video 
+<a name="rich_message_with_audio_video"></a>
+## Rich Message With Audio/Video 
 
 A Telegram message with audio:
 
@@ -40,20 +40,20 @@ A viber message with video:
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_video_message.png]]
 
 <a name="attachments_with_embedded_list"></a>
-## Attachments With Embedded List
+## Rich Message With Embedded List
 
-Explanation text
+Rich messages can contain multiple UI items, and how these items are referred to varies across platforms. We're using the term Embedded List for messages with a list of elements. In the below example from Messenger 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
 
-Messenger has a template for more elaborately displaying attachments/cards vertically than the standard list layout -- which is just attachments/cards displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
+Messenger has a template for more elaborately displaying attachments/cards/slides vertically than the standard list layout -- which is just attachments/cards displaying vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
 
 <a name="carousel"></a>
 ## Carousel 
 
-An array of attachments/cards can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. 
+A list of attachments/cards can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
