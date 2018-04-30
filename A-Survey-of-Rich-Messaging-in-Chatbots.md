@@ -148,9 +148,9 @@ Thus far Messenger is the only chat with this webview functionality that we've s
 
 Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1) in which you can see what different bot features -- carousel, buttons, etc -- look like in different platforms.
 
-### botlist.co
+### bot list sites
 
-[https://botlist.co/](https://botlist.co/) has a searchable list of thousands of bots. The results list the platforms in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across platforms. You can also filter the search to only give bots supported in a desired platform (filter for Kik bots for example).
+[https://chatbottle.co/](https://chatbottle.co/) and [https://botlist.co/](https://botlist.co/) have a searchable list of thousands of bots. The results list the platforms in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across platforms. You can also filter the search to only give bots supported in a desired platform (filter for Kik bots for example).
 
 ### Viber/Messenger/Telegram Element Comparison
 
