@@ -1,7 +1,7 @@
 Technology | blockchain | two | three
 --- | --- | --- | ---
 web3 | ethereum | - | -
-kin ecosystem | any
+kin ecosystem | any?  kin backed by ethereum/stellar
 blockstack | backed by bitcoin
 embark | ethereum
 coinbase api | bitcoin & ethereum
