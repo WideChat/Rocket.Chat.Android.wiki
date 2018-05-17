@@ -6,5 +6,6 @@ blockstack | any
 embark | ethereum
 coinbase api | bitcoin & ethereum
 eos api | eos |
+ark ecosystem | any
 
 
