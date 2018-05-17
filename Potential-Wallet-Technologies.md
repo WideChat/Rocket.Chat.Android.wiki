@@ -2,7 +2,7 @@ Technology | blockchain | two | three
 --- | --- | --- | ---
 web3 | ethereum | - | -
 kin ecosystem | any
-blockstack | any
+blockstack | bitcoin
 embark | ethereum
 coinbase api | bitcoin & ethereum
 eos api | eos |
