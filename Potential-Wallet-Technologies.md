@@ -9,5 +9,5 @@ eos api | eos |
 ark ecosystem | ark with bridges to others
 mobius | multiple - hosted api
 omisego/ewallet | multiple eventually 
-
+loom network | ethereum sidechains
 
