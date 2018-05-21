@@ -2,6 +2,37 @@ This is a proposed implementation of rich message types in Rocket.chat. It's mea
 
 This implementation adds a `payload` field to the message object described [here](https://rocket.chat/docs/developer-guides/realtime-api/the-message-object/)
 
+The payload field will include a `type` field which will describe the content and can be used by the client to understand how to layout and display the rich message. 
+
+Example JSON of a simple image only message:
+```json
+{
+    "messages": [
+        {
+            "_id": "<message-id>",
+            "rid": "<room-id>",
+            "payload": {
+                    "type": "image",
+                    "image_url": "<imgage-url>",
+                    "image_description": "This is my image!"
+            },
+            "ts": { "$date": 1480377601 },
+            "u": {
+                "_id": "<user-id>",
+                "username": "<username>"
+            },
+            "_updatedAt": { "$date":1480377601 },
+            "editedAt": { "$date": 1480377601 },
+            "editedBy": {
+                "_id": "<user-id>",
+                "username": "<username>"
+            }
+        },
+    ]
+}
+
+
+
 
 | Rich Message Feature | 
 | :--- |
