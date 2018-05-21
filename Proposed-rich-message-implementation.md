@@ -164,12 +164,12 @@ The Elements array contains these fields:
 - `title`: The title to display in the template. (String)
 - `subtitle`: _(Optional)_  The subtitle to display in the template. (String)
 - `image_url`: _(Optional)_ The URL of the image to display in the template. (String)
-- `default_actions`: _(Optional)_ The default action executed when the template is tapped. ccepts the same properties as URL button, except title. (Object)
+- `default_actions`: _(Optional)_ The default action executed when the template is tapped. Accepts the same properties as URL button, except title. (Object)
 - `buttons`: _(Optional)_ An array of buttons to append to the template. A maximum of 3 buttons per element is supported.
 
 ```json
 "payload": {
-  "template_type":"generic",
+  "type":"generic_template",
   "elements":[
      {
       "title":"<TITLE_TEXT>",
