@@ -48,7 +48,6 @@ Below is a list representing the rich message types we intend to implement as a 
 | [Buttons](#buttons)
 | [Generic Template](#basic_rich_message)
 | [Rich Messaging Below Composer](#rich_messaging_below_composer)
-| [Integrated Webviews](#integrated_webviews)
 
 <a name="buttons"></a>
 ## Buttons 
