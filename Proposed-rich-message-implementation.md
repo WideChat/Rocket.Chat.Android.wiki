@@ -1,0 +1,163 @@
+This is a survey of rich message types across popular chat platforms -- sometimes referred to as channels in the chatbot context -- to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece with select screenshots to aid in deciding what should be added to Rocket.chat.
+
+| Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| [Basic Rich Message](#basic_rich_message)|x|x|x|x|x|
+| [Rich Message With Buttons](#rich_message_with_buttons)|x|x|x|x|x|
+| [Rich Message With Audio/Video](#rich_message_with_audio_video)|x|x|x|x|x|
+| [Rich Message With Embedded List](#rich_message_with_embedded_list)|x|x|x|x|x|
+| [Carousel](#carousel)|x| | | |x|
+| [Buttons](#buttons)|x|x|x|x|x|
+| [Dropdown Menu](#dropdown_menu)| | | |x| |
+| [Rich Messaging Below Composer](#rich_messaging_below_composer)|x|x|x| |x|
+| [Integrated Webviews](#integrated_webviews)|x| | | | |
+
+<a name="basic_rich_message"></a>
+## Basic Rich Message
+
+This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, and link and is variously referred to as card or slide or attachment. We've chosen to stay away from attachment below in order to distinguish it from a file that a user may upload into a chat window.
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_basic_attachment1.png]]
+
+<a name="rich_message_with_buttons"></a>
+## Rich Message With Buttons 
+
+This is an image with a button or buttons associated with it and when the button is clicked it performs an action:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_attachment_with_buttons1.png]]
+
+<a name="rich_message_with_audio_video"></a>
+## Rich Message With Audio/Video 
+
+A Telegram message with audio:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_audio_message1.png]]
+
+A viber message with video:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_video_message.png]]
+
+<a name="rich_message_with_embedded_list"></a>
+## Rich Message With Embedded List
+
+Rich messages often contain multiple UI items, and how these items are referred to varies across platforms. We're using the term Embedded List for messages that contain a list of items. In the below example from Messenger the message contains an image, title, subtitle, url, three vertical buttons, and three horizontal buttons.
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_attach_buttons.png]]
+
+Messenger has a template for more elaborately displaying elements vertically than the standard list layout -- list layout being just cards/slides displayed vertically -- called [list template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/list). It has a few different layout options. 
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_list_template.png]]
+
+Slack uses the term attachments for its list of items in a message. For example a url or a button are attachments. How Slack builds its messages with attachments can be seen and tried out with their [Message Builder](https://api.slack.com/docs/messages/builder?msg=%7B%22text%22%3A%22Would%20you%20like%20to%20play%20a%20game%3F%22%2C%22attachments%22%3A%5B%7B%22text%22%3A%22Choose%20a%20game%20to%20play%22%2C%22fallback%22%3A%22You%20are%20unable%20to%20choose%20a%20game%22%2C%22callback_id%22%3A%22wopr_game%22%2C%22color%22%3A%22%233AA3E3%22%2C%22attachment_type%22%3A%22default%22%2C%22actions%22%3A%5B%7B%22name%22%3A%22game%22%2C%22text%22%3A%22Chess%22%2C%22type%22%3A%22button%22%2C%22value%22%3A%22chess%22%7D%2C%7B%22name%22%3A%22game%22%2C%22text%22%3A%22Falken%27s%20Maze%22%2C%22type%22%3A%22button%22%2C%22value%22%3A%22maze%22%7D%2C%7B%22name%22%3A%22game%22%2C%22text%22%3A%22Thermonuclear%20War%22%2C%22style%22%3A%22danger%22%2C%22type%22%3A%22button%22%2C%22value%22%3A%22war%22%2C%22confirm%22%3A%7B%22title%22%3A%22Are%20you%20sure%3F%22%2C%22text%22%3A%22Wouldn%27t%20you%20prefer%20a%20good%20game%20of%20chess%3F%22%2C%22ok_text%22%3A%22Yes%22%2C%22dismiss_text%22%3A%22No%22%7D%7D%5D%7D%5D%7D).
+
+While Viber, Kik, and Telegram also support Embedded List messages their emphasis seems to be more on using Custom Keyboards for things like buttons, images, etc. See [Custom Keyboards](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots#custom-keyboards) below.
+
+<a name="carousel"></a>
+## Carousel 
+
+A list of cards/slides can be displayed left to right with a slider -- [Facebook recommends](https://developers.facebook.com/docs/messenger-platform/send-messages/template/generic) using this only when you think the first one is very likely to be desired and the ones to the right are just possible/recommendations of things the user might be interested in. 
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
+
+Note: the documentation of some platforms calls vertical displays of cards/slides also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
+
+<a name="buttons"></a>
+## Buttons 
+
+These are clickable words or graphics possibly with styling and an image/icon associated with it. Currently Rocket.chat has command words that operates similarly in a rudimentary way. Buttons in chatbots have a wide range of styles and placements. 
+
+### Horizontal Buttons
+
+Below are a couple horizontal buttons in Slack followed by other examples from Messenger's [Quick Replies](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
+
+### Vertical Buttons
+
+Here's an example from Telegram of buttons listed vertically. 
+
+ [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
+
+Messenger's [button template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/button) uses vertical buttons. Attaching three of these is supported in Messenger (Other platforms don't seem to have that limitation on the number of vertically listed buttons):
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
+
+### Actions Upon Button Click
+
+So far we've seen four types of actions that occur on click of buttons:
+
+1. Send a message into the chat window
+2. Send a message back to the bot but do not display it in the chat window
+3. Open up a new web page via a url
+4. A configurably sizable webview in front of the chat window. See [Integrated Webview](#integrated_webviews) below.
+
+<a name="special_buttons"></a>
+### Special Buttons 
+
+Messenger has a number of similarly-formed pre-defined [message templates](https://developers.facebook.com/docs/messenger-platform/send-messages/buttons) for actions like Buy, Share, Call, Play Game, etc that then go to built-in follow-on actions like a checkout dialog in the case of Buy.
+
+Telegram has a couple of these that it calls [special buttons](https://core.telegram.org/bots/2-0-intro#locations-and-numbers). Theirs request the user's phone number and/or location. Another Telegram example is if a message is sent with a game content type then there is a built in "play _GameName_" button.
+
+One of Kik's [Suggested Repsonses](https://dev.kik.com/#/docs/messaging#suggested-response-keyboard) button options is something called [Friend Picker](https://dev.kik.com/#/docs/messaging#friend-picker-response-object) that can be used to invite friends to a bot. 
+
+<a name="dropdown_menu"></a>
+## Dropdown Menu 
+
+Slack has a feature called [Message Menus](https://api.slack.com/docs/message-menus) which supports a dropdown that can be populated with predetermined actions/choices, a list of members, a list of workspaces, etc.
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_message_menu.png]]
+
+
+<a name="rich_messaging_below_composer"></a>
+## Rich Messaging Below Composer 
+
+Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer.
+
+### Custom Keyboards
+
+Kik, Telegram, and Viber have a feature called custom keyboards which is a special keyboard with predefined reply options or actions. Here are a couple examples from Telegram and Viber:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
+
+### Persistent Menu
+
+Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with an arrow to others):
+
+ [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
+
+<a name="integrated_webviews"></a>
+## Integrated Webviews 
+
+The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc. The height of the webview when it opens is configurable:
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
+
+Thus far Messenger is the only chat with this webview functionality that we've seen.
+
+## Resources and Further Notes
+
+### Message Specifications
+
+[Kik](https://dev.kik.com/#/docs/messaging)<br/>
+[Messenger](https://developers.facebook.com/docs/messenger-platform/send-messages)<br/>
+[Slack](https://api.slack.com/docs/messages)<br/>
+[Telegram](https://core.telegram.org/bots/api)<br/>
+[Viber](https://developers.viber.com/docs/api/rest-bot-api/)<br/>
+
+### Channel Inspector
+
+Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1) in which you can see what different bot features -- carousel, buttons, etc -- look like in different platforms.
+
+### Bot List Sites
+
+[https://chatbottle.co/](https://chatbottle.co/) and [https://botlist.co/](https://botlist.co/) have a searchable list of thousands of bots. The results list the platforms in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across platforms. You can also filter the search to only give bots supported in a desired platform (filter for Kik bots for example).
+
+### Viber/Messenger/Telegram Element Comparison
+
+A [survey](https://singularika.com/chatbots/interface_elements/) of elements of Viber, Messenger, and Telegram. Includes Audio and Video. 
+
+### Notes On Slack
+
+[This link](http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html) from last year noting what Slack is lacking in bot support still seems accurate. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, quick replies. 
