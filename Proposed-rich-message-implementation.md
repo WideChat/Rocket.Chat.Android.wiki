@@ -2,10 +2,18 @@ This is a proposed implementation of rich message types in Rocket.chat. It's mea
 
 This implementation adds a `payload` field to [the message object described here](https://rocket.chat/docs/developer-guides/realtime-api/the-message-object/)
 
-The payload contains these fields:
+The payload contains a `type` field:
 - `type`: _(Required)_ The type of content encapsulated in the payload. It is used to describe the content and indicate to the client how to layout and display the rich message.
 
-Example JSON of a simple image only message:
+This document will describe several payload types. Using the payload.type method to describe a rich message should be very extensible and lead to many more potential types moving forward.
+
+Types that we will describe:
+- `image`: An image only.
+- `horizontal_buttons`: An array of button objects to be displayed horizontally on the screen.
+- `vertical_buttons`: An array of button objects to be displayed vertically on the screen.
+- `generic_template`: A basic rich message layout that can include any or all of title, text body, image, link and buttons
+
+Example JSON of a simple image only message showing the use of the payload field:
 ```json
 {
     "messages": [
