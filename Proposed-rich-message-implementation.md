@@ -35,10 +35,69 @@ Below is a list representing a few of the rich message types we are suggesting a
 
 | Rich Message Feature | 
 | :--- |
-| [Basic Rich Message / with and without buttons](#basic_rich_message)
 | [Buttons](#buttons)
+| [Basic Rich Message / with and without buttons](#basic_rich_message)
 | [Rich Messaging Below Composer](#rich_messaging_below_composer)
 | [Integrated Webviews](#integrated_webviews)
+
+<a name="buttons"></a>
+## Buttons 
+
+These are clickable words or graphics possibly with styling and an image/icon associated with it. Currently Rocket.chat has command words that operates similarly in a rudimentary way. Buttons in chatbots have a wide range of styles and placements. 
+
+### Horizontal Buttons
+
+Below are a couple horizontal buttons in Slack followed by other examples from Messenger's [Quick Replies](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
+
+Example JSON using horizontal buttons.
+```json
+"payload":{
+                "type":"horizontal_button",
+                "text":"What do you want to do next?",
+                "buttons":[
+                    {
+                        "type":"web_url",
+                        "title":"<button-text>",
+                        "web_url": "<url-to-open-in-integrated-webview>",
+                        "webview_height_ratio": "<compact | tall | full>",
+                    },
+                    {
+                        "type":"postback",
+                        "title":"<button-text>",
+                        "payload": "<developer-defined-payload>",
+                    },
+                    {
+                        "type":"url",
+                        "title":"<button-text>",
+                        "url": "<url-to-open-in-mobile-browser>",
+                        "image": "<url-to-image-displayed-in-button>"
+                    },       
+                ]
+            },
+```
+
+### Vertical Buttons
+
+Here's an example from Telegram of buttons listed vertically. 
+
+ [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
+
+Messenger's [button template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/button) uses vertical buttons. Attaching three of these is supported in Messenger (Other platforms don't seem to have that limitation on the number of vertically listed buttons):
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
+
+### Actions Upon Button Click
+
+So far we've seen four types of actions that occur on click of buttons:
+
+1. Send a message into the chat window
+2. Send a message back to the bot but do not display it in the chat window
+3. Open up a new web page via a url
+4. A configurably sizable webview in front of the chat window. See [Integrated Webview](#integrated_webviews) below.
 
 <a name="basic_rich_message"></a>
 ## Basic Rich Message - The Generic Template
@@ -89,37 +148,6 @@ A list of cards/slides can be displayed left to right with a slider -- [Facebook
 
 Note: the documentation of some platforms calls vertical displays of cards/slides also a "carousel". This is called simply "list layout" in other places. We're probably better off reserving the term carousel for only the horizontal display with slider to avoid confusion.
 
-<a name="buttons"></a>
-## Buttons 
-
-These are clickable words or graphics possibly with styling and an image/icon associated with it. Currently Rocket.chat has command words that operates similarly in a rudimentary way. Buttons in chatbots have a wide range of styles and placements. 
-
-### Horizontal Buttons
-
-Below are a couple horizontal buttons in Slack followed by other examples from Messenger's [Quick Replies](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
-
-### Vertical Buttons
-
-Here's an example from Telegram of buttons listed vertically. 
-
- [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
-
-Messenger's [button template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/button) uses vertical buttons. Attaching three of these is supported in Messenger (Other platforms don't seem to have that limitation on the number of vertically listed buttons):
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
-
-### Actions Upon Button Click
-
-So far we've seen four types of actions that occur on click of buttons:
-
-1. Send a message into the chat window
-2. Send a message back to the bot but do not display it in the chat window
-3. Open up a new web page via a url
-4. A configurably sizable webview in front of the chat window. See [Integrated Webview](#integrated_webviews) below.
 
 <a name="special_buttons"></a>
 ### Special Buttons 
