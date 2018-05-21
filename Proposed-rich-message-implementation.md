@@ -1,13 +1,13 @@
-This is a proposed implementation of rich message types in Rocket.chat. It's meant as a spec for how to describe in JSON format a few of the types we are suggesting be implemented in a first round of development. It's also meant to start a discussion with the aim of fine tuning and deciding on the best implementation. 
+This is a proposed implementation of rich message types in Rocket.chat. It's meant as a spec for how to describe in JSON format a few of the types we are suggesting we implement in a first round of development. It's also meant to start a discussion with the aim of fine tuning and deciding on the best implementation. 
 
 
-| Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| [Basic Rich Message](#basic_rich_message)|x|x|x|x|x|
-| [Rich Message With Buttons](#rich_message_with_buttons)|x|x|x|x|x|
-| [Buttons](#buttons)|x|x|x|x|x|
-| [Rich Messaging Below Composer](#rich_messaging_below_composer)|x|x|x| |x|
-| [Integrated Webviews](#integrated_webviews)|x| | | | |
+| Rich Message Feature | 
+| :--- |
+| [Basic Rich Message](#basic_rich_message)
+| [Rich Message With Buttons](#rich_message_with_buttons)
+| [Buttons](#buttons)
+| [Rich Messaging Below Composer](#rich_messaging_below_composer)
+| [Integrated Webviews](#integrated_webviews)
 
 <a name="basic_rich_message"></a>
 ## Basic Rich Message
