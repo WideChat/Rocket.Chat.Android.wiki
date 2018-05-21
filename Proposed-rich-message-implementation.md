@@ -46,7 +46,7 @@ Below is a list representing the rich message types we intend to implement as a 
 | Rich Message Feature | 
 | :--- |
 | [Buttons](#buttons)
-| [Generic Rich Message / with and without buttons](#basic_rich_message)
+| [Generic Template](#basic_rich_message)
 | [Rich Messaging Below Composer](#rich_messaging_below_composer)
 | [Integrated Webviews](#integrated_webviews)
 
@@ -145,18 +145,49 @@ So far we've seen four types of actions that occur on click of buttons:
 3. Open up a new web page via a url
 4. A configurably sizable webview in front of the chat window. See [Integrated Webview](#integrated_webviews) below.
 
-
-
-IN PROGRESS
-
-
-
 <a name="basic_rich_message"></a>
-## Generic Rich Message
+## Generic Template
 
-This is our basic form of rich message. It can include buttons that allow a user to send a message back in the chat, it can have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, link and possibly buttons. _(It is variously referred to as card or slide or attachment. We've chosen to stay away from attachment below in order to distinguish it from a file that a user may upload into a chat window.)_
+This is our basic form of rich message designed to combine various native message types. It can include buttons that allow a user to send a message back in the chat, it can have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, link and possibly buttons, or any combination of types. _(It is variously referred to as card or slide or attachment. We've chosen to stay away from attachment below in order to distinguish it from a file that a user may upload into a chat window.)_
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_basic_attachment1.png]]
+
+The Generic Template contains these fields:
+
+- `template_type`: must be "generic" (String)
+- `elements`: An array of element objects that describe instances of the generic template to be sent.
+
+The Elements array contains these fields:
+
+- `title`: The title to display in the template. (String)
+- `subtitle`: _(Optional)_  The subtitle to display in the template. (String)
+- `image_url`: _(Optional)_ The URL of the image to display in the template. (String)
+- `default_actions`: _(Optional)_ The default action executed when the template is tapped. ccepts the same properties as URL button, except title. (Object)
+- `buttons`: _(Optional)_ An array of buttons to append to the template. A maximum of 3 buttons per element is supported.
+
+```json
+"payload": {
+  "template_type":"generic",
+  "elements":[
+     {
+      "title":"<TITLE_TEXT>",
+      "image_url":"<IMAGE_URL_TO_DISPLAY>",
+      "subtitle":"<SUBTITLE_TEXT>",
+      "default_action": {
+        "type": "web_url",
+        "url": "<DEFAULT_URL_TO_OPEN>",
+        "webview_height_ratio": "<COMPACT | TALL | FULL>"
+      },
+      "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
+    },
+  ]
+}
+```
+
+IN PROGRESS
+\n
+\n
+\n
 
 <a name="rich_message_with_buttons"></a>
 ## Rich Message With Buttons 
