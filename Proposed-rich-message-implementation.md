@@ -1,14 +1,11 @@
-This is a survey of rich message types across popular chat platforms -- sometimes referred to as channels in the chatbot context -- to get a sense of what is implemented and how they overlap. This also attempts to give names for each category or type of rich message piece with select screenshots to aid in deciding what should be added to Rocket.chat.
+This is a proposed implementation of rich message types in Rocket.chat. It's meant as a spec for how to describe in JSON format a few of the types we are suggesting be implemented in a first round of development. It's also meant to start a discussion with the aim of fine tuning and deciding on the best implementation. 
+
 
 | Rich Message Feature | Messenger | Telegram | Kik | Slack | Viber |  
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [Basic Rich Message](#basic_rich_message)|x|x|x|x|x|
 | [Rich Message With Buttons](#rich_message_with_buttons)|x|x|x|x|x|
-| [Rich Message With Audio/Video](#rich_message_with_audio_video)|x|x|x|x|x|
-| [Rich Message With Embedded List](#rich_message_with_embedded_list)|x|x|x|x|x|
-| [Carousel](#carousel)|x| | | |x|
 | [Buttons](#buttons)|x|x|x|x|x|
-| [Dropdown Menu](#dropdown_menu)| | | |x| |
 | [Rich Messaging Below Composer](#rich_messaging_below_composer)|x|x|x| |x|
 | [Integrated Webviews](#integrated_webviews)|x| | | | |
 
