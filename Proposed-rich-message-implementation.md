@@ -145,6 +145,12 @@ So far we've seen four types of actions that occur on click of buttons:
 3. Open up a new web page via a url
 4. A configurably sizable webview in front of the chat window. See [Integrated Webview](#integrated_webviews) below.
 
+
+
+IN PROGRESS
+
+
+
 <a name="basic_rich_message"></a>
 ## Generic Rich Message
 
