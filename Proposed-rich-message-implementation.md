@@ -1,4 +1,4 @@
-This is a proposed implementation of rich message types in Rocket.chat. It's meant as a spec for how to describe in JSON format a few of the types we are suggesting we implement in a first round of development. It's also meant to start a discussion with the aim of fine tuning and deciding on the best implementation.
+This is a proposed implementation of rich message types in Rocket.chat. It's meant as a spec for how to describe in JSON format a few of the types we are suggest be implemented in a first round of development. It's also meant to start a discussion with the aim of fine tuning and deciding on the best implementation.
 
 This implementation adds a `payload` field to the message object described [here](https://rocket.chat/docs/developer-guides/realtime-api/the-message-object/)
 
