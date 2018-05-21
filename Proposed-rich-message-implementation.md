@@ -186,11 +186,6 @@ The Elements array contains these fields:
 }
 ```
 
-While Viber, Kik, and Telegram also support Embedded List messages their emphasis seems to be more on using Custom Keyboards for things like buttons, images, etc. See [Custom Keyboards](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots#custom-keyboards) below.
-
-
-
-
 <a name="rich_messaging_below_composer"></a>
 ## Rich Messaging Below Composer 
 
