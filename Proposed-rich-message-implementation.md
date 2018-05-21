@@ -7,7 +7,7 @@ The payload contains a `type` field:
 
 This document will describe several payload types. Using the payload.type method to describe a rich message should be very extensible and lead to many more potential types moving forward.
 
-Types that we will describe:
+Types that are described in more detail below include:
 - `image`: An image only.
 - `horizontal_buttons`: An array of button objects to be displayed horizontally on the screen.
 - `vertical_buttons`: An array of button objects to be displayed vertically on the screen.
@@ -41,7 +41,7 @@ Example JSON of a simple image only message showing the use of the payload field
 }
 ```
 
-Below is a list representing a few of the rich message types we are suggesting as a way to get started. Our full survey of rich message types can be found [here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
+Below is a list representing the rich message types we intend to implement as a starting point. Our [full survey of rich message types can be found here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
 
 | Rich Message Feature | 
 | :--- |
