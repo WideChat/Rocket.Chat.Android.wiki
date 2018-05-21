@@ -9,7 +9,7 @@ This is a proposed implementation of rich message types in Rocket.chat. It's mea
 | [Integrated Webviews](#integrated_webviews)
 
 <a name="basic_rich_message"></a>
-## Basic Rich Message
+## Basic Rich Message - The Generic Template
 
 This is our basic form of rich message. It can include buttons that allow a user to send a message back in the chat, it can have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, link and possibly buttons. _(It is variously referred to as card or slide or attachment. We've chosen to stay away from attachment below in order to distinguish it from a file that a user may upload into a chat window.)_
 
