@@ -156,7 +156,7 @@ This is our basic form of rich message designed to combine various native messag
 
 The Generic Template contains these fields:
 
-- `template_type`: must be "generic" (String)
+- `type`: must be "generic_template" (String)
 - `elements`: An array of element objects that describe instances of the generic template to be sent.
 
 The Elements array contains these fields:
