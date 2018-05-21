@@ -65,6 +65,16 @@ Buttons can be added to the payload by using the `buttons` array consisting of o
 - `payload`: _(Required with the postback type) This data will be sent back to your webhook. (String)
 - `image`: _(Optional)_ Url to an image to be displayed in a button.
 
+### Actions Upon Button Click
+
+So far we've seen four types of actions that occur on click of buttons:
+
+1. Send a message into the chat window _("type": "postback")_
+2. Send a message back to the bot but do not display it in the chat window _("type": "postback")_
+3. Open up a new web page via a url _("type": "url")_
+4. A configurably sizable webview in front of the chat window. _("type": "web_view")_ See [Integrated Webview](#integrated_webviews) below.
+
+
 
 ### Horizontal Buttons
 
@@ -74,7 +84,7 @@ Below are a couple horizontal buttons in Slack followed by other examples from M
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
-A horizontal button layout can be described to the client by using `horizontal_buttons` in the payload.type field. We can probably only support up to three horizontal buttons. 
+A horizontal button layout can be described to the client by using `horizontal_buttons` in the payload.type field.
 
 Example JSON using horizontal buttons.
 ```json
@@ -112,7 +122,7 @@ Here's an example from Telegram of buttons listed vertically.
 A vertical button layout can be described to the client by using `vertical_buttons` in the payload.type field. 
 ```json
 "payload":{
-                "type":"horizontal_buttons",
+                "type":"vertical_buttons",
                 "text":"What do you want to do next?",
                 "buttons":[
                     {
@@ -136,14 +146,6 @@ A vertical button layout can be described to the client by using `vertical_butto
             },
 ```
 
-### Actions Upon Button Click
-
-So far we've seen four types of actions that occur on click of buttons:
-
-1. Send a message into the chat window
-2. Send a message back to the bot but do not display it in the chat window
-3. Open up a new web page via a url
-4. A configurably sizable webview in front of the chat window. See [Integrated Webview](#integrated_webviews) below.
 
 <a name="basic_rich_message"></a>
 ## Generic Template
