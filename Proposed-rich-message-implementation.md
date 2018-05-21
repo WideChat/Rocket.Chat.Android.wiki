@@ -189,51 +189,37 @@ The Elements array contains these fields:
 <a name="rich_messaging_below_composer"></a>
 ## Rich Messaging Below Composer 
 
-Of the surveyed platforms, only Slack doesn't appear to support bot content below the composer.
-
 ### Custom Keyboards
 
-Kik, Telegram, and Viber have a feature called custom keyboards which is a special keyboard with predefined reply options or actions. Here are a couple examples from Telegram and Viber:
+Keyboard is a type of menu that replaces the traditional keyboard, allowing a user to select from a series of options instead of typing out a request. When present it temporarily replaces the default keyboard on the mobile device with predefined reply options or actions implemented using buttons.
+
+Here are a couple examples from Telegram and Viber:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
 
-### Persistent Menu
+A keyboard can be attached to any message type. To attach a keyboard to a message simply add the keyboard’s parameters to the payload JSON.
 
-Messenger by contrast supports what it calls a [Persistent Menu](https://developers.facebook.com/docs/messenger-platform/send-messages/persistent-menu) below the composer. An always-on menu, it follows the below pattern of a couple menu items and then "More" with an arrow to others):
+An initial implementation would vertically display an arbitrary set of buttons inside the keyboard space.
 
- [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_below_composer_menu.png]] 
+The keyboard object contains these fields:
 
-<a name="integrated_webviews"></a>
-## Integrated Webviews 
+- `buttons`: Array containing all keyboard buttons by order. See [buttons](../buttons/) for buttons parameter details.
+- `default_height`: _(Optional)_  When true the keyboard will always be displayed with the same height as the native keyboard.When false short keyboards will be displayed with the minimal possible height. Maximal height will be native keyboard height
+- `bg_color`: _(Optional)_ Background color of the keyboard.
 
-The pages displayed in [Messenger webviews](https://developers.facebook.com/docs/messenger-platform/webview) can include a javascript SDK file, which allows the webview to access platform components/context like user profile, payments, what bot you are talking to, etc. The height of the webview when it opens is configurable:
 
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
-
-Thus far Messenger is the only chat with this webview functionality that we've seen.
-
-## Resources and Further Notes
-
-### Message Specifications
-
-[Kik](https://dev.kik.com/#/docs/messaging)<br/>
-[Messenger](https://developers.facebook.com/docs/messenger-platform/send-messages)<br/>
-[Slack](https://api.slack.com/docs/messages)<br/>
-[Telegram](https://core.telegram.org/bots/api)<br/>
-[Viber](https://developers.viber.com/docs/api/rest-bot-api/)<br/>
-
-### Channel Inspector
-
-Microsoft's Bot Framework site has a [Channel Inspector](https://docs.botframework.com/en-us/channel-inspector/channels/Slack?f=Carousel&e=example1) in which you can see what different bot features -- carousel, buttons, etc -- look like in different platforms.
-
-### Bot List Sites
-
-[https://chatbottle.co/](https://chatbottle.co/) and [https://botlist.co/](https://botlist.co/) have a searchable list of thousands of bots. The results list the platforms in which that bot is supported. This is useful for somewhat apples-to-apples comparisons of a given bot across platforms. You can also filter the search to only give bots supported in a desired platform (filter for Kik bots for example).
-
-### Viber/Messenger/Telegram Element Comparison
-
-A [survey](https://singularika.com/chatbots/interface_elements/) of elements of Viber, Messenger, and Telegram. Includes Audio and Video. 
-
-### Notes On Slack
-
-[This link](http://grandlogic.blogspot.com/2017/06/the-missing-slack-bot-conversational-ui.html) from last year noting what Slack is lacking in bot support still seems accurate. Namely the following are not yet supported: conversational ui alignment, webview integration, horizontal scrolling carousel, quick replies. 
+```json
+{
+    "payload": {
+        "keyboard": {
+            "default_height": true,
+            "bg_color": "#FFFFFF",
+            "buttons": [
+                 "<BUTTON_OBJECT>",
+                  "<BUTTON_OBJECT>",
+                  "<BUTTON_OBJECT>",
+                  "..."
+            ]
+        }
+    }
+}
