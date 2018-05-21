@@ -3,8 +3,7 @@ This is a proposed implementation of rich message types in Rocket.chat. It's mea
 
 | Rich Message Feature | 
 | :--- |
-| [Basic Rich Message](#basic_rich_message)
-| [Rich Message With Buttons](#rich_message_with_buttons)
+| [Basic Rich Message / with and without buttons](#basic_rich_message)
 | [Buttons](#buttons)
 | [Rich Messaging Below Composer](#rich_messaging_below_composer)
 | [Integrated Webviews](#integrated_webviews)
@@ -12,7 +11,7 @@ This is a proposed implementation of rich message types in Rocket.chat. It's mea
 <a name="basic_rich_message"></a>
 ## Basic Rich Message
 
-This is the simplest form of rich message. It has no buttons that allow a user to send a message back in the chat but it does have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, and link and is variously referred to as card or slide or attachment. We've chosen to stay away from attachment below in order to distinguish it from a file that a user may upload into a chat window.
+This is our basic form of rich message. It can include buttons that allow a user to send a message back in the chat, it can have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, link and possibly buttons. _(It is variously referred to as card or slide or attachment. We've chosen to stay away from attachment below in order to distinguish it from a file that a user may upload into a chat window.)_
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_basic_attachment1.png]]
 
