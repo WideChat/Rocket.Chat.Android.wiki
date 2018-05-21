@@ -30,9 +30,8 @@ Example JSON of a simple image only message:
         },
     ]
 }
-
-
-
+```
+Below is a list representing a few of the rich message types we are suggesting as a way to get started. Our full survey of rich message types can be found [here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
 
 | Rich Message Feature | 
 | :--- |
