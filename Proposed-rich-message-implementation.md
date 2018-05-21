@@ -1,8 +1,9 @@
 This is a proposed implementation of rich message types in Rocket.chat. It's meant as a spec for how to describe in JSON format a few of the types we suggest be implemented in a first round of development. It's also meant to start a discussion with the aim of fine tuning and deciding on the best implementation.
 
-This implementation adds a `payload` field to the message object described [here](https://rocket.chat/docs/developer-guides/realtime-api/the-message-object/)
+This implementation adds a `payload` field to [the message object described here](https://rocket.chat/docs/developer-guides/realtime-api/the-message-object/)
 
-The payload field will include a `type` field which will describe the content and can be used by the client to understand how to layout and display the rich message. 
+The payload contains these fields:
+- `type`: _(Required)_ The type of content encapsulated in the payload. It is used to describe the content and indicate to the client how to layout and display the rich message.
 
 Example JSON of a simple image only message:
 ```json
@@ -31,12 +32,13 @@ Example JSON of a simple image only message:
     ]
 }
 ```
+
 Below is a list representing a few of the rich message types we are suggesting as a way to get started. Our full survey of rich message types can be found [here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
 
 | Rich Message Feature | 
 | :--- |
 | [Buttons](#buttons)
-| [Basic Rich Message / with and without buttons](#basic_rich_message)
+| [Generic Rich Message / with and without buttons](#basic_rich_message)
 | [Rich Messaging Below Composer](#rich_messaging_below_composer)
 | [Integrated Webviews](#integrated_webviews)
 
@@ -44,6 +46,17 @@ Below is a list representing a few of the rich message types we are suggesting a
 ## Buttons 
 
 These are clickable words or graphics possibly with styling and an image/icon associated with it. Currently Rocket.chat has command words that operates similarly in a rudimentary way. Buttons in chatbots have a wide range of styles and placements. 
+
+Buttons can be added to the payload by using the `buttons` array consisting of one or more button objects. The button object contains these fields:
+
+- `type`: One of these "url", "web_view", or "postback"
+- `title`: Button title. (String)
+- `url`: _(Required with url type)_ This URL is opened in a mobile browser when the button is tapped.  (String)
+- `web_url`: _(Required with web_view type)_ This URL is opened in an integrated webview. The page view is in front of the chat window and it can be a configurably sized in conjunction with the `webview_height_ratio` field.  (String)
+- `webview_height_ratio`: _(Optional with web_view type)_ Height of the webview. Valid values: "compact", "tall", "full". Defaults to full.
+- `payload`: _(Required with the postback type) This data will be sent back to your webhook. (String)
+- `image`: _(Optional)_ Url to an image to be displayed in a button.
+
 
 ### Horizontal Buttons
 
@@ -53,10 +66,12 @@ Below are a couple horizontal buttons in Slack followed by other examples from M
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
+A horizontal button layout can be described to the client by using `horizontal_buttons` in the payload.type field. We can probably only support up to three horizontal buttons. 
+
 Example JSON using horizontal buttons.
 ```json
 "payload":{
-                "type":"horizontal_button",
+                "type":"horizontal_buttons",
                 "text":"What do you want to do next?",
                 "buttons":[
                     {
@@ -86,9 +101,32 @@ Here's an example from Telegram of buttons listed vertically.
 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
-Messenger's [button template](https://developers.facebook.com/docs/messenger-platform/send-messages/template/button) uses vertical buttons. Attaching three of these is supported in Messenger (Other platforms don't seem to have that limitation on the number of vertically listed buttons):
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_general_button.png]]
+A vertical button layout can be described to the client by using `vertical_buttons` in the payload.type field. 
+```json
+"payload":{
+                "type":"horizontal_buttons",
+                "text":"What do you want to do next?",
+                "buttons":[
+                    {
+                        "type":"web_url",
+                        "title":"<button-text>",
+                        "web_url": "<url-to-open-in-integrated-webview>",
+                        "webview_height_ratio": "<compact | tall | full>",
+                    },
+                    {
+                        "type":"postback",
+                        "title":"<button-text>",
+                        "payload": "<developer-defined-payload>",
+                    },
+                    {
+                        "type":"url",
+                        "title":"<button-text>",
+                        "url": "<url-to-open-in-mobile-browser>",
+                        "image": "<url-to-image-displayed-in-button>"
+                    },       
+                ]
+            },
+```
 
 ### Actions Upon Button Click
 
@@ -100,7 +138,7 @@ So far we've seen four types of actions that occur on click of buttons:
 4. A configurably sizable webview in front of the chat window. See [Integrated Webview](#integrated_webviews) below.
 
 <a name="basic_rich_message"></a>
-## Basic Rich Message - The Generic Template
+## Generic Rich Message
 
 This is our basic form of rich message. It can include buttons that allow a user to send a message back in the chat, it can have an image and provides a hyperlink so the user can click and open up some web page. It generally consists of a title, text body, image, link and possibly buttons. _(It is variously referred to as card or slide or attachment. We've chosen to stay away from attachment below in order to distinguish it from a file that a user may upload into a chat window.)_
 
