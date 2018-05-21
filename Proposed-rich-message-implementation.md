@@ -11,7 +11,7 @@ Types that are described in more detail below include:
 - `image`: An image only.
 - `horizontal_buttons`: An array of button objects to be displayed horizontally on the screen.
 - `vertical_buttons`: An array of button objects to be displayed vertically on the screen.
-- `generic_template`: A basic rich message layout that can include any or all of title, text body, image, link and buttons
+- `template`: _(Requires the use of a `template_type` field)_ Indicates that the layout and contents will be described in the context of a known template.
 
 Example JSON of a simple image only message showing the use of the payload field:
 ```json
@@ -154,7 +154,8 @@ This is our basic form of rich message designed to combine various native messag
 
 The Generic Template contains these fields:
 
-- `type`: must be "generic_template" (String)
+- `type`: Must be "template" (String)
+- `template_type`: Must be "generic"
 - `elements`: An array of element objects that describe instances of the generic template to be sent.
 
 The Elements array contains these fields:
@@ -167,7 +168,8 @@ The Elements array contains these fields:
 
 ```json
 "payload": {
-  "type":"generic_template",
+  "type":"template",
+  "template_type":"generic",
   "elements":[
      {
       "title":"<TITLE_TEXT>",
