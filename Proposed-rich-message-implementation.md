@@ -1,11 +1,9 @@
-This is a proposed implementation of rich message types in Rocket.chat. It's meant as a spec for how to describe in JSON format the initial types we intend to implement in a first round of development. It's also meant to start a discussion with the aim of fine tuning and deciding on the best implementation.
+This is a proposed implementation of rich message types in Rocket.chat. 
 
 This implementation adds a `payload` field to [the message object described here](https://rocket.chat/docs/developer-guides/realtime-api/the-message-object/)
 
 The payload contains a `type` field:
 - `type`: _(Required)_ The type of content encapsulated in the payload. It is used to describe the content and indicate to the client how to layout and display the rich message.
-
-This document will describe several payload types. Using the `payload.type` method to describe a rich message should be very extensible and lead to many more potential types moving forward.
 
 Types that are described in more detail below include:
 - `image`: An image only.
@@ -42,12 +40,12 @@ Example JSON of a simple image only message showing the use of the payload field
 }
 ```
 
-Below is a list representing the rich message types we initially intend to implement. Our [full survey of rich message types can be found here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
+Below are the rich message types to be implemented. A [survey of rich messaging in chatbots can be found here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
 
 ## Rich Message Features
 | [Buttons](#buttons)
 | [Generic Template](#basic_rich_message)
-| [Rich Messaging Below Composer](#rich_messaging_below_composer)
+| [Custom Keyboard](#custom_keyboard)
 
 <a name="buttons"></a>
 ## Buttons 
@@ -180,9 +178,7 @@ The Elements array contains these fields:
 }
 ```
 
-<a name="rich_messaging_below_composer"></a>
-## Rich Messaging Below Composer 
-
+<a name="custom_keyboard"></a>
 ### Custom Keyboards
 
 Keyboard is a type of menu that replaces the traditional keyboard, allowing a user to select from a series of options instead of typing out a request. When present it temporarily replaces the default keyboard on the mobile device with predefined reply options or actions implemented using buttons.
