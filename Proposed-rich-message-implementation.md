@@ -42,7 +42,7 @@ Example JSON of a simple image only message showing the use of the payload field
 }
 ```
 
-Below is a list representing the rich message types we intend to implement to start with. Our [full survey of rich message types can be found here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
+Below is a list representing the rich message types we initially intend to implement. Our [full survey of rich message types can be found here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
 
 # Rich Message Features
 | [Buttons](#buttons)
