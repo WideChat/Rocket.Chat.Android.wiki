@@ -107,7 +107,7 @@ Example JSON using horizontal buttons.
 
 ### Vertical Buttons
 
-Here's an example from Telegram of buttons listed vertically. 
+Here's an example of buttons listed vertically. 
 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
