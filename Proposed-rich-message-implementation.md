@@ -59,7 +59,7 @@ Four types of actions can occur on click of buttons:
 1. Send a message into the chat window _("type": "postback")_
 2. Send a message back to the bot but do not display it in the chat window _("type": "postback")_
 3. Open up a new web page via a url _("type": "url")_
-4. A configurably sizable webview in front of the chat window. _("type": "web_view")_ See [Integrated Webview](#integrated_webviews) below.
+4. A configurably sizable webview in front of the chat window. _("type": "web_view")_
 
 Buttons can be added to the payload by using the `buttons` array consisting of one or more button objects. The button object contains these fields:
 
