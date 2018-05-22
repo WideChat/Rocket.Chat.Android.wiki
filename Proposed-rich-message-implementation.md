@@ -76,10 +76,6 @@ So far we've seen four types of actions that occur on click of buttons:
 
 ### Horizontal Buttons
 
-Below are a couple horizontal buttons in Slack followed by other examples from Messenger's [Quick Replies](https://developers.facebook.com/docs/messenger-platform/send-messages/quick-replies).
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_link_button.png]]
-
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
 A horizontal button layout can be described to the client by using `horizontal_buttons` in the payload.type field.
