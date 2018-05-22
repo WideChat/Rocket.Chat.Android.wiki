@@ -2,9 +2,8 @@ This is a proposed implementation of rich message types in Rocket.chat.
 
 This implementation adds a `payload` field to [the message object described here](https://rocket.chat/docs/developer-guides/realtime-api/the-message-object/)
 
-The payload contains these fields:
+The payload includes a `type` field:
 - `type`: _(Required)_ The type of content encapsulated in the payload. It is used to describe the content and indicate to the client how to layout and display the rich message.
-- `text`: _(Optional)_ Text to be displayed in the chat window.
 
 The `type` field options that are described in more detail below include:
 - `image`: An image only.
