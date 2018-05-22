@@ -4,6 +4,7 @@ This implementation adds a `payload` field to [the message object described here
 
 The payload contains a `type` field:
 - `type`: _(Required)_ The type of content encapsulated in the payload. It is used to describe the content and indicate to the client how to layout and display the rich message.
+- `text`: _(Optional)_ Text to be displayed in the chat window.
 
 Types that are described in more detail below include:
 - `image`: An image only.
