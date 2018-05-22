@@ -12,6 +12,7 @@ Types that are described in more detail below include:
 - `horizontal_buttons`: An array of button objects to be displayed horizontally on the screen.
 - `vertical_buttons`: An array of button objects to be displayed vertically on the screen.
 - `template`: _(Requires the use of a `template_type` field)_ Indicates that the layout and contents will be described in the context of a known template.
+- `template_type`: _(Depends on `template`)_ Indicates which known template to use when constructing the layout. Currently only supports `generic`.
 
 Example JSON of a simple image only message showing the use of the payload field:
 ```json
@@ -41,7 +42,7 @@ Example JSON of a simple image only message showing the use of the payload field
 }
 ```
 
-Below is a list representing the rich message types we intend to implement as a starting point. Our [full survey of rich message types can be found here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
+Below is a list representing the rich message types we intend to implement to start with. Our [full survey of rich message types can be found here](https://github.com/WideChat/Rocket.Chat.Android/wiki/A-Survey-of-Rich-Messaging-in-Chatbots)
 
 # Rich Message Features
 | [Buttons](#buttons)
@@ -51,7 +52,14 @@ Below is a list representing the rich message types we intend to implement as a 
 <a name="buttons"></a>
 ## Buttons 
 
-These are clickable words or graphics possibly with styling and an image/icon associated with it. Currently Rocket.chat has command words that operates similarly in a rudimentary way. Buttons in chatbots have a wide range of styles and placements. 
+These are clickable words or graphics possibly with styling and an image/icon associated with it.
+
+Four types of actions can occur on click of buttons:
+
+1. Send a message into the chat window _("type": "postback")_
+2. Send a message back to the bot but do not display it in the chat window _("type": "postback")_
+3. Open up a new web page via a url _("type": "url")_
+4. A configurably sizable webview in front of the chat window. _("type": "web_view")_ See [Integrated Webview](#integrated_webviews) below.
 
 Buttons can be added to the payload by using the `buttons` array consisting of one or more button objects. The button object contains these fields:
 
@@ -60,19 +68,8 @@ Buttons can be added to the payload by using the `buttons` array consisting of o
 - `url`: _(Required with url type)_ This URL is opened in a mobile browser when the button is tapped.  (String)
 - `web_url`: _(Required with web_view type)_ This URL is opened in an integrated webview. The page view is in front of the chat window and it can be a configurably sized in conjunction with the `webview_height_ratio` field.  (String)
 - `webview_height_ratio`: _(Optional with web_view type)_ Height of the webview. Valid values: "compact", "tall", "full". Defaults to full.
-- `payload`: _(Required with the postback type) This data will be sent back to your webhook. (String)
+- `payload`: _(Required with the postback type) This data will be sent back to the bot. (String)
 - `image`: _(Optional)_ Url to an image to be displayed in a button.
-
-### Actions Upon Button Click
-
-So far we've seen four types of actions that occur on click of buttons:
-
-1. Send a message into the chat window _("type": "postback")_
-2. Send a message back to the bot but do not display it in the chat window _("type": "postback")_
-3. Open up a new web page via a url _("type": "url")_
-4. A configurably sizable webview in front of the chat window. _("type": "web_view")_ See [Integrated Webview](#integrated_webviews) below.
-
-
 
 ### Horizontal Buttons
 
@@ -144,7 +141,7 @@ A vertical button layout can be described to the client by using `vertical_butto
 <a name="basic_rich_message"></a>
 ## Generic Template
 
-This is our basic form of rich message designed to combine various message types. It can include buttons that allow a user to send a message back in the chat, it can have an image and provides a hyperlink so the user can click and open up some web page. It can include a title, text body, image, link and possibly buttons, or any combination of types.
+This is our basic form of rich message designed to combine various message types. It can include a title, text body, image, link, buttons, or any combination of types.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_attachment_with_buttons1.png]]
 
@@ -193,9 +190,9 @@ Here are a couple examples from Telegram and Viber:
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
 
-A keyboard can be attached to any message type. To attach a keyboard to a message simply add the keyboard’s parameters to the payload JSON.
+A keyboard can be attached to any message type. To attach a keyboard to a message simply add the `keyboard` parameters to the payload JSON.
 
-An initial implementation would vertically display an arbitrary set of buttons inside the keyboard space.
+The initial implementation displays an arbitrary set of buttons vertically inside the keyboard space.
 
 The keyboard object contains these fields:
 
