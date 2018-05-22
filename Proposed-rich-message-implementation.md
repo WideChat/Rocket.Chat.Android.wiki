@@ -73,6 +73,8 @@ Buttons can be added to the payload by using the `buttons` array consisting of o
 
 ### Horizontal Buttons
 
+Here are a few examples using horizontal buttons.
+
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
 A horizontal button layout can be described to the client by using `horizontal_buttons` in the payload.type field.
