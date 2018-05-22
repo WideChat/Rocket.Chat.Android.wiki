@@ -5,7 +5,7 @@ This implementation adds a `payload` field to [the message object described here
 The payload contains a `type` field:
 - `type`: _(Required)_ The type of content encapsulated in the payload. It is used to describe the content and indicate to the client how to layout and display the rich message.
 
-This document will describe several payload types. Using the payload.type method to describe a rich message should be very extensible and lead to many more potential types moving forward.
+This document will describe several payload types. Using the `payload.type` method to describe a rich message should be very extensible and lead to many more potential types moving forward.
 
 Types that are described in more detail below include:
 - `image`: An image only.
