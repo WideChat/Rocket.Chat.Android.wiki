@@ -199,8 +199,7 @@ The keyboard object contains these fields:
 ```json
 {
     "payload": {
-        "type": "text",
-        "text_message": "Hi Peter.  Your opinion matters.  Please rate your experience below",
+        "text": "Hi Peter.  Your opinion matters.  Please rate your experience below",
         "keyboard": {
             "default_height": true,
             "bg_color": "#FFFFFF",
