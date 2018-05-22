@@ -54,12 +54,11 @@ Below is a list representing the rich message types we initially intend to imple
 
 These are clickable words or graphics possibly with styling and an image/icon associated with it.
 
-Four types of actions can occur on click of buttons:
+Three types of actions can occur on click of buttons:
 
-1. Send a message into the chat window _("type": "postback")_
-2. Send a message back to the bot but do not display it in the chat window _("type": "postback")_
-3. Open up a new web page via a url _("type": "url")_
-4. A configurably sizable webview in front of the chat window. _("type": "web_view")_
+1. Send a message into the chat window on behalf of the user. _("type": "postback")_
+2. Open up a new web page via a url.  _("type": "url")_
+3. A configurably sizable webview in front of the chat window. _("type": "web_view")_
 
 Buttons can be added to the payload by using the `buttons` array consisting of one or more button objects. The button object contains these fields:
 
@@ -68,7 +67,7 @@ Buttons can be added to the payload by using the `buttons` array consisting of o
 - `url`: _(Required with url type)_ This URL is opened in a mobile browser when the button is tapped.  (String)
 - `web_url`: _(Required with web_view type)_ This URL is opened in an integrated webview. The page view is in front of the chat window and it can be a configurably sized in conjunction with the `webview_height_ratio` field.  (String)
 - `webview_height_ratio`: _(Optional with web_view type)_ Height of the webview. Valid values: "compact", "tall", "full". Defaults to full.
-- `payload`: _(Required with the postback type) This data will be sent back to the bot. (String)
+- `payload`: _(Required with the postback type) This data will be posted back into the chat window on behalf of the user, which will then be sent back into the chat stream with the bot. (String)
 - `image`: _(Optional)_ Url to an image to be displayed in a button.
 
 ### Horizontal Buttons
