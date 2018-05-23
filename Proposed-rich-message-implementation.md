@@ -149,7 +149,7 @@ The Generic Template contains these fields:
 
 - `type`: Must be "template" (String)
 - `template_type`: Must be "generic"
-- `elements`: An array of element objects that describe instances of the generic template to be sent.
+- `elements`: An array of element objects that describe instances of the generic template to be sent. The elements are displayed vertically.
 
 The Elements array contains these fields:
 
@@ -165,26 +165,58 @@ The Elements array contains these fields:
   "template_type":"generic",
   "elements":[
      {
-      "title":"<TITLE_TEXT>",
-      "image_url":"<IMAGE_URL_TO_DISPLAY>",
-      "subtitle":"<SUBTITLE_TEXT>",
-      "default_action": {
-        "type": "web_url",
-        "url": "<DEFAULT_URL_TO_OPEN>",
-        "webview_height_ratio": "<COMPACT | TALL | FULL>"
-      },
-      "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
+         "title":"<TITLE_TEXT>",
+         "image_url":"<IMAGE_URL_TO_DISPLAY>",
+         "subtitle":"<SUBTITLE_TEXT>",
+         "default_action": {
+             "type": "web_url",
+             "url": "<DEFAULT_URL_TO_OPEN>",
+             "webview_height_ratio": "<COMPACT | TALL | FULL>"
+         },
+         "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
     },
   ]
 }
 ```
 
 <a name="carousel"></a>
-## Carousel
+## Carousel Template
+
+A carousel is when the list of elements in the generic template are displayed left to right with a slider.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
-A carousel is defined in the JSON as a list of `generic templates`
+```json
+"payload": {
+  "type":"template",
+  "template_type":"carousel",
+  "elements":[
+     {
+         "title":"<TITLE_TEXT>",
+         "image_url":"<IMAGE_URL_TO_DISPLAY>",
+         "subtitle":"<SUBTITLE_TEXT>",
+         "default_action": {
+             "type": "web_url",
+             "url": "<DEFAULT_URL_TO_OPEN>",
+             "webview_height_ratio": "<COMPACT | TALL | FULL>"
+         },
+         "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
+    },
+    {
+         "title":"<TITLE_TEXT>",
+         "image_url":"<IMAGE_URL_TO_DISPLAY>",
+         "subtitle":"<SUBTITLE_TEXT>",
+         "default_action": {
+             "type": "web_url",
+             "url": "<DEFAULT_URL_TO_OPEN>",
+             "webview_height_ratio": "<COMPACT | TALL | FULL>"
+         },
+         "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
+    },
+  ]
+}
+```
+
 
 <a name="custom_keyboard"></a>
 ### Custom Keyboards
