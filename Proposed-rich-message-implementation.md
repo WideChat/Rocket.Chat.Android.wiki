@@ -182,7 +182,13 @@ The Elements array contains these fields:
 <a name="carousel"></a>
 ## Carousel Template
 
-A carousel is when the list of elements in the generic template are displayed left to right with a slider.
+A carousel is when the list of elements are displayed left to right with a slider.
+
+The Generic Template contains these fields:
+
+- `type`: Must be "template" (String)
+- `template_type`: Must be "carousel"
+- `elements`: An array of element objects that describe instances of the template to be sent. The elements are displayed horizontally, left to right with a slider.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
