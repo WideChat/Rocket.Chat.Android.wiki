@@ -149,7 +149,7 @@ The Generic Template contains these fields:
 
 - `type`: Must be "template" (String)
 - `template_type`: Must be "generic"
-- `elements`: An array of element objects that describe instances of the generic template to be sent. The elements are displayed vertically.
+- `elements`: An array of element objects. The elements are displayed vertically.
 
 The Elements array contains these fields:
 
@@ -184,11 +184,11 @@ The Elements array contains these fields:
 
 A carousel is when the list of elements are displayed left to right with a slider.
 
-The Generic Template contains these fields:
+The Carousel Template contains these fields:
 
 - `type`: Must be "template" (String)
 - `template_type`: Must be "carousel"
-- `elements`: An array of element objects that describe instances of the template to be sent. The elements are displayed horizontally, left to right with a slider.
+- `elements`: An array of element objects. The elements are displayed horizontally, left to right with a slider.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
