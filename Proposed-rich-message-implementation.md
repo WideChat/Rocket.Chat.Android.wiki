@@ -141,7 +141,7 @@ A vertical button layout can be described to the client by using `vertical_butto
 <a name="basic_rich_message"></a>
 ## Generic Template
 
-This is our basic form of rich message designed to combine various message types. It can include a title, text body, image, link, buttons, or any combination of types.
+The Generic Template combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements the Generic Template displays them vertically. 
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_attachment_with_buttons1.png]]
 
@@ -182,7 +182,7 @@ The Elements array contains these fields:
 <a name="carousel"></a>
 ## Carousel Template
 
-A carousel is when the list of elements are displayed left to right with a slider.
+Like the Generic Template, the Carousel Template combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements the Carousel Template displays them left to right with a slider.
 
 The Carousel Template contains these fields:
 
