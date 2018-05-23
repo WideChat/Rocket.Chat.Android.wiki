@@ -143,6 +143,8 @@ A vertical button layout can be described to the client by using `vertical_butto
 
 The Generic Template combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements the Generic Template displays them vertically. 
 
+This is an example of a single element.
+
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_attachment_with_buttons1.png]]
 
 The Generic Template contains these fields:
