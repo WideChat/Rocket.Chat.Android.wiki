@@ -193,8 +193,6 @@ The keyboard object contains these fields:
 
 - `buttons`: Array containing all keyboard buttons by order. See [buttons](../buttons/) for buttons parameter details.
 - `default_height`: _(Optional)_  When true the keyboard will always be displayed with the same height as the native keyboard.When false short keyboards will be displayed with the minimal possible height. Maximal height will be native keyboard height
-- `bg_color`: _(Optional)_ Background color of the keyboard.
-
 
 ```json
 {
@@ -202,7 +200,6 @@ The keyboard object contains these fields:
         "text": "Hi Peter.  Your opinion matters.  Please rate your experience below",
         "keyboard": {
             "default_height": true,
-            "bg_color": "#FFFFFF",
             "buttons": [
                  "<BUTTON_OBJECT>",
                   "<BUTTON_OBJECT>",
