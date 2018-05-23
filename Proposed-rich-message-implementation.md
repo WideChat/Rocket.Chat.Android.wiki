@@ -46,6 +46,7 @@ Below are the rich message types to be implemented. A [survey of rich messaging 
 | [Buttons](#buttons)
 | [Generic Template](#basic_rich_message)
 | [Custom Keyboard](#custom_keyboard)
+| [Carousel](#carousel)
 
 <a name="buttons"></a>
 ## Buttons 
@@ -177,6 +178,13 @@ The Elements array contains these fields:
   ]
 }
 ```
+
+<a name="carousel"></a>
+## Carousel
+
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
+
+A carousel is defined in the JSON as a list of `generic templates`
 
 <a name="custom_keyboard"></a>
 ### Custom Keyboards
