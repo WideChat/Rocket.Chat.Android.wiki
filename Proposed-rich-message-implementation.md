@@ -4,13 +4,13 @@ This implementation adds a `payload` field to [the message object described here
 
 The payload includes a `type` field:
 - `type`: _(Required)_ The type of content encapsulated in the payload. It is used to describe the content and indicate to the client how to layout and display the rich message.
+- `template_type`: _(Required when `type = template`)_ Indicates which known template to use when constructing the layout. Currently only supports `generic`.
 
 The `type` field options that are described in more detail below include:
 - `image`: An image only.
 - `horizontal_buttons`: An array of button objects to be displayed horizontally on the screen.
 - `vertical_buttons`: An array of button objects to be displayed vertically on the screen.
 - `template`: _(Requires the use of a `template_type` field)_ Indicates that the layout and contents will be described in the context of a known template.
-- `template_type`: _(Depends on `template`)_ Indicates which known template to use when constructing the layout. Currently only supports `generic`.
 
 Example JSON of a simple image only message showing the use of the payload field:
 ```json
