@@ -1,5 +1,7 @@
 This is a proposed implementation of rich message types in Rocket.chat. 
 
+A description of this proposed implementation can also be found in our [fork of the developer-guide here.](https://github.com/WideChat/docs/tree/ear_richMessages/developer-guides/realtime-api/the-message-object)
+
 This implementation adds a `payload` field to [the message object described here](https://rocket.chat/docs/developer-guides/realtime-api/the-message-object/)
 
 The payload includes a `type` field:
