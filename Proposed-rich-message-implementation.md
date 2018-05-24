@@ -61,7 +61,7 @@ Three types of actions can occur on click of buttons:
 
 This is an example of configurably sized webviews in front of the chat window.
 
-[[https://scontent-lax3-1.xx.fbcdn.net/v/t39.2365-6/17626044_283918708702158_8986183537380032512_n.png?_nc_cat=0&oh=41392474a5993ca08fc6972d0d5e3109&oe=5B86DB5F]]
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_integrated_webview_sizes.png]]
 
 Buttons can be added to the payload by using the `buttons` array consisting of one or more button objects. The button object contains these fields:
 
