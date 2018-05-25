@@ -82,12 +82,12 @@ Here are a few examples using horizontal buttons.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 
-A horizontal button layout can be described to the client by using `horizontal_buttons` in the payload.type field.
+A horizontal button layout can be described to the client by using `horizontalButtons` in the payload.type field.
 
 Example JSON using horizontal buttons.
 ```json
 "payload":{
-                "type":"horizontal_buttons",
+                "type":"horizontalButtons",
                 "text":"What do you want to do next?",
                 "buttons":[
                     {
@@ -120,7 +120,7 @@ Here's an example of buttons listed vertically.
 A vertical button layout can be described to the client by using `vertical_buttons` in the payload.type field. 
 ```json
 "payload":{
-                "type":"vertical_buttons",
+                "type":"verticalButtons",
                 "text":"What do you want to do next?",
                 "buttons":[
                     {
