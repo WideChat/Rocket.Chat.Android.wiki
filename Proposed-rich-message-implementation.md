@@ -6,13 +6,13 @@ This implementation adds a `payload` field to [the message object described here
 
 The payload includes a `type` field:
 - `type`: _(Required)_ The type of content encapsulated in the payload. It is used to describe the content and indicate to the client how to layout and display the rich message.
-- `template_type`: _(Required when `type = template`)_ Indicates which known template to use when constructing the layout. Currently only supports `generic`.
 
 The `type` field options that are described in more detail below include:
 - `image`: An image only.
-- `horizontal_buttons`: An array of button objects to be displayed horizontally on the screen.
-- `vertical_buttons`: An array of button objects to be displayed vertically on the screen.
-- `template`: _(Requires the use of a `template_type` field)_ Indicates that the layout and contents will be described in the context of a known template.
+- `horizontalButtons`: An array of button objects to be displayed horizontally on the screen.
+- `verticalButtons`: An array of button objects to be displayed vertically on the screen.
+- `generic`: The generic type combines various message components like title, text body, image, link, or buttons into an "element". Multiple elements can be described and displayed vertically.
+- `carousel`: A list of generic type elements that is displayed horizontally from left to right with a slider.
 
 Example JSON of a simple image only message showing the use of the payload field:
 ```json
@@ -23,8 +23,8 @@ Example JSON of a simple image only message showing the use of the payload field
             "rid": "<room-id>",
             "payload": {
                     "type": "image",
-                    "image_url": "<imgage-url>",
-                    "image_description": "This is my image!"
+                    "imageUrl": "<imgage-url>",
+                    "imageDescription": "This is my image!"
             },
             "ts": { "$date": 1480377601 },
             "u": {
@@ -46,9 +46,10 @@ Below are the rich message types to be implemented. A [survey of rich messaging 
 
 ## Rich Message Features
 | [Buttons](#buttons)
-| [Generic Template](#basic_rich_message)
-| [Custom Keyboard](#custom_keyboard)
+| [Generic](#basic_rich_message)
 | [Carousel](#carousel)
+| [Custom Keyboard](#custom_keyboard)
+
 
 <a name="buttons"></a>
 ## Buttons 
@@ -70,8 +71,8 @@ Buttons can be added to the payload by using the `buttons` array consisting of o
 - `type`: One of these "url", "web_view", or "postback"
 - `title`: Button title. (String)
 - `url`: _(Required with url type)_ This URL is opened in a mobile browser when the button is tapped.  (String)
-- `web_url`: _(Required with web_view type)_ This URL is opened in an integrated webview. The page view is in front of the chat window and it can be a configurably sized in conjunction with the `webview_height_ratio` field.  (String)
-- `webview_height_ratio`: _(Optional with web_view type)_ Height of the webview. Valid values: "compact", "tall", "full". Defaults to full.
+- `webUrl`: _(Required with web_view type)_ This URL is opened in an integrated webview. The page view is in front of the chat window and it can be a configurably sized in conjunction with the `webview_height_ratio` field.  (String)
+- `webviewHeightRatio`: _(Optional with web_view type)_ Height of the webview. Valid values: "compact", "tall", "full". Defaults to full.
 - `payload`: _(Required with the postback type) This data will be posted back into the chat window on behalf of the user, which will then be sent back into the chat stream with the bot. (String)
 - `image`: _(Optional)_ Url to an image to be displayed in a button.
 
@@ -92,8 +93,8 @@ Example JSON using horizontal buttons.
                     {
                         "type":"web_url",
                         "title":"<button-text>",
-                        "web_url": "<url-to-open-in-integrated-webview>",
-                        "webview_height_ratio": "<compact | tall | full>",
+                        "webUrl": "<url-to-open-in-integrated-webview>",
+                        "webviewHeightRatio": "<compact | tall | full>",
                     },
                     {
                         "type":"postback",
@@ -125,8 +126,8 @@ A vertical button layout can be described to the client by using `vertical_butto
                     {
                         "type":"web_url",
                         "title":"<button-text>",
-                        "web_url": "<url-to-open-in-integrated-webview>",
-                        "webview_height_ratio": "<compact | tall | full>",
+                        "webUrl": "<url-to-open-in-integrated-webview>",
+                        "webviewHeightRatio": "<compact | tall | full>",
                     },
                     {
                         "type":"postback",
@@ -145,9 +146,9 @@ A vertical button layout can be described to the client by using `vertical_butto
 
 
 <a name="basic_rich_message"></a>
-## Generic Template
+## Generic
 
-The Generic Template combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements the Generic Template displays them vertically. 
+The Generic type combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements the Generic type displays them vertically. 
 
 This is an example of a single element.
 
@@ -155,31 +156,29 @@ This is an example of a single element.
 
 The Generic Template contains these fields:
 
-- `type`: Must be "template" (String)
-- `template_type`: Must be "generic"
+- `type`: Must be "generic" (String)
 - `elements`: An array of element objects. The elements are displayed vertically.
 
 The Elements array contains these fields:
 
 - `title`: The title to display in the template. (String)
 - `subtitle`: _(Optional)_  The subtitle to display in the template. (String)
-- `image_url`: _(Optional)_ The URL of the image to display in the template. (String)
-- `default_actions`: _(Optional)_ The default action executed when the template is tapped. Accepts the same properties as URL button, except title. (Object)
+- `imageUrl`: _(Optional)_ The URL of the image to display in the template. (String)
+- `defaultActions`: _(Optional)_ The default action executed when the template is tapped. Accepts the same properties as URL button, except title. (Object)
 - `buttons`: _(Optional)_ An array of buttons to append to the template. A maximum of 3 buttons per element is supported.
 
 ```json
 "payload": {
-  "type":"template",
-  "template_type":"generic",
+  "type":"generic",
   "elements":[
      {
          "title":"<TITLE_TEXT>",
-         "image_url":"<IMAGE_URL_TO_DISPLAY>",
+         "imageUrl":"<IMAGE_URL_TO_DISPLAY>",
          "subtitle":"<SUBTITLE_TEXT>",
-         "default_action": {
+         "defaultAction": {
              "type": "web_url",
              "url": "<DEFAULT_URL_TO_OPEN>",
-             "webview_height_ratio": "<COMPACT | TALL | FULL>"
+             "webviewHeightRatio": "<COMPACT | TALL | FULL>"
          },
          "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
     },
@@ -188,42 +187,40 @@ The Elements array contains these fields:
 ```
 
 <a name="carousel"></a>
-## Carousel Template
+## Carousel
 
-Like the Generic Template, the Carousel Template combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements the Carousel Template displays them left to right with a slider.
+Like the Generic type, the Carousel type combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements, the carousel displays them left to right with a slider.
 
-The Carousel Template contains these fields:
+The Carousel type contains these fields:
 
-- `type`: Must be "template" (String)
-- `template_type`: Must be "carousel"
+- `type`: Must be "carousel" (String)
 - `elements`: An array of element objects. The elements are displayed horizontally, left to right with a slider.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_carousel_with_cards.png]]
 
 ```json
 "payload": {
-  "type":"template",
-  "template_type":"carousel",
+  "type":"carousel",
   "elements":[
      {
          "title":"<TITLE_TEXT>",
          "image_url":"<IMAGE_URL_TO_DISPLAY>",
          "subtitle":"<SUBTITLE_TEXT>",
-         "default_action": {
+         "defaultAction": {
              "type": "web_url",
              "url": "<DEFAULT_URL_TO_OPEN>",
-             "webview_height_ratio": "<COMPACT | TALL | FULL>"
+             "webviewHeightRatio": "<COMPACT | TALL | FULL>"
          },
          "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
     },
     {
          "title":"<TITLE_TEXT>",
-         "image_url":"<IMAGE_URL_TO_DISPLAY>",
+         "imageUrl":"<IMAGE_URL_TO_DISPLAY>",
          "subtitle":"<SUBTITLE_TEXT>",
-         "default_action": {
+         "defaultAction": {
              "type": "web_url",
              "url": "<DEFAULT_URL_TO_OPEN>",
-             "webview_height_ratio": "<COMPACT | TALL | FULL>"
+             "webviewHeightRatio": "<COMPACT | TALL | FULL>"
          },
          "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
     },
@@ -246,20 +243,21 @@ The initial implementation displays an arbitrary set of buttons vertically insid
 The keyboard object contains these fields:
 
 - `buttons`: Array containing all keyboard buttons by order. See [buttons](../buttons/) for buttons parameter details.
-- `default_height`: _(Optional)_  When true the keyboard will always be displayed with the same height as the native keyboard.When false short keyboards will be displayed with the minimal possible height. Maximal height will be native keyboard height
+- `defaultHeight`: _(Optional)_  When true the keyboard will always be displayed with the same height as the native keyboard.When false short keyboards will be displayed with the minimal possible height. Maximal height will be native keyboard height
 
 ```json
 {
     "payload": {
-        "text": "Hi Peter.  Your opinion matters.  Please rate your experience below",
-        "keyboard": {
-            "default_height": true,
-            "buttons": [
-                 "<BUTTON_OBJECT>",
-                  "<BUTTON_OBJECT>",
-                  "<BUTTON_OBJECT>",
-                  "..."
-            ]
-        }
+            "type": "image",
+            "image_url": "<imgage-url>",
+            "imageDescription": "Welcome!"
+            "keyboard": {
+                "defaultHeight": true,
+                "buttons": [
+                    "<BUTTON_OBJECT>",
+                     "<BUTTON_OBJECT>",
+                     "<BUTTON_OBJECT>",
+                     "..."]
+            }
     }
 }
