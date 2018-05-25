@@ -91,7 +91,7 @@ Example JSON using horizontal buttons.
                 "text":"What do you want to do next?",
                 "buttons":[
                     {
-                        "type":"web_url",
+                        "type":"webUrl",
                         "title":"<button-text>",
                         "webUrl": "<url-to-open-in-integrated-webview>",
                         "webviewHeightRatio": "<compact | tall | full>",
@@ -124,7 +124,7 @@ A vertical button layout can be described to the client by using `vertical_butto
                 "text":"What do you want to do next?",
                 "buttons":[
                     {
-                        "type":"web_url",
+                        "type":"webUrl",
                         "title":"<button-text>",
                         "webUrl": "<url-to-open-in-integrated-webview>",
                         "webviewHeightRatio": "<compact | tall | full>",
@@ -204,10 +204,10 @@ The Carousel type contains these fields:
   "elements":[
      {
          "title":"<TITLE_TEXT>",
-         "image_url":"<IMAGE_URL_TO_DISPLAY>",
+         "imageUrl":"<IMAGE_URL_TO_DISPLAY>",
          "subtitle":"<SUBTITLE_TEXT>",
          "defaultAction": {
-             "type": "web_url",
+             "type": "webUrl",
              "url": "<DEFAULT_URL_TO_OPEN>",
              "webviewHeightRatio": "<COMPACT | TALL | FULL>"
          },
@@ -218,7 +218,7 @@ The Carousel type contains these fields:
          "imageUrl":"<IMAGE_URL_TO_DISPLAY>",
          "subtitle":"<SUBTITLE_TEXT>",
          "defaultAction": {
-             "type": "web_url",
+             "type": "webUrl",
              "url": "<DEFAULT_URL_TO_OPEN>",
              "webviewHeightRatio": "<COMPACT | TALL | FULL>"
          },
@@ -249,7 +249,7 @@ The keyboard object contains these fields:
 {
     "payload": {
             "type": "image",
-            "image_url": "<imgage-url>",
+            "imageUrl": "<imgage-url>",
             "imageDescription": "Welcome!"
             "keyboard": {
                 "defaultHeight": true,
