@@ -117,7 +117,7 @@ Here's an example of buttons listed vertically.
 
  [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
-A vertical button layout can be described to the client by using `vertical_buttons` in the payload.type field. 
+A vertical button layout can be described to the client by using `verticalButtons` in the payload.type field. 
 ```json
 "payload":{
                 "type":"verticalButtons",
