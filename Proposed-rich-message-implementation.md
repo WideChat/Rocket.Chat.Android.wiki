@@ -72,7 +72,7 @@ Buttons can be added to the payload by using the `buttons` array consisting of o
 - `title`: Button title. (String)
 - `url`: _(Required with "url" type)_ This URL is opened in a mobile browser when the button is tapped.  (String)
 - `webUrl`: _(Required with "webView" type)_ This URL is opened in an integrated webview. The page view is in front of the chat window and it can be a configurably sized in conjunction with the `webviewHeightRatio` field.  (String)
-- `webviewHeightRatio`: _(Optional with web_view type)_ Height of the webview. Valid values: "compact", "tall", "full". Defaults to full.
+- `webviewHeightRatio`: _(Optional with "webView" type)_ Height of the webview. Valid values: "compact", "tall", "full". Defaults to full.
 - `payload`: _(Required with the postback type) This data will be posted back into the chat window on behalf of the user, which will then be sent back into the chat stream with the bot. (String)
 - `image`: _(Optional)_ Url to an image to be displayed in a button.
 
