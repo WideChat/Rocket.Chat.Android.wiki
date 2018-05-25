@@ -148,18 +148,18 @@ A vertical button layout can be described to the client by using `verticalButton
 <a name="basic_rich_message"></a>
 ## Generic
 
-The Generic type combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements the Generic type displays them vertically. 
+The generic type combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements the generic type displays them vertically. 
 
 This is an example of a single element.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_attachment_with_buttons1.png]]
 
-A Generic type contains these fields:
+The generic type contains these fields:
 
 - `type`: Must be "generic" (String)
 - `elements`: An array of element objects. The elements are displayed vertically.
 
-The Elements array contains these fields:
+The elements array contains these fields:
 
 - `title`: The title to display in the template. (String)
 - `subtitle`: _(Optional)_  The subtitle to display in the template. (String)
@@ -189,9 +189,9 @@ The Elements array contains these fields:
 <a name="carousel"></a>
 ## Carousel
 
-Like the Generic type, the Carousel type combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements, the carousel displays them left to right with a slider.
+Like the generic type, the carousel type combines various message components like title, text body, image, link, or buttons into an element in an elements array. When there are multiple elements, the carousel displays them left to right with a slider.
 
-The Carousel type contains these fields:
+The carousel type contains these fields:
 
 - `type`: Must be "carousel" (String)
 - `elements`: An array of element objects. The elements are displayed horizontally, left to right with a slider.
