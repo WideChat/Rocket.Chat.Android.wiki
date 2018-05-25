@@ -154,7 +154,7 @@ This is an example of a single element.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/slack_attachment_with_buttons1.png]]
 
-The Generic Template contains these fields:
+A Generic type contains these fields:
 
 - `type`: Must be "generic" (String)
 - `elements`: An array of element objects. The elements are displayed vertically.
