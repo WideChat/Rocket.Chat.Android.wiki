@@ -9,8 +9,8 @@ The payload includes a `type` field:
 
 The `type` field options that are described in more detail below include:
 - `image`: An image only.
-- `horizontalButtons`: An array of button objects to be displayed horizontally on the screen.
-- `verticalButtons`: An array of button objects to be displayed vertically on the screen.
+- `buttons`: An array of button objects to be displayed either horizontally or vertically on the screen. The
+`button_layout` field can be used in conjunction with `buttons` at any level to describe the layout (horizontal | vertical). Defaults to `vertical`.
 - `generic`: The generic type combines various message components like title, text body, image, link, or buttons into an "element". Multiple elements can be described and displayed vertically.
 - `carousel`: A list of generic type elements that is displayed horizontally from left to right with a slider.
 
@@ -76,18 +76,23 @@ Buttons can be added to the payload by using the `buttons` array consisting of o
 - `payload`: _(Required with the postback type) This data will be posted back into the chat window on behalf of the user, which will then be sent back into the chat stream with the bot. (String)
 - `image`: _(Optional)_ Url to an image to be displayed in a button.
 
-### Horizontal Buttons
-
-Here are a few examples using horizontal buttons.
+Here are a few examples using buttons.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
-A horizontal button layout can be described to the client by using `horizontalButtons` in the payload.type field.
+The buttons can be rendered either horizontally or vertically using the `button_layout` field at any level in the payload.
+- `button_layout`: _(Depends on `type: buttons`)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
+
+
+### Horizontal buttons
+A horizontal button layout can be described to the client by using `horizontal` in the payload.button_layout field.
 
 Example JSON using horizontal buttons.
 ```json
 "payload":{
-                "type":"horizontalButtons",
+                "type":"buttons",
+                "button_layout": "horizontal",
                 "text":"What do you want to do next?",
                 "buttons":[
                     {
@@ -111,16 +116,12 @@ Example JSON using horizontal buttons.
             },
 ```
 
-### Vertical Buttons
-
-Here's an example of buttons listed vertically. 
-
- [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
-
-A vertical button layout can be described to the client by using `verticalButtons` in the payload.type field. 
+### Vertical buttons
+A vertical button layout can be described to the client by using `vertical` in the payload.button_layout field. 
 ```json
 "payload":{
-                "type":"verticalButtons",
+                "type":"buttons",
+                "button_layout":"vertical",
                 "text":"What do you want to do next?",
                 "buttons":[
                     {
@@ -165,7 +166,7 @@ The elements array contains these fields:
 - `subtitle`: _(Optional)_  The subtitle to display in the template. (String)
 - `imageUrl`: _(Optional)_ The URL of the image to display in the template. (String)
 - `defaultActions`: _(Optional)_ The default action executed when the template is tapped. Accepts the same properties as URL button, except title. (Object)
-- `buttons`: _(Optional)_ An array of buttons to append to the template. A maximum of 3 buttons per element is supported.
+- `buttons`: _(Optional)_ An array of buttons to append to the template, rendered either vertical or horizontal using the previously described `button_layout` field.
 
 ```json
 "payload": {
@@ -180,6 +181,7 @@ The elements array contains these fields:
              "url": "<DEFAULT_URL_TO_OPEN>",
              "webviewHeightRatio": "<COMPACT | TALL | FULL>"
          },
+         "button_layout":"horizontal",
          "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
     },
   ]
@@ -211,6 +213,7 @@ The carousel type contains these fields:
              "url": "<DEFAULT_URL_TO_OPEN>",
              "webviewHeightRatio": "<COMPACT | TALL | FULL>"
          },
+         "button_layout":"horizontal",
          "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
     },
     {
@@ -222,6 +225,7 @@ The carousel type contains these fields:
              "url": "<DEFAULT_URL_TO_OPEN>",
              "webviewHeightRatio": "<COMPACT | TALL | FULL>"
          },
+         "button_layout":"vertical",
          "buttons":["<BUTTON_OBJECT>", "<BUTTON_OBJECT>", "<BUTTON_OBJECT>" ]      
     },
   ]
@@ -254,6 +258,7 @@ The keyboard object contains these fields:
             "imageDescription": "Welcome!",
             "keyboard": {
                 "defaultHeight": true,
+                "button_layout":"horizontal",
                 "buttons": [
                     "<BUTTON_OBJECT>",
                      "<BUTTON_OBJECT>",
