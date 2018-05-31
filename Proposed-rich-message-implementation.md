@@ -81,8 +81,8 @@ Here are a few examples using buttons.
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
 
-The buttons can be rendered either horizontally or vertically using the `button_layout` field at any level in the payload.
-- `button_layout`: _(Depends on `type: buttons`)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
+The buttons can be rendered either horizontally or vertically using the `button_layout` field at any level in the payload outside of the buttons array itself.
+- `button_layout`: _(Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
 
 
 ### Horizontal buttons
