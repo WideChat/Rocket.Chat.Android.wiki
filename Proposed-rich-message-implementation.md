@@ -235,10 +235,11 @@ The carousel type contains these fields:
 Keyboard is a type of menu that replaces the traditional keyboard, allowing a user to select from a series of options instead of typing out a request. When present it temporarily replaces the default keyboard on the mobile device with predefined reply options or actions implemented using buttons.
 
 [[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_above_composer_menu.png]]
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/viber_below_composer.png]]
 
 A keyboard can be attached to any message type. To attach a keyboard to a message simply add the `keyboard` parameters to the payload JSON.
 
-The initial implementation displays an arbitrary set of buttons vertically inside the keyboard space.
+The keyboard implementation will display an arbitrary set of buttons either vertically or horizontally inside the keyboard space.
 
 The keyboard object contains these fields:
 
