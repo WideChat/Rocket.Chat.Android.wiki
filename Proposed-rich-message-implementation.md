@@ -165,7 +165,7 @@ The elements array contains these fields:
 - `imageUrl`: _(Optional)_ The URL of the image to display in the template. (String)
 - `defaultActions`: _(Optional)_ The default action executed when the template is tapped. Accepts the same properties as URL button, except title. (Object)
 - `buttons`: _(Optional)_ An array of buttons to append to the template, rendered either vertical or horizontal using the previously described `button_layout` field.
-- `button_layout`: _(Optional. Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
+- `button_layout`: _(Optional. Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the chat window. Possible values: `vertical` or `horizontal`.
 
 
 ```json
@@ -248,7 +248,7 @@ The keyboard implementation will display an arbitrary set of buttons either vert
 The keyboard object contains these fields:
 
 - `buttons`: Array containing all keyboard buttons by order. See [buttons](#buttons) for buttons parameter details.
-- `button_layout`: _(Optional. Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
+- `button_layout`: _(Optional. Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the keyboard. Possible values: `vertical` or `horizontal`.
 - `defaultHeight`: _(Optional)_  When true the keyboard will always be displayed with the same height as the native keyboard.When false short keyboards will be displayed with the minimal possible height. Maximal height will be native keyboard height
 
 ```json
