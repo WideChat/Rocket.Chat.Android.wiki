@@ -10,7 +10,7 @@ The payload includes a `type` field:
 The `type` field options that are described in more detail below include:
 - `image`: An image only.
 - `buttons`: An array of button objects to be displayed either horizontally or vertically on the screen. The
-`button_layout` field can be used in conjunction with `buttons` at any level to describe the layout (horizontal | vertical). Defaults to `vertical`.
+`button_layout` field can be used in conjunction with `buttons` to describe the layout (horizontal | vertical). Defaults to `vertical`.
 - `generic`: The generic type combines various message components like title, text body, image, link, or buttons into an "element". Multiple elements can be described and displayed vertically.
 - `carousel`: A list of generic type elements that is displayed horizontally from left to right with a slider.
 
@@ -76,16 +76,12 @@ Buttons can be added to the payload by using the `buttons` array consisting of o
 - `payload`: _(Required with the postback type) This data will be posted back into the chat window on behalf of the user, which will then be sent back into the chat stream with the bot. (String)
 - `image`: _(Optional)_ Url to an image to be displayed in a button.
 
-Here are a few examples using buttons.
-
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
-[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
-
-The buttons can be rendered either horizontally or vertically using the `button_layout` field at any level in the payload outside of the buttons array itself.
-- `button_layout`: _(Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
-
+The buttons can be rendered either horizontally or vertically using the `button_layout` field in the payload.
+- `button_layout`: _(Optional. Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
 
 ### Horizontal buttons
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/messenger_quick_reply.png]]
+
 A horizontal button layout can be described to the client by using `horizontal` in the payload.button_layout field.
 
 Example JSON using horizontal buttons.
@@ -117,6 +113,8 @@ Example JSON using horizontal buttons.
 ```
 
 ### Vertical buttons
+[[https://github.com/WideChat/Rocket.Chat.Android/blob/jh-rich-message-wiki/telegram_below_composer_menu.png]]
+
 A vertical button layout can be described to the client by using `vertical` in the payload.button_layout field. 
 ```json
 "payload":{
@@ -167,6 +165,8 @@ The elements array contains these fields:
 - `imageUrl`: _(Optional)_ The URL of the image to display in the template. (String)
 - `defaultActions`: _(Optional)_ The default action executed when the template is tapped. Accepts the same properties as URL button, except title. (Object)
 - `buttons`: _(Optional)_ An array of buttons to append to the template, rendered either vertical or horizontal using the previously described `button_layout` field.
+- `button_layout`: _(Optional. Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
+
 
 ```json
 "payload": {
@@ -248,6 +248,7 @@ The keyboard implementation will display an arbitrary set of buttons either vert
 The keyboard object contains these fields:
 
 - `buttons`: Array containing all keyboard buttons by order. See [buttons](#buttons) for buttons parameter details.
+- `button_layout`: _(Optional. Depends on the inclusion of a buttons array)_ Describes how the buttons are to be laid out in the chat window or keyboard. Possible values: `vertical` or `horizontal`.
 - `defaultHeight`: _(Optional)_  When true the keyboard will always be displayed with the same height as the native keyboard.When false short keyboards will be displayed with the minimal possible height. Maximal height will be native keyboard height
 
 ```json
