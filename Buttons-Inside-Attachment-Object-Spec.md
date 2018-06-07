@@ -21,26 +21,25 @@ The Link Button action object contains these fields:
 Example JSON using link buttons.
 ```json
 {
-  "...",
-  "...",
-  "attachments": [
+  "messages": [
     {
-      "...",
-      "...",
-      "actions": [
+      "attachments": [
         {
-          "type": "button",
-          "text": "Book flights 🛫",
-          "url": "https://flights.example.com/book/r123456",
-        },
-        {
-          "type": "button",
-          "text": "Cancel travel request",
-          "url": "https://requests.example.com/cancel/r123456",
+          "actions": [
+            {
+              "type": "button",
+              "text": "Book flights 🛫",
+              "url": "https://flights.example.com/book/r123456",
+            },
+            {
+              "type": "button",
+              "text": "Cancel travel request",
+              "url": "https://requests.example.com/cancel/r123456",
+            }
+          ]
         }
-      ]
-    }
-  ]
+      }
+    ]
 }
 
 
