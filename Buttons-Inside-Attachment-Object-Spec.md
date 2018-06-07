@@ -25,7 +25,7 @@ Example JSON using link buttons.
 {
   "messages": [
     {
-      "msg": "<@W1A2BC3DD> approved your travel request. Book any airline you like by continuing below."
+      "msg": "<@W1A2BC3DD> approved your travel request. Book any airline you like by continuing below.",
       "attachments": [
         {
           "actions": [
