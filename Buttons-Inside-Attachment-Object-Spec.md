@@ -1,6 +1,6 @@
 This is an implementation of rich message buttons inside the current `attachments` object found in the Rocket.Chat message object. 
 
-This document assumes that the reader already has knowledge of the current message and attachments objects.
+This document assumes that the reader already has knowledge of the current `message` and `attachments` objects.
 
 This implementation is modeled after Slacks button implementation.
 
