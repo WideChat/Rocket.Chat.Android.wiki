@@ -35,10 +35,11 @@ Example JSON using link buttons.
               "type": "button",
               "text": "Cancel travel request",
               "url": "https://requests.example.com/cancel/r123456",
-            }
+            },
           ]
-        }
-      ]
+        },
+    },
+  ]
 }
 
 
