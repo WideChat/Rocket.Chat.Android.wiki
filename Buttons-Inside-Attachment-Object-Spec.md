@@ -8,9 +8,9 @@ New fields will be added to the current `attachments` object:
 - `actions`: _(Required when the attachment contains buttons)_ A collection of actions to include in the attachment (slack offers a couple of actions but this spec will only describe buttons). A maximum of 5 actions per attachment may be provided. (Array)
 - `callback_id`: _(Required when the attachment contains `interactive buttons`)_ The provided string will act as a unique identifier for the collection of buttons within the attachment. It will be sent back to your message button action URL with each invoked action. It is key to identifying the interaction you're working with.
 
-Two button types will be described: `link button` and `interactive button`.
+Two button types will be described: `link buttons` and `interactive buttons`.
 
-##Link Button
+## Link Buttons
 Link buttons are a kind of message attachment `action`. They're just links that look like buttons.
 
 The Link Button action object contains these fields:
