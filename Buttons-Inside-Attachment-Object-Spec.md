@@ -2,7 +2,7 @@ This is an implementation of rich message buttons inside the current `attachment
 
 This document assumes that the reader already has knowledge of the current `message` and `attachments` objects.
 
-This implementation is modeled after Slacks button implementation.
+This implementation is modeled after Slack's button implementation.
 
 New fields will be added to the current `attachments` object:
 - `actions`: _(Required when the attachment contains buttons)_ A collection of actions to include in the attachment (slack offers a couple of actions but this spec will only describe buttons). A maximum of 5 actions per attachment may be provided. (Array)
