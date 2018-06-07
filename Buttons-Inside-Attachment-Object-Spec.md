@@ -38,6 +38,7 @@ Example JSON using link buttons.
             },
           ]
         },
+      ]
     },
   ]
 }
