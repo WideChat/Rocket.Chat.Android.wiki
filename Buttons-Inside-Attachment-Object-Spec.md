@@ -13,6 +13,8 @@ Two button types will be described: `link buttons` and `interactive buttons`.
 ## Link Buttons
 Link buttons are a kind of message attachment `action`. They're just links that look like buttons.
 
+[[https://a.slack-edge.com/6a36f/img/api/link_buttons_example.png]]
+
 The Link Button action object contains these fields:
 - `type`: _(Required)_  Must be "button" to tell Rocket Chat you want to render a button. (String)
 - `text`: _(Required)_  A UTF-8 string label for this button. Be brief but descriptive and actionable. (String)
@@ -23,6 +25,7 @@ Example JSON using link buttons.
 {
   "messages": [
     {
+      "msg": "<@W1A2BC3DD> approved your travel request. Book any airline you like by continuing below."
       "attachments": [
         {
           "actions": [
