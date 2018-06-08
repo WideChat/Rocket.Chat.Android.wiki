@@ -15,13 +15,13 @@ When an action is selected in Slack, your app will be notified with some relevan
 
 When an action is selected in Slack, your app will be notified with some relevant info; your app could then follow up by:
 
-💬 Posting a message in the channel.
-💭 Posting an ephemeral message to the user.
-💬 Replying to the selected message in the thread.
-👍 Adding a reaction emoji to the selected message.
-📎 Adding an attachment to the selected message.
-💭 Sending a direct message to the user.
-📝 Opening a dialog for further information.
+- 💬 Posting a message in the channel.
+- 💭 Posting an ephemeral message to the user.
+- 💬 Replying to the selected message in the thread.
+- 👍 Adding a reaction emoji to the selected message.
+- 📎 Adding an attachment to the selected message.
+- 💭 Sending a direct message to the user.
+- 📝 Opening a dialog for further information.
 
 The potential use cases for custom actions are unbounded. Your app could generate a support ticket from a message, or file away information about an important lead, or maybe it'd let someone save the classic Toto song they just saw posted.
 
