@@ -8,7 +8,7 @@ New fields will be added to the current `attachments` object:
 - `actions`: _(Required when the attachment contains buttons)_ A collection of actions to include in the attachment (slack offers many actions, including custom actions, but this spec will only describe buttons). A maximum of 5 actions per attachment may be provided. (Array)
 - `callback_id`: _(Required when the attachment contains `interactive buttons`)_ The provided string will act as a unique identifier for the collection of buttons within the attachment. It will be sent back to your message button action URL with each invoked action. It is key to identifying the interaction you're working with.
 
-### A little more about `actions`
+#### A little more about `actions`
 Actions allow your users to quickly send messages from Slack directly to your app, enabling them to create tasks, comment on messages, follow-up from tickets, and more.
 
 When an action is selected in Slack, your app will be notified with some relevant info; your app could then follow up by:
