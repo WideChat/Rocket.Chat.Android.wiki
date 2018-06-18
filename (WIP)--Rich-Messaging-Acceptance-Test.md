@@ -27,3 +27,11 @@ These will be tested by sending messages to RichMessageTestBot on https://dev.ve
 1. Bot returns a button with an image in it
 1. User clicks the button
 1. Some text goes to that chatroom as being from the user
+
+### 5. Attachment With Multiple Buttons
+
+1. User sends "multiple buttons"
+2. Bot returns multiple buttons (horizontally for now presumably as that is the slack way)
+
+### 6. Full Attachment
+
