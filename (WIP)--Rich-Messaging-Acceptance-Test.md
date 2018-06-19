@@ -1,4 +1,4 @@
-These will be tested by sending messages to RichMessageTestBot on https://dev.veranda.viasat.io, which should then send the described attachments based on configuration of intents in dialogflow.
+These will be tested by sending messages to RichMessageTestBot at https://dev.veranda.viasat.io/direct/RichMessageTestBot, which should then send the described attachments based on configuration of intents in dialogflow.
 
 ### 1. Text Button With Url
 
