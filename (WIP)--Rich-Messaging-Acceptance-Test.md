@@ -31,7 +31,7 @@ These will be tested by sending messages to RichMessageTestBot at https://dev.ve
 ### 5. Attachment With Multiple Buttons
 
 1. User sends "multiple buttons"
-2. Bot returns multiple buttons (horizontally for now presumably as that is the slack way)
+2. Bot returns multiple buttons (vertically for now presumably as that is the slack way on mobile)
 
 ### 6. Full Attachment
 
