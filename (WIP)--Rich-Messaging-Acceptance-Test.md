@@ -1,4 +1,6 @@
-These will be tested by sending messages to RichMessageTestBot at https://dev.veranda.viasat.io/direct/RichMessageTestBot, which should then send the described attachments based on configuration of intents in dialogflow. RichMessageTestBot is also configured in Slack for testing purposes here: https://webfootnotes.slack.com/messages/DBBUCQ355/ (currently triggered by "slack attachment with buttons" message). 
+These will be tested by sending messages to RichMessageTestBot at https://dev.veranda.viasat.io/direct/RichMessageTestBot, which should then send the described attachments based on configuration of intents in dialogflow. 
+
+RichMessageTestBot is also configured in Slack for testing purposes here: https://webfootnotes.slack.com/messages/DBBUCQ355/ (currently triggered by "slack attachment with buttons" message). 
 
 ### 1. Text Button With Url
 
