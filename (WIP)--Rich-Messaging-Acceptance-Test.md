@@ -1,6 +1,6 @@
 These will be tested by sending messages to RichMessageTestBot at https://dev.veranda.viasat.io/direct/RichMessageTestBot, which should then send the described attachments based on configuration of intents in dialogflow. 
 
-RichMessageTestBot is also configured in Slack for testing purposes here: https://webfootnotes.slack.com/messages/DBBUCQ355/ (currently triggered by "slack attachment with buttons" message). 
+RichMessageTestBot is also configured as an app in Slack for testing purposes here: https://webfootnotes.slack.com/messages/DBBUCQ355/. An example of an attachment with buttons can be triggered by "slack attachment with buttons" message. 
 
 ### 1. Text Button With Url
 
@@ -8,6 +8,8 @@ RichMessageTestBot is also configured in Slack for testing purposes here: https:
 1. Bot returns a button with text in it
 1. User clicks the button
 1. A webview of a url opens
+
+Sending "slack text button with msg" message to the richmessagetestbot in slack produces the slack equivalent of this button for reference.
 
 ### 2. Text Button With Msg
 
