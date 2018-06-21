@@ -11,9 +11,9 @@ New fields will be added to the current `attachments` object:
 
 The Button action object contains these fields:
 - `type`: _(Required)_  Must be "button" to tell Rocket Chat you want to render a button. (String)
-- `text`: _(Optional)_  A UTF-8 string label for this button. Be brief but descriptive and actionable. (String)
+- `text`: _(Required if `imageUrl` is not used)_  A UTF-8 string label for this button. Be brief but descriptive and actionable. (String)
 - `url`: _(Optional)_ The fully qualified http or https URL to deliver users to. Invalid URLs will result in a message posted with the button omitted. If present the url will be opened in a webview. (String)
-- `imageUrl`: _(Optional)_ Location of an image to be rendered as the button. (String)  NOTE: Not represented in the example above.
+- `imageUrl`: _(Required if `text` is not used)_ Location of an image to be rendered as the button. (String)  NOTE: Not represented in the example above.
 - `msg`: _(Optional)_ A text message that will be sent back into the chat window on behalf of the user. (String)
 
 Example JSON using button actions.
@@ -24,18 +24,22 @@ Example JSON using button actions.
       "msg": "<@W1A2BC3DD> approved your travel request. Book any airline you like by continuing below.",
       "attachments": [
         {
+          "title": "example button actions", 
           "actions": [
             {
               "type": "button",
               "text": "Book flights 🛫",
-              "url": "https://flights.example.com/book/r123456",
-              "imageUrl": "<my_image_url>"
+              "url": "https://flights.example.com/book/r123456"
             },
             {
               "type": "button",
               "text": "Cancel travel request",
-              "url": "https://requests.example.com/cancel/r123456",
-              "imageUrl": "<my_image_url>"
+              "url": "https://requests.example.com/cancel/r123456"
+            },
+            {
+              "type": "button",
+              "imageUrl": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
+              "url": "https://flights.example.com/book/r123456"
             },
             {
               "type": "button",
