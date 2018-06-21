@@ -9,6 +9,25 @@ RichMessageTestBot is also configured as an app in Slack for testing purposes he
 1. User clicks the button
 1. A webview of a url opens
 
+The custom payload in dialogflow:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "text button with url",
+      "actions": [
+        {
+          "type": "button",
+          "text": "Book flights",
+          "url": "http://www.kayak.com"
+        }
+      ]
+    }
+  ]
+}
+```
+
 Sending "slack text button with url" message to the richmessagetestbot in slack produces the slack equivalent of this button for reference.
 
 ### 2. Text Button With Msg
