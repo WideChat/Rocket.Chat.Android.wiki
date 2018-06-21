@@ -9,7 +9,7 @@ RichMessageTestBot is also configured as an app in Slack for testing purposes he
 1. User clicks the button
 1. A webview of a url opens
 
-Sending "slack text button with msg" message to the richmessagetestbot in slack produces the slack equivalent of this button for reference.
+Sending "slack text button with url" message to the richmessagetestbot in slack produces the slack equivalent of this button for reference.
 
 ### 2. Text Button With Msg
 
