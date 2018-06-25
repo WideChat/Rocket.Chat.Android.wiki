@@ -56,5 +56,7 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 1. User sends "multiple buttons"
 2. Bot returns multiple buttons (vertically for now presumably as that is the slack way on mobile)
 
-### 6. Full Attachment
+### 6. With Msg not displayed in window (add field to distinguish)
+### 7. click of url button results in webview (add field to distinguish)
+### 8. configuration of webview size (add field to specify size)
 
