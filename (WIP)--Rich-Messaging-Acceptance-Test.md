@@ -7,7 +7,7 @@ RichMessageTestBot is also configured as an app in Slack for testing purposes he
 1. User sends “text button with url”
 1. Bot returns a button with text in it
 1. User clicks the button
-1. A webview of a url opens
+1. A chrome custom tab of a url opens
 
 The custom payload in dialogflow:
 
@@ -31,9 +31,9 @@ The custom payload in dialogflow:
 
 Sending "slack text button with url" message to the richmessagetestbot in slack produces the slack equivalent of this button for reference.
 
-### 2. Text Button With Msg
+### 2. Text Button With Msg in Chat Window
 
-1. User sends “text button with msg”
+1. User sends “text button with msg in chat window”
 1. Bot returns a button with text in it
 1. User clicks the button
 1. Some text goes to that chatroom as being from the user
@@ -43,11 +43,11 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 1. User sends “image button with url”
 1. Bot returns a button with an image in it
 1. User clicks the button
-1. A webview of a url opens
+1. A chrome custom tab of a url opens
 
-### 4. Image Button With Msg
+### 4. Image Button With Msg in Chat Window
 
-1. User sends “image button with msg”
+1. User sends “image button with msg in chat window”
 1. Bot returns a button with an image in it
 1. User clicks the button
 1. Some text goes to that chatroom as being from the user
@@ -57,7 +57,14 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 1. User sends "multiple buttons"
 2. Bot returns multiple buttons (vertically for now presumably as that is the slack way on mobile)
 
-### 6. With Msg not displayed in window (add field to distinguish)
+### 6. Button With Msg not displayed in window 
+
+1. User sends “button with msg not in chat window”
+1. Bot returns a button
+1. User clicks the button
+1. <TODO> what is the check for this?
+
+
 ### 7. click of url button results in webview (add field to distinguish)
 ### 8. configuration of webview size (add field to specify size)
 
