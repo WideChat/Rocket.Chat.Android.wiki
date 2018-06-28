@@ -20,7 +20,8 @@ The custom payload in dialogflow:
         {
           "type": "button",
           "text": "Book flights",
-          "url": "http://www.kayak.com"
+          "url": "http://www.kayak.com",
+          "url_view_type": "chrome_custom_tab"
         }
       ]
     }
