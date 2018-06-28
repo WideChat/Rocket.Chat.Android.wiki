@@ -12,7 +12,7 @@ New fields will be added to the current `attachments` object:
 The Button action object contains these fields:
 - `type`: _(Required)_  Must be `button` to tell Rocket Chat you want to render a button. (String)
 - `text`: _(Required if `image_url` is not used)_  A UTF-8 string label for this button. Be brief but descriptive and actionable. (String)
-- `url`: _(Optional)_ The fully qualified http or https URL to deliver users to. Invalid URLs will result in a message posted with the button omitted. If present the url will be opened in a webview. (String)
+- `url`: _(Optional)_ The fully qualified http or https URL to deliver users to. Invalid URLs will result in a message posted with the button omitted. If present the url will be opened in what is configured in `url_view_type`. (String)
    - `url_view_type`: _(Required with `url`)_ Indicates what the image url is to be opened in - 
    `chrome_custom_tab` or `webview`. (String)
 - `image_url`: _(Required if `text` is not used)_ Location of an image to be rendered as the button. (String)  NOTE: Not represented in the example above.
