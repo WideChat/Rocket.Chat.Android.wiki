@@ -65,6 +65,12 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 1. (what is the best check for this?)
 
 
-### 7. click of url button results in webview (add field to distinguish)
+### 7. Url Button With Webview (add field to distinguish)
+
+1. User sends “button with webview”
+1. Bot returns a button
+1. User clicks the button
+1. A webview of a url opens
+
 ### 8. configuration of webview size (add field to specify size)
 
