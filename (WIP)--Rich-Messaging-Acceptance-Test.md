@@ -57,7 +57,7 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 1. User sends "multiple buttons"
 2. Bot returns multiple buttons (vertically for now presumably as that is the slack way on mobile)
 
-### 6. Button With Msg not displayed in window 
+### 6. Button With Msg Not Displayed in Window 
 
 1. User sends “button with msg not in chat window”
 1. Bot returns a button
