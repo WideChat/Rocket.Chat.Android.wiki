@@ -63,16 +63,16 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 
 1. User sends “button with msg not in chat window”
 1. Bot returns a button
-1. User clicks the button
-1. Bot sends a response back confirming that the button click sent to the bot
+1. User clicks the button ("msg not in chat window sent" sent to bot)
+1. Bot sends a response back into the chat room confirming that the button click sent to the bot ("msg not in chat window received")
 
 
 ### 7. Url Button With Webview (add field to distinguish)
 
 1. User sends “button with webview”
 1. Bot returns a button
-1. User clicks the button
-1. A webview of a url opens
+1. User clicks the button 
+1. A webview of a url opens ("
 
 ### 8. configuration of webview size (add field to specify size)
 
