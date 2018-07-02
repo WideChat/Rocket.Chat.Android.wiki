@@ -36,7 +36,8 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 1. User sends “text button with msg in chat window”
 1. Bot returns a button with text in it
 1. User clicks the button
-1. Some text goes to that chatroom as being from the user
+1. Some text goes to that chatroom as being from the user ("hello in the chat window")
+1. Bot sends a response to that text in the window
 
 ### 3. Image Button With Url
 
@@ -50,7 +51,8 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 1. User sends “image button with msg in chat window”
 1. Bot returns a button with an image in it
 1. User clicks the button
-1. Some text goes to that chatroom as being from the user
+1. Some text goes to that chatroom as being from the user ("I clicked the airplane")
+1. Bot sends a response to that text in the window
 
 ### 5. Attachment With Multiple Buttons
 
