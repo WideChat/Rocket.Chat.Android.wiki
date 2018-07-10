@@ -9,7 +9,7 @@ RichMessageTestBot is also configured as an app in Slack for testing purposes he
 1. User clicks the button
 1. A chrome custom tab of a url opens
 
-The custom payload in dialogflow:
+Payload:
 
 ```json
 {
@@ -39,12 +39,52 @@ Sending "slack text button with url" message to the richmessagetestbot in slack 
 1. Some text goes to that chatroom as being from the user ("hello in the chat window")
 1. Bot sends a response to that text in the window
 
+Payload:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "text button with msg in chat window",
+      "actions": [
+        {
+          "type": "button",
+          "text": "Say hello in chat window?",
+          "msg": "hello in chat window",
+          "msg_in_chat_window": true
+        }
+      ]
+    }
+  ]
+}
+```
+
 ### 3. Image Button With Url
 
 1. User sends “image button with url”
 1. Bot returns a button with an image in it
 1. User clicks the button
 1. A chrome custom tab of a url opens
+
+Payload:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "image button with url",
+      "actions": [
+        {
+          "type": "button",
+          "url": "http://www.kayak.com",
+          "imageUrl": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
+          "is_webview": false
+        }
+      ]
+    }
+  ]
+}
+```
 
 ### 4. Image Button With Msg in Chat Window
 
