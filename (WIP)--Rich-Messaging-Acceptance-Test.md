@@ -94,6 +94,26 @@ Payload:
 1. Some text goes to that chatroom as being from the user ("I clicked the airplane")
 1. Bot sends a response to that text in the window
 
+Payload:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "image button with msg in chat window",
+      "actions": [
+        {
+          "type": "button",
+          "imageUrl": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
+          "msg": "I clicked the airplane",
+          "msg_in_chat_window": true
+        }
+      ]
+    }
+  ]
+}
+```
+
 ### 5. Attachment With Multiple Buttons
 
 1. User sends "multiple buttons"
