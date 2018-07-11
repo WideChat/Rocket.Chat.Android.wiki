@@ -127,12 +127,23 @@ Payload:
 1. Bot sends a response back into the chat room confirming that the button click sent to the bot ("msg not in chat window received")
 
 
-### 7. Url Button With Webview (add field to distinguish)
+### 7. Url Button With Full Webview (default)
 
-1. User sends “button with webview”
+1. User sends “button with full webview”
 1. Bot returns a button
 1. User clicks the button 
-1. A webview of a url opens ("
+1. A full height ratio webview of a url opens
 
-### 8. configuration of webview size (add field to specify size)
+### 8. Url Button With Tall Webview
 
+1. User sends “button with tall webview”
+1. Bot returns a button
+1. User clicks the button 
+1. A tall height ratio webview of a url opens
+
+### 8. Url Button With compact Webview
+
+1. User sends “button with compact webview”
+1. Bot returns a button
+1. User clicks the button 
+1. A compact height ratio webview of a url opens
