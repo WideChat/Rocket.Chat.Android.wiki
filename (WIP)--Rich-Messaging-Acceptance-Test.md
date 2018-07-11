@@ -126,6 +126,26 @@ Payload:
 1. User clicks the button ("sent msg not in chat window" sent to bot)
 1. Bot sends a response back into the chat room confirming that the button click sent to the bot ("msg not in chat window received")
 
+Payload:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "button with msg not in chat window",
+      "actions": [
+        {
+          "type": "button",
+          "text": "send msg not in chat window",
+          "msg": "sent msg not in chat window",
+          "msg_in_chat_window": false
+        }
+      ]
+    }
+  ]
+}
+```
+
 
 ### 7. Url Button With Full Webview (default)
 
