@@ -4,7 +4,7 @@ This document assumes that the reader already has knowledge of the current `mess
 
 This implementation is modeled after Slack's button implementation.
 
-New fields will be added to the current `attachments` object:
+New fields will be added to the current [https://rocket.chat/docs/developer-guides/rest-api/chat/postmessage/#attachments-detail](`attachments` object):
 - `actions`: _(Required when the attachment contains buttons)_ A collection of actions to include in the attachment (slack offers many actions, including custom actions, but this spec will only describe action type = button). A maximum of 5 actions per attachment may be provided. (Array)
 
 [[https://a.slack-edge.com/6a36f/img/api/link_buttons_example.png]]
