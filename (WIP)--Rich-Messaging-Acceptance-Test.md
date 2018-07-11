@@ -154,6 +154,26 @@ Payload:
 1. User clicks the button 
 1. A full height ratio webview of a url opens
 
+Payload:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "button with full webview",
+      "actions": [
+        {
+          "type": "button",
+          "text": "Book flights",
+          "url": "http://www.kayak.com",
+          "is_webview": true
+        }
+      ]
+    }
+  ]
+}
+```
+
 ### 8. Url Button With Tall Webview
 
 1. User sends “button with tall webview”
@@ -161,9 +181,49 @@ Payload:
 1. User clicks the button 
 1. A tall height ratio webview of a url opens
 
-### 8. Url Button With compact Webview
+Payload:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "button with tall webview",
+      "actions": [
+        {
+          "type": "button",
+          "text": "Book flights",
+          "url": "http://www.kayak.com",
+          "is_webview": true,
+          "webview_height_ratio": "tall"
+        }
+      ]
+    }
+  ]
+}
+```
+
+### 8. Url Button With Compact Webview
 
 1. User sends “button with compact webview”
 1. Bot returns a button
 1. User clicks the button 
 1. A compact height ratio webview of a url opens
+
+```json
+{
+  "attachments": [
+    {
+      "title": "button with compact webview",
+      "actions": [
+        {
+          "type": "button",
+          "text": "Book flights",
+          "url": "http://www.kayak.com",
+          "is_webview": true,
+          "webview_height_ratio": "compact"
+        }
+      ]
+    }
+  ]
+}
+```
