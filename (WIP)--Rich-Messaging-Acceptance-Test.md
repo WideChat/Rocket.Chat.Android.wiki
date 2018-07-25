@@ -114,10 +114,12 @@ Payload:
 }
 ```
 
-### 5. Attachment With Multiple Buttons
+### 5. Attachment With Multiple Text Buttons
 
 1. User sends "multiple text buttons"
 2. Bot returns multiple text buttons (vertically for now presumably as that is the slack way on mobile)
+
+Payload:
 
 ```json
 {
@@ -226,7 +228,7 @@ Payload:
 }
 ```
 
-### 8. Url Button With Compact Webview
+### 9. Url Button With Compact Webview
 
 1. User sends “button with compact webview”
 1. Bot returns a button
