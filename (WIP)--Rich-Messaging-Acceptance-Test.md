@@ -116,8 +116,32 @@ Payload:
 
 ### 5. Attachment With Multiple Buttons
 
-1. User sends "multiple buttons"
-2. Bot returns multiple buttons (vertically for now presumably as that is the slack way on mobile)
+1. User sends "multiple text buttons"
+2. Bot returns multiple text buttons (vertically for now presumably as that is the slack way on mobile)
+
+```json
+{
+  "attachments": [
+    {
+      "title": "multiple text buttons with url",
+      "actions": [
+        {
+          "type": "button",
+          "text": "Book flights",
+          "url": "http://www.kayak.com",
+          "is_webview": false
+        },
+        {
+          "type": "button",
+          "text": "Cancel travel request",
+          "url": "https://requests.example.com/cancel/r123456",
+          "is_webview": false
+        }
+      ]
+    }
+  ]
+}
+```
 
 ### 6. Button With Msg Not Displayed in Window 
 
