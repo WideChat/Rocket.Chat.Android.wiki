@@ -114,7 +114,7 @@ Payload:
 }
 ```
 
-### 5. Attachment With Multiple Text Buttons
+### 5. Multiple Text Buttons
 
 1. User sends "multiple text buttons"
 2. Bot returns multiple text buttons (vertically for now presumably as that is the slack way on mobile)
