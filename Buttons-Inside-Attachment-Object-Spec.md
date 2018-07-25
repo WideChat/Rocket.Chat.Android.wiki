@@ -48,7 +48,7 @@ Example JSON using button actions.
             },
             {
               "type": "button",
-              "imageUrl": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
+              "image_url": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
               "url": "https://flights.example.com/book/r123456",
               "is_webview": true,
               "webview_height_ratio": "compact"
