@@ -77,7 +77,7 @@ Payload:
         {
           "type": "button",
           "url": "http://www.kayak.com",
-          "imageUrl": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
+          "image_url": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
           "is_webview": false
         }
       ]
@@ -104,7 +104,7 @@ Payload:
       "actions": [
         {
           "type": "button",
-          "imageUrl": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
+          "image_url": "http://www.emoji.co.uk/files/phantom-open-emojis/travel-places-phantom/12698-airplane.png",
           "msg": "I clicked the airplane",
           "msg_in_chat_window": true
         }
