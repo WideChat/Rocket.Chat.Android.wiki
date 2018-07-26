@@ -144,6 +144,37 @@ Payload:
   ]
 }
 ```
+### 6. Horizontal Text Buttons
+
+1. User sends "horizontal text buttons"
+2. Bot returns horizontal text buttons 
+
+Payload:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "horizontal text buttons with url",
+      "button_alignment": "horizontal",
+      "actions": [
+        {
+          "type": "button",
+          "text": "Book flights",
+          "url": "http://www.kayak.com",
+          "is_webview": false
+        },
+        {
+          "type": "button",
+          "text": "Cancel travel request",
+          "url": "https://requests.example.com/cancel/r123456",
+          "is_webview": false
+        }
+      ]
+    }
+  ]
+}
+```
 
 ### 6. Button With Msg Not Displayed in Window 
 
