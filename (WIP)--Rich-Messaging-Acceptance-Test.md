@@ -190,7 +190,7 @@ Payload:
   "attachments": [
     {
       "title": "temporary text buttons",
-      "button_is_temporary": true,
+      "temporary_buttons": true,
       "actions": [
         {
           "type": "button",
