@@ -176,9 +176,9 @@ Payload:
 }
 ```
 
-### 7. Quick Reply Mode Text Buttons
+### 7. Temporary Text Buttons
 
-1. User sends "quick reply mode text buttons"
+1. User sends "temporary text buttons"
 1. Bot returns multiple text buttons
 1. User selects one of the buttons
 1. The msg corresponding to the selected button appears in the chat window and all the buttons disappear
@@ -189,8 +189,8 @@ Payload:
 {
   "attachments": [
     {
-      "title": "quick reply mode text buttons",
-      "button_is_quick_reply": true,
+      "title": "temporary text buttons",
+      "button_is_temporary": true,
       "actions": [
         {
           "type": "button",
@@ -211,7 +211,7 @@ Payload:
 ```
 
 
-### 8. Button With Msg Not Displayed in Window 
+### 8. [DEFERRED] Button With Msg Not Displayed in Window 
 
 1. User sends “button with msg not in chat window”
 1. Bot returns a button
