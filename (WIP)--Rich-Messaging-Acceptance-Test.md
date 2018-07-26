@@ -117,7 +117,7 @@ Payload:
 ### 5. Multiple Text Buttons
 
 1. User sends "multiple text buttons"
-2. Bot returns multiple text buttons (vertically for now presumably as that is the slack way on mobile)
+1. Bot returns multiple text buttons (vertically for now presumably as that is the slack way on mobile)
 
 Payload:
 
@@ -147,7 +147,7 @@ Payload:
 ### 6. Horizontal Text Buttons
 
 1. User sends "horizontal text buttons"
-2. Bot returns horizontal text buttons 
+1. Bot returns horizontal text buttons 
 
 Payload:
 
@@ -176,7 +176,42 @@ Payload:
 }
 ```
 
-### 6. Button With Msg Not Displayed in Window 
+### 7. Quick Reply Mode Text Buttons
+
+1. User sends "Quick Reply Mode Text Buttons"
+1. Bot returns multiple text buttons
+1. User selects one of the buttons
+1. The msg corresponding to the selected button appears in the chat window and the buttons disappear
+
+Payload:
+
+```json
+{
+  "attachments": [
+    {
+      "title": "quick reply mode text buttons",
+      "button_is_quick_reply": true,
+      "actions": [
+        {
+          "type": "button",
+          "text": "Say hello?",
+          "msg": "hello",
+          "msg_in_chat_window": true
+        },
+        {
+          "type": "button",
+          "text": "Don't say hello",
+          "msg": "not saying hello",
+          "msg_in_chat_window": true
+        }
+      ]
+    }
+  ]
+}
+```
+
+
+### 8. Button With Msg Not Displayed in Window 
 
 1. User sends “button with msg not in chat window”
 1. Bot returns a button
@@ -204,7 +239,7 @@ Payload:
 ```
 
 
-### 7. Url Button With Full Webview (default)
+### 9. Url Button With Full Webview (default)
 
 1. User sends “button with full webview”
 1. Bot returns a button
@@ -231,7 +266,7 @@ Payload:
 }
 ```
 
-### 8. Url Button With Tall Webview
+### 10. Url Button With Tall Webview
 
 1. User sends “button with tall webview”
 1. Bot returns a button
@@ -259,7 +294,7 @@ Payload:
 }
 ```
 
-### 9. Url Button With Compact Webview
+### 11. Url Button With Compact Webview
 
 1. User sends “button with compact webview”
 1. Bot returns a button
