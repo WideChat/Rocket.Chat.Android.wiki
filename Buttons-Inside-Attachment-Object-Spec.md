@@ -7,7 +7,7 @@ This implementation is modeled after Slack's button implementation.
 New fields will be added to the current [`attachments object`](https://rocket.chat/docs/developer-guides/rest-api/chat/postmessage/#attachments-detail):
 - `actions`: _(Required when the attachment contains buttons)_ A collection of actions to include in the attachment (slack offers many actions, including custom actions, but this spec will only describe action type = button). A maximum of 5 actions per attachment may be provided. (Array)
 - `button_alignment`: _(Optional)_ Buttons in the attachment will be vertical when `vertical` and horizontal when `horizontal`. Default is `vertical`. (String)
-- `button_is_quick_reply`: _(Optional)_ When `true`, upon a button being clicked all active buttons disappear. (Boolean)
+- `button_temporary_mode`: _(Optional)_ When `true`, upon a button being clicked all active buttons disappear. (Boolean)
 
 [[https://a.slack-edge.com/6a36f/img/api/link_buttons_example.png]]
 
