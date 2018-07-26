@@ -117,7 +117,7 @@ Payload:
 ### 5. Multiple Text Buttons
 
 1. User sends "multiple text buttons"
-1. Bot returns multiple text buttons (vertically for now presumably as that is the slack way on mobile)
+1. Bot returns multiple text buttons (vertically as that is default)
 
 Payload:
 
