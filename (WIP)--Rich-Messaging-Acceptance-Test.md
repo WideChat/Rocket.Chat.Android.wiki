@@ -178,10 +178,10 @@ Payload:
 
 ### 7. Quick Reply Mode Text Buttons
 
-1. User sends "Quick Reply Mode Text Buttons"
+1. User sends "quick reply mode text buttons"
 1. Bot returns multiple text buttons
 1. User selects one of the buttons
-1. The msg corresponding to the selected button appears in the chat window and the buttons disappear
+1. The msg corresponding to the selected button appears in the chat window and all the buttons disappear
 
 Payload:
 
