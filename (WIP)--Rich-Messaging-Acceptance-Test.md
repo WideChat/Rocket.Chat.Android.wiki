@@ -319,3 +319,36 @@ Payload:
   ]
 }
 ```
+
+### 12. Attachment with title, image, link and buttons
+
+1. User sends “attachment with buttons”
+1. Bot returns an attachment with title, image, link and two vertically displayed buttons
+1. User clicks the buttons and they work.
+
+```{
+  "attachments": [
+    {
+      "title": "Lauri M(title field)",
+      "title_link": "https://www.basketball-reference.com/players/m/markkla01.html",
+      "text": "Should have been rookie of the year (text field)",
+      "description": "What a great player! (description field)",
+      "image_url": "http://www.trbimg.com/img-5b04c449/turbine/ct-spt-bulls-lauri-markkanen-all-rookie-team-20180522",
+      "actions": [
+        {
+          "type": "button",
+          "text": "Book flights",
+          "url": "https://www.kayak.com",
+          "is_webview": false
+        },
+        {
+          "type": "button",
+          "text": "Cancel travel request",
+          "url": "https://www.kayak.com",
+          "is_webview": false
+        }
+      ]
+    }
+  ]
+}
+```
