@@ -176,7 +176,7 @@ Payload:
 }
 ```
 
-### 7. Temporary Text Buttons
+### 7. [DEFERRED] Temporary Text Buttons
 
 1. User sends "temporary text buttons"
 1. Bot returns multiple text buttons
