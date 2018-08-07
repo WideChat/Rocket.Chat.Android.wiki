@@ -13,7 +13,7 @@ IOS PR: not completed yet
 Note that the Android PR is still missing some of the functionality (horizontal buttons and webviews) but we'd like to get that merged asap and add the missing functionality later.
 
 # Phase 1
-Support "hidden messages" and other functionality that requires editing of messages (button hiding on click) supported by Slack Interactive Messages but using the Rocket.chat server as a proxy between the client (Android, IOS, web) and the bot. In other words, phase 2 will not allow clients to connect directly to a third party service specified via the response_url field in the message json.
+Support buttons disappearing when clicked and other functionality that requires editing of messages (button hiding on click) supported by Slack Interactive Messages but using the Rocket.chat server as a proxy between the client (Android, IOS, web) and the bot. In other words, phase 2 will not allow clients to connect directly to a third party service specified via the response_url field in the message json.
 
 # Phase 2
 Clients can interact directly with third party services specified via the response_url field.
