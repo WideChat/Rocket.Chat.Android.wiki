@@ -5,7 +5,9 @@ The team has decided to implement rich message support in Rocket.chat clients in
 Implement simple support for buttons in attachments. The support is "simple" in that it only involves changes that can be made on the clients alone without modifying the core or underlying message definitions. Additionally it does not involve veering significantly from Slack-like JSON message schema. Phase 1 functionality is described here: https://github.com/WideChat/Rocket.Chat.Android/wiki/Phase-1--Rich-Messaging-Acceptance-Test. Note that the "deferred" items in that list are not part of phase 1.
 
 Android PR: https://github.com/RocketChat/Rocket.Chat.Android/pull/1557
+
 Web client PR: https://github.com/RocketChat/Rocket.Chat/pull/11473
+
 IOS PR: not completed yet
 
 Note that the Android PR is still missing some of the functionality (horizontal buttons and webviews) but we'd like to get that merged asap and add the missing functionality later.
