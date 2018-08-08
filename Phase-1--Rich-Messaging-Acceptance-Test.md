@@ -320,7 +320,7 @@ Payload:
 }
 ```
 
-### 12. [WILL NOT FIX IN ANDROID?] Attachment with title, image, link and buttons
+### 12. Attachment with title, image, link and buttons
 
 1. User sends “attachment with buttons”
 1. Bot returns an attachment with title, image, link and two vertically displayed buttons
