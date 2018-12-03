@@ -1,0 +1,1 @@
+Interactive prototype for the contacts user experience can be found here: https://sketch.cloud/s/2xLR1. Just click the "+" button on the chat home page to create a new chat and experience the contacts sync feature.
