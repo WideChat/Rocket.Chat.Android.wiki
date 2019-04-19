@@ -1,6 +1,6 @@
 Referencing Issue: https://github.com/RocketChat/feature-requests/issues/82
 
-@jaytat0 Since this is my first major issue on the project I thought a rough outline of my design plan was in order.
+Since this is my first major issue on the project I thought a rough outline of my design plan was in order.
 
 My plans for the UI and the new pages  are just to create the wireframes into actual designs and to mimic the code format of other pages already within the app to implement the functionality.
 
