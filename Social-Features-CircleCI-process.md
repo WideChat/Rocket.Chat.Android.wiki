@@ -1,0 +1,1 @@
+document the process for getting CircleCI tests run on pull requests that are into the developers own fork.
