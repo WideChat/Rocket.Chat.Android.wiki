@@ -9,3 +9,10 @@
 * Create a new pull request from the same feature branch.
 * Choose base repository to be your own fork and branch as your project main branch.
 * Create a new pull request with all necessary details and wait for the review.
+
+#### If you want to set up CirleCI in your repo.
+* Create Account in CircleCI, with github.
+* Add your Rocket.chat fork in CircleCI.
+* Goto Project Settings-> Advanced Settings(Under Build Settings).
+* Turn on `Build forked pull requests` option.
+* Open a PR, you will see CircleCI running the tests on your PR.
