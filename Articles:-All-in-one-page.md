@@ -10,9 +10,11 @@
 ## Pulls Requests
 ### Rocket.Chat
 * [Add user to Ghost](https://github.com/shubhsherl/Rocket.Chat/pull/2).'
-###Ghost
+
+### Ghost
 * [Add authentication API](https://github.com/shubhsherl/Ghost/pull/1)
-###Ghost-Admin
+
+### Ghost-Admin
 * [Add Settings and User from RC](https://github.com/shubhsherl/Ghost-Admin/pull/1)
 ## Misc
 * Social Feature [dashboard]().
