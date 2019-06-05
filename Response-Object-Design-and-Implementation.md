@@ -91,7 +91,7 @@ Example:
   <img height=200 width=500 src="https://user-images.githubusercontent.com/25877454/58934609-96fd5e80-8788-11e9-9701-edd79a2eced4.png">
 </p>
 
-5. The request_url is the URL which is maintained by the user who created the bot and all the response payloads are sent to this URL by the server when the user performs the action on an interactive component.
+5. The request_url is the URL which is maintained by the user who created the bot i.e **Administrator** and all the response payloads are sent to this URL by the server when the user performs the action on an interactive component.
 
 6. Now bot has received the response payload and has done its work of processing and wants to send a response back to the room corresponding to the interacted component like updating the interactive message or send to room.
 
@@ -148,8 +148,14 @@ In the telegram, all bots are created using one main bot called BotFather. And A
        https://api.telegram.org/bot<bottoken>/getUpdates
      ```
    2. **webhooks** To setup a webhook user can post a url to the api like `https://api.telegram.org/bot<bottoken>/setwebhook?url=URL` or write a helper code which post url to the api. The webhook url server should support ipv4, Provides a supported, non-wildcard, verified or self-signed certificate, Is able to handle TLS1.0+ HTTPS-traffic. This webhook setup doesn’t require a botFather.
-   
-   3. To setup a webhook user can post a url to the api like `https://api.telegram.org/bot<bottoken>/setwebhook?url=URL` or write a helper code which post url to the api. The webhook url server should support ipv4, Provides a supported, non-wildcard, verified or self-signed certificate, Is able to handle TLS1.0+ HTTPS-traffic. This webhook setup doesn’t require a botFather.
+
+   3. To set up a Webhook first the bot has to authenticate with the telegram server. To reduce the burden of directly calling the API's using the url like `https://api.telegram.org/bot<bottoken>/setwebhook` there are several wrapper libraries which do that. After Authenticating the bot has to set a webhook by using the `setwebhook` method and passing the webhook url as parameter. After that an acknowledgment response is recieved telling that webhook is been correctly set. After this, the  telegram server can communicate with the bot and bot can recieve any updates from the room.
+
+   4. The webhook url server should support ipv4, Provides a supported, non-wildcard, verified or self-signed certificate, Is able to handle TLS1.0+ HTTPS-traffic. This webhook setup doesn’t require a botFather.
+
+ <p align="center">
+  <img src="https://user-images.githubusercontent.com/25877454/58959359-8b2e8e00-87c2-11e9-80fc-8516e7b5964c.png">
+</p>
 
 5.  So if the user wants to send a message directly to the bot without sending a message in the chat there is an field in telegram called CallbackQuery. The new 2.0 telegram API introduced inline keyboards for the messages and contains inlinekeyboard buttons and each button contains a callback data field which can be used by the bot when user clicks on the button. 
 
@@ -382,11 +388,72 @@ The time at which user has interacted with the button element</td>
   </tr>
 </table>
 
-## Sending Response Object in Rocket.Chat
+## Suggestions on Sending Response object to bot.
+
+**Suggestion 1**
+
+In this approach, we can use the webhooks like telegram where setting up a webhook will be a one-time configuration effort. We can have an API to set up a webhook URL with authorization after the bot has authorized with the Rocket.Chat Server Or For bots we can have an option to setup the webhook url in the web frontend. Telegram defines several set of rules to follow to use an URL as a webhook. After a webhook is setup any updates in the room like a new message or a interaction payload from a rich message from the client are sent to the Rocket chat server using an API and the server forwards it to the webhook URL. The bot will receive any messages in the room or any interactions payloads sent to the webhook url and sends an acknowledgment response to Rocket chat server. After the bot recieves the update the bot processes it and can respond back to room with a new message or a new rich message or can update an existing rich message. To send a message back to the room the bot can use `Rocket.chat JS sdk` which provides several methods like authenticate, login, and send messages and Rocket chat Rest API's. But currently the RocketChat provides API to update the text of the message given roomId, messageId, as parameters but to update a Rich message we need to update more than text of the message. This requires a New API in rocket chat server.
+
 
 <p align="center">
-  <img width =500 height =300 src="https://user-images.githubusercontent.com/25877454/58937941-6ff75a80-8791-11e9-8516-2c8b02c587cf.png">
+  <img width =500 height =300 src="https://user-images.githubusercontent.com/25877454/58972879-326bef00-87dc-11e9-9043-e1d41f1ea9f1.png">
 </p>
+
+**WorkFlow**
+1. An administrator creates a user and specifies roles for the user for the bot Administrator specifies the bot role and set's up username and password for the bot.
+<p align="center">
+  <img width =300 height =300 src="https://user-images.githubusercontent.com/25877454/58966376-d69b6900-87cf-11e9-8470-fdf891e4157f.png">
+</p>
+2. Now bot can be authorized and can be logged in using Rocket.Chat JS sdk
+
+```javascript
+  const conn = await driver.connect( { host: HOST, useSsl: SSL})
+   myuserid = await driver.login({username: USER, password: PASS});
+```
+3. After bot has been authorized and logged in to the Rocket.chat Server now the bot can call the API to setup the webhook URL. This requires a new API in Rocket.Chat RestAPI to setup the webhook for the bot
+
+```javascript
+const webhook = driver.setupWebhook({"username": USER, "webhookUrl":URL})
+```
+
+4. Now since webhook has been set for the bot, any interaction payload from the user actions like clicking on a rich message button can be received. 
+     1. The user clicks on an interactive rich message in the client and the client sends a response object to the rocket.chat server. The rocket.chat server then sends that response object known as interactive payload to the webhook url. This requires a new API in Rocket.chat server. After the client sends a response object to the Rocket chat server the server can add some additional fields necessary to the response object and becomes interactive payload.
+     2. The new rocket.chat API will have the botId or username and response object as the parameters. And the API will retrieve the webhook URL corresponding to the botId and sends the response object a.k.a interaction payload to the webhookURL. The bot can send an acknowledgment response back to the server that it has received the payload 
+
+                ` client.sendToBot(BotId, responseObj)`
+     3. After Rocket.chat server sends the interaction payload to webhookurl the bot can retrieve it.
+
+```javascript
+app.post('/webhook_url', function (req, res) {
+  let body = req.body;
+  console.log(body);
+  console.log(body.type);
+})
+ ```
+5. After Bot recieves the interactive payload the bot can process the interactive payload and can decide to send message back to the room or send an another interactive rich message or update an existing message. The interactive payload contains all the necessary data like the user who initiated the action, room in which the action has occurred, value of the interactive message ..etc these can be useful for the bot.
+
+6. The `Rocket.chat bot SDK` contains the methods to send a message back to the room or to send another interactive rich message. 
+```javascript
+const sentmsg = driver.sendMessage({ "rid": "GENERAL", "msg": "This is a test!" ,"attachments": attachments});
+```
+
+7. To update the text of Existing message the SDK can access low lying Rocket.chat update API and pass the messageId, RoomId, text as parameters to update an existing message.
+
+```javascript
+const { driver, api } = require('@rocket.chat/sdk');
+const sentmsg = api.post('chat.update',{"rid":"GENERAL","_id":"qwer112","text":"Updated text"},true)
+```
+
+8. But to update an existing Rich message there is no API in Rocket.Chat. To update an existing Rich message there's need of new API.
+
+## API's Required
+
+**setWebHookUrl** : To setup webhook for the bot
+
+**sendToBot** : Required for the clients to send a response object to Rocket.chat Server
+
+**updateMessage** : Required to update the interactive rich messages.
+
 
 
 
