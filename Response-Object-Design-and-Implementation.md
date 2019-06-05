@@ -432,6 +432,7 @@ app.post('/webhook_url', function (req, res) {
  ```
 5. After Bot recieves the interactive payload the bot can process the interactive payload and can decide to send message back to the room or send an another interactive rich message or update an existing message. The interactive payload contains all the necessary data like the user who initiated the action, room in which the action has occurred, value of the interactive message ..etc these can be useful for the bot.
 
+
 6. The `Rocket.chat bot SDK` contains the methods to send a message back to the room or to send another interactive rich message. 
 ```javascript
 const sentmsg = driver.sendMessage({ "rid": "GENERAL", "msg": "This is a test!" ,"attachments": attachments});
@@ -457,3 +458,7 @@ const sentmsg = api.post('chat.update',{"rid":"GENERAL","_id":"qwer112","text":"
 
 
 
+## Suggestion 2
+
+This approach modifies the Rocket.chat message object to have a field which specifies whether the message should be displayed in the chat room or not. Since the bot gets to know about if there's any new messages in the room .
+If the user interacts with the interactive rich message the response object is included in the attachments field of the message object and the message object is sent as a normal message to the room. The bot can retrieve the message object with the response object in the attachments field processes it and can send back a new message to the room or a new rich message back to the room. The field in the message object determines whether the clients should display the message in the room or not. If the message is intended for the bot the field is set false and the clients wont show the message and if the message is normal the field is set to true and clients will display message in room.
