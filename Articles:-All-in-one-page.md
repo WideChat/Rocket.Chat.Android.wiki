@@ -2,7 +2,7 @@
 
 ## Design Documents
 * [Design Document for Ghost](https://docs.google.com/document/d/1LvxX0BJl5KAAtEbXsbp8caLPtCQFKT6omETYPcOmqCo/edit?usp=sharing).
-* [Comparing NetlifyCMS vs Ghost](https://docs.google.com/document/d/1LBsPU48z3ehbE8x_KY52ptPmj747O7BruJcVZl7YyDw/edit)
+* [~~Comparing NetlifyCMS vs Ghost~~](https://docs.google.com/document/d/1LBsPU48z3ehbE8x_KY52ptPmj747O7BruJcVZl7YyDw/edit)
 ## Demo Videos
 * [Adding User in Ghost](https://drive.google.com/file/d/1G9RX-A7f9LazDEfj8ABg-8rm5oGCGskq/view).
 ## Issues
