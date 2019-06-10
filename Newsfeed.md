@@ -1,1 +1,7 @@
 ## Newsfeed - a social feature
+
+My GSoC Proposal for Newsfeed: https://docs.google.com/document/d/1GvRcVPmUL5rjgb8dZQtqGflqGXXqgdaiqQAiS2QrZIc/edit?usp=sharing
+
+### Pull Requests
+1. [Enabling and disabling of newsfeed, displaying of newsfeed #1](https://github.com/fliptrail/Rocket.Chat/pull/1)
+2. [Follow Method and database updates #2](https://github.com/fliptrail/Rocket.Chat/pull/2)
