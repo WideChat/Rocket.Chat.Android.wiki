@@ -21,5 +21,6 @@
 * [Add Settings and User from RC](https://github.com/shubhsherl/Ghost-Admin/pull/1)
 * [Add Announcement setting](https://github.com/shubhsherl/Ghost-Admin/pull/2)
 
-## Misc* Social Feature [dashboard](https://github.com/WideChat/Rocket.Chat.Android/projects/7).
+## Misc
+* Social Feature [dashboard](https://github.com/WideChat/Rocket.Chat.Android/projects/7).
 * My [Dashboard](https://github.com/shubhsherl/Rocket.Chat/projects/1) for Articles Project.
