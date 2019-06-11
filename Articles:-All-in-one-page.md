@@ -10,13 +10,16 @@
 
 ## Pulls Requests
 ### Rocket.Chat
-* [Add user to Ghost](https://github.com/shubhsherl/Rocket.Chat/pull/2).'
+* [Add user to Ghost](https://github.com/shubhsherl/Rocket.Chat/pull/2).
+* [Add announcement](https://github.com/shubhsherl/Rocket.Chat/pull/3)
 
 ### Ghost
 * [Add authentication API](https://github.com/shubhsherl/Ghost/pull/1)
+* [Add announcement](https://github.com/shubhsherl/Ghost/pull/2)
 
 ### Ghost-Admin
 * [Add Settings and User from RC](https://github.com/shubhsherl/Ghost-Admin/pull/1)
-## Misc
-* Social Feature [dashboard](https://github.com/WideChat/Rocket.Chat.Android/projects/7).
+* [Add Announcement setting](https://github.com/shubhsherl/Ghost-Admin/pull/2)
+
+## Misc* Social Feature [dashboard](https://github.com/WideChat/Rocket.Chat.Android/projects/7).
 * My [Dashboard](https://github.com/shubhsherl/Rocket.Chat/projects/1) for Articles Project.
