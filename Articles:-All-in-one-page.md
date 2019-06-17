@@ -14,6 +14,7 @@
 ### Rocket.Chat
 * [Add user to Ghost](https://github.com/shubhsherl/Rocket.Chat/pull/2).
 * [Add announcement](https://github.com/shubhsherl/Rocket.Chat/pull/3)
+* [Add a param of type in createDiscussion](https://github.com/shubhsherl/Rocket.Chat/pull/4)
 
 ### Ghost
 * [Add authentication API](https://github.com/shubhsherl/Ghost/pull/1)
