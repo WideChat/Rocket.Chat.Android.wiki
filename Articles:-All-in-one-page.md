@@ -6,7 +6,8 @@
 ## Demo Videos
 * [Adding User in Ghost](https://drive.google.com/file/d/1G9RX-A7f9LazDEfj8ABg-8rm5oGCGskq/view).
 * [Announcing Article](https://drive.google.com/open?id=1lvcrDjf5KvpnIDeNrU6gvxneukP2IMNV).
-* [Collaboration with a Channel](https://drive.google.com/file/d/1es1UKuhLE7ehCjqBPLfgqYmFy-4pF8ie/view?usp=sharing)
+* [Discussion room on Posts](https://drive.google.com/open?id=1JeenpEm7pbJIqcx-n6XRefenkUuk-jE3).
+* [Collaboration with a Channel](https://drive.google.com/file/d/1es1UKuhLE7ehCjqBPLfgqYmFy-4pF8ie/view?usp=sharing).
 ## Issues
 
 ## Pulls Requests
