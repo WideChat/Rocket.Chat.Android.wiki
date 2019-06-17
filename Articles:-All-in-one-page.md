@@ -16,10 +16,12 @@
 ### Ghost
 * [Add authentication API](https://github.com/shubhsherl/Ghost/pull/1)
 * [Add announcement](https://github.com/shubhsherl/Ghost/pull/2)
+* [Add comment](https://github.com/shubhsherl/Ghost/pull/3)
 
 ### Ghost-Admin
 * [Add Settings and User from RC](https://github.com/shubhsherl/Ghost-Admin/pull/1)
 * [Add Announcement setting](https://github.com/shubhsherl/Ghost-Admin/pull/2)
+* [Add comment](https://github.com/shubhsherl/Ghost-Admin/pull/3)
 
 ## Misc
 * Social Feature [dashboard](https://github.com/WideChat/Rocket.Chat.Android/projects/7).
