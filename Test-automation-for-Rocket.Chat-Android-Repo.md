@@ -19,15 +19,25 @@ I have already created unit tests for the public methods which are not using cor
 So now the only problem left is how to test the private methods which are used in coroutine methods.  
 
 #### For this, I have introduced three approaches:
-1. To copy the private methods to the test class and then test from there.
-2. To create a new public method for each class which will contain all the private methods of that class and then tests the private methods using it.
+1. To copy the private methods to the test class and then tests them from there.
+2. To create a new public method for each class which will contain all the private methods of that class and then tests the private methods using it like this.
 ```
-fun enablePrivateMethodsForTesting() {
-        setupConnectionInfo(server)
+    fun enablePrivateMethodsForTesting(currentServer: String, userName: String, token: Token) {
+        setupConnectionInfo(currentServer)
         saveAccount(userName)
         saveToken(token)
     }
 ```
+
+```
+    @Test
+    fun check_account_is_saved(){
+        loginPresenter.enablePrivateMethodsForTesting(currentServer, userName, token)
+        verify(saveAccountInteractor).save(account)
+    }
+
+```
+
 3. To change the access specifier of private methods and make them public.
 
 Each way has its own impact on code coverage. I am looking for the views of the team on it so that we can choose the best way out of it and also any other option if have missed.
