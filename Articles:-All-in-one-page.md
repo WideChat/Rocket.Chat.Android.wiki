@@ -1,5 +1,6 @@
 ## Progress
 * [Milestone](https://drive.google.com/open?id=1tzt9GXYKPzyUHNdYX2yvi5BDeVhSxcPk)
+* [Original Proposal:Strapi](https://drive.google.com/open?id=1B2HcOEAraCY6kldLhhsmZpwOtFsi3bJL)
 
 ## Design Documents
 * [Design Document for Ghost](https://docs.google.com/document/d/1LvxX0BJl5KAAtEbXsbp8caLPtCQFKT6omETYPcOmqCo/edit?usp=sharing).
