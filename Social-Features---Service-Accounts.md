@@ -8,6 +8,8 @@
 2. [Service Accounts Creation method](https://github.com/bhardwajaditya/Rocket.Chat/pull/5)
 3. [Service Accounts Creation callback](https://github.com/bhardwajaditya/Rocket.Chat/pull/6)
 4. [Service Accounts Login method](https://github.com/bhardwajaditya/Rocket.Chat/pull/7)
+5. [Service Accounts Directory feature and subscription method](https://github.com/bhardwajaditya/Rocket.Chat/pull/8)
+4. [Service Accounts Sidenav type](https://github.com/bhardwajaditya/Rocket.Chat/pull/9)
 
 # Misc: 
 Repo: [bhardwajaditya/Rocket.Chat](https://github.com/bhardwajaditya/Rocket.Chat)
