@@ -47,7 +47,7 @@ Repo: [bhardwajaditya/Rocket.Chat](https://github.com/bhardwajaditya/Rocket.Chat
 ##### Week 3
 - [ ] Adding broadcast feature for service accounts
 - [ ] Service Accounts info page
-- [ ] Implementing method to subscribe a service account
+- [X] Implementing method to subscribe a service account
 
 ### Phase 3
 ---
