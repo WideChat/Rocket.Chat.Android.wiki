@@ -6,3 +6,4 @@ My GSoC Proposal for Newsfeed: https://docs.google.com/document/d/1GvRcVPmUL5rjg
 1. [Enabling and disabling of newsfeed, displaying of newsfeed #1](https://github.com/fliptrail/Rocket.Chat/pull/1)
 2. [Follow Method and database updates #2](https://github.com/fliptrail/Rocket.Chat/pull/2)
 3. [Relaying of message for Newsfeed #3](https://github.com/fliptrail/Rocket.Chat/pull/3)
+4. [Change Schema to new proposed method #4](https://github.com/fliptrail/Rocket.Chat/pull/4)
