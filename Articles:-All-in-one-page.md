@@ -18,6 +18,7 @@
 * [Add announcement](https://github.com/shubhsherl/Rocket.Chat/pull/3)
 * [Add a param of type in createDiscussion](https://github.com/shubhsherl/Rocket.Chat/pull/4)
 * [SyncDB: with an Outgoing Webhook](https://github.com/shubhsherl/Rocket.Chat/pull/5)
+* [Fetch User with token](https://github.com/shubhsherl/Rocket.Chat/pull/6)
 
 ### Ghost
 * [Add authentication API](https://github.com/shubhsherl/Ghost/pull/1)
@@ -25,6 +26,8 @@
 * [Add comment](https://github.com/shubhsherl/Ghost/pull/3)
 * [Add collaboration](https://github.com/shubhsherl/Ghost/pull/4)
 * [Sync DB from RC](https://github.com/shubhsherl/Ghost/pull/5)
+* [Remove unnecessary API endpoints and model](https://github.com/shubhsherl/Ghost/pull/6)
+* [Redefine roles](https://github.com/shubhsherl/Ghost/pull/7)
 
 ### Ghost-Admin
 * [Add Settings and User from RC](https://github.com/shubhsherl/Ghost-Admin/pull/1)
@@ -32,6 +35,8 @@
 * [Add comment](https://github.com/shubhsherl/Ghost-Admin/pull/3)
 * [Add collaboration](https://github.com/shubhsherl/Ghost-Admin/pull/4)
 * [Disable editing the settings imported from RC](https://github.com/shubhsherl/Ghost-Admin/pull/5)
+* [Remove uncessasary routes and pages](https://github.com/shubhsherl/Ghost-Admin/pull/6)
+* [Redefine roles](https://github.com/shubhsherl/Ghost-Admin/pull/7)
 
 ## Misc
 * Social Feature [dashboard](https://github.com/WideChat/Rocket.Chat.Android/projects/7).
