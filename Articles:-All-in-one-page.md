@@ -10,6 +10,7 @@
 * [Announcing Article](https://drive.google.com/open?id=1lvcrDjf5KvpnIDeNrU6gvxneukP2IMNV).
 * [Discussion room on Posts](https://drive.google.com/open?id=1JeenpEm7pbJIqcx-n6XRefenkUuk-jE3).
 * [Collaboration with a Channel](https://drive.google.com/file/d/1es1UKuhLE7ehCjqBPLfgqYmFy-4pF8ie/view?usp=sharing).
+* [Role of Editor and Contributor](https://drive.google.com/file/d/12DLWUMhKYshuFc-Wh-MyVU9WnsKGBsPF/view?usp=sharing).
 ## Issues
 
 ## Pulls Requests
