@@ -6,7 +6,9 @@
 
 ## Breakdown of Contacts Sync branch
 
-
+* New Message interface
+** Header
+** Group & Channel buttons
 
 ## Firebase configuration for dynamic links
 
