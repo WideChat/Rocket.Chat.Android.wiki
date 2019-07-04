@@ -1,8 +1,8 @@
 ## Documents
 
-[Proposal](https://docs.google.com/document/d/1RtCGcV2yZRvMgv1X5XFuPpRl6oex0mlSmTamSb9ZzkQ/edit?usp=sharing)
-[Contacts Sync User Interface Recommendations](https://docs.google.com/document/d/15IbGMyJJsqfnE9tcJwxMrcvbsqkb33peAbCkHI1HCvU/edit?usp=sharing)
-[Figma Wireframes and Prototype](https://www.figma.com/file/KUeWSAMi7LNTFHzS4YizrfNd/ios-contacts-in-react-native?node-id=0%3A1)
+* [Proposal](https://docs.google.com/document/d/1RtCGcV2yZRvMgv1X5XFuPpRl6oex0mlSmTamSb9ZzkQ/edit?usp=sharing)
+* [Contacts Sync User Interface Recommendations](https://docs.google.com/document/d/15IbGMyJJsqfnE9tcJwxMrcvbsqkb33peAbCkHI1HCvU/edit?usp=sharing)
+* [Figma Wireframes and Prototype](https://www.figma.com/file/KUeWSAMi7LNTFHzS4YizrfNd/ios-contacts-in-react-native?node-id=0%3A1)
 
 ## Breakdown of Contacts Sync branch
 
