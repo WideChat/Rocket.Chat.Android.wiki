@@ -6,18 +6,18 @@
 
 ## Breakdown of Contacts Sync branch
 
-> New Message interface
-  > Header
-    > Search
-  > Group & Channel buttons
-    > New Group interface
-    > New Channel interface
-  > Synced contacts
-    > Integration
-      > Server contacts
-      > Device contacts
-  > Unsynced contacts
-    > Device contacts
+* New Message interface
+    * Header
+        * Search
+    * Group & Channel buttons
+        * New Group interface
+        * New Channel interface
+    * Synced contacts
+        * Integration
+            * Server contacts
+            * Device contacts
+    * Unsynced contacts
+        * Device contacts
 
 ## Firebase configuration for dynamic links
 
