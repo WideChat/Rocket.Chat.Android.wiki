@@ -1,11 +1,14 @@
+## Documents
+
 [Proposal](https://docs.google.com/document/d/1RtCGcV2yZRvMgv1X5XFuPpRl6oex0mlSmTamSb9ZzkQ/edit?usp=sharing)
-
-## Design Documents
-
 [Contacts Sync User Interface Recommendations](https://docs.google.com/document/d/15IbGMyJJsqfnE9tcJwxMrcvbsqkb33peAbCkHI1HCvU/edit?usp=sharing)
 [Figma Wireframes and Prototype](https://www.figma.com/file/KUeWSAMi7LNTFHzS4YizrfNd/ios-contacts-in-react-native?node-id=0%3A1)
 
-### Firebase configuration for dynamic links
+## Breakdown of Contacts Sync branch
+
+
+
+## Firebase configuration for dynamic links
 
 Universal links for the React Native client will be implemented using Firebase dynamic links. To function properly, the Firebase console needs 3 pieces of information regarding the iOS application:
 1. Bundle identifier
