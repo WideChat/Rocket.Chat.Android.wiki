@@ -8,8 +8,8 @@ How to do a new release:
 - Note: every PR/commit to veranda branch will trigger a run in CircleCI. Steps in this run can be seen here: https://github.com/WideChat/Rocket.Chat.Android/blob/veranda/.circleci/config.yml
 
 - Next, go into your terminal and sync with the latest veranda upstream to your local machine. 
-`git checkout veranda`
-`git pull origin veranda`
+`git checkout veranda
+git pull origin veranda`
 
 - After doing this, increment the build number: app/build.gradle (look at previous commits for guidance). Change two things: versionCode and versionName. The code is what is used by the app store so don't forget to increment this higher in order to signal that there has been an update.
 
