@@ -29,6 +29,7 @@
 * [Sync DB from RC](https://github.com/shubhsherl/Ghost/pull/5)
 * [Remove unnecessary API endpoints and model](https://github.com/shubhsherl/Ghost/pull/6)
 * [Redefine roles](https://github.com/shubhsherl/Ghost/pull/7)
+* [New Theme](https://github.com/shubhsherl/Ghost/pull/8)
 
 ### Ghost-Admin
 * [Add Settings and User from RC](https://github.com/shubhsherl/Ghost-Admin/pull/1)
@@ -38,6 +39,16 @@
 * [Disable editing the settings imported from RC](https://github.com/shubhsherl/Ghost-Admin/pull/5)
 * [Remove uncessasary routes and pages](https://github.com/shubhsherl/Ghost-Admin/pull/6)
 * [Redefine roles](https://github.com/shubhsherl/Ghost-Admin/pull/7)
+* [New Theme](https://github.com/shubhsherl/Ghost-Admin/pull/8)
+
+### Casper
+Default theme for Ghost(Now secondary theme in our version, maybe deprecated in future).
+* [Add author, tag page](https://github.com/shubhsherl/Casper/pull/1)
+
+
+### Mapache
+Default theme for our Version of Ghost.
+* [Add author, tag page, discussion room](https://github.com/shubhsherl/Mapache/pull/1)
 
 ## Misc
 * Social Feature [dashboard](https://github.com/WideChat/Rocket.Chat.Android/projects/7).
