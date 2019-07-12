@@ -15,7 +15,7 @@ How to do a new release:
 
 - While it is not good practice to commit changes without a PR, it is okay to do this in this case because it is a simple change so you can just push up to veranda.
      - `git add -u`
-     - `git commit`
+     - `git commit -m "increment buildnum v0.6.5"`
      - `git push origin veranda`
 
 - Pushing to veranda will trigger CircleCI to run again. After checking that everything passes, add a tag to this new release and push the new tag.
