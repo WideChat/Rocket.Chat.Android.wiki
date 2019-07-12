@@ -1,7 +1,7 @@
 How to do a new release:
 ------
 
-- First, merge the final PR. This will trigger CircleCI to run a build. If "build-kotlin-sdk" passes, it will move onto the next three builds which run in parallel. "code-analysis" will always fail (at this point), but "build-play-apk" and "build-foss-apk" should pass.
+- First, merge the final PR. This will trigger CircleCI to run a build (https://circleci.com/gh/WideChat). If "build-kotlin-sdk" passes, it will move onto the next three builds which run in parallel. "code-analysis" will always fail (at this point), but "build-play-apk" and "build-foss-apk" should pass.
 
 - If there are any failures, look at the log and try to figure out what the issue is. If it seems as though there is no issue, build again because CircleCI is often flakey.
 
