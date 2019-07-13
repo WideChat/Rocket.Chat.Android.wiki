@@ -3,6 +3,7 @@
 * [Original Proposal:Strapi](https://drive.google.com/open?id=1B2HcOEAraCY6kldLhhsmZpwOtFsi3bJL)
 
 ## Design Documents
+* [Demo Presentation](https://docs.google.com/presentation/d/1FcBSMdZ2c_JU7khAvhEtr6H8bDJtG5L0S41j5CUcCeI/edit?usp=sharing).
 * [Design Document for Ghost](https://docs.google.com/document/d/1LvxX0BJl5KAAtEbXsbp8caLPtCQFKT6omETYPcOmqCo/edit?usp=sharing).
 * [~~Comparing NetlifyCMS vs Ghost~~](https://docs.google.com/document/d/1LBsPU48z3ehbE8x_KY52ptPmj747O7BruJcVZl7YyDw/edit)
 ## Demo Videos
