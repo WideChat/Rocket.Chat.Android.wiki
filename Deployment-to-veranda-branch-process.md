@@ -1,4 +1,4 @@
-Example: How to do a an update to albwaf in ecosystem
+Example: How to do an update to albwaf in ecosystem
 ------
 
 We have two accounts in AWS. Each account is configured with a `universe` name, and an `ecosystem` name.  You will need these names for some of the commands.
