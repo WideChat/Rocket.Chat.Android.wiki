@@ -26,3 +26,8 @@ const activatedGames = data.apps.filter((app) =>
 );
 ```
 In this way, we can keep forward compatibility for the old version Rocket.Chat apps.
+
+### Game List
+![image](https://user-images.githubusercontent.com/32427260/61555415-f2ae4d80-aa91-11e9-9736-41a251b99d4a.png)
+
+The "Game Center" renders all the activated games as a game list. The users could choose some games that he interested to play here.
