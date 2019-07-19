@@ -1,5 +1,5 @@
 ## "Game Center" button
-The Rocket.Chat will render a "Game Center" button on the tab bar of the top-right corner when the admin enables at least one game. If there is no Rocket.Chat game installed, this button will be hidden. It's the entry point to play Rocket.Chat games, as shown in the below:
+The Rocket.Chat will render a "Game Center" button on the tab bar of the top-right corner when the admin enables at least one game. **If there is no Rocket.Chat game installed, this button will be hidden.** It's the entry point to play Rocket.Chat games, as shown in the below:
 
 <kbd>![image](https://user-images.githubusercontent.com/32427260/61538710-9127b800-aa6c-11e9-893c-81fc1b1d39b5.png)</kbd>
 
