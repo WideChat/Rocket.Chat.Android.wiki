@@ -25,3 +25,4 @@ const activatedGames = data.apps.filter((app) =>
 	&& app.category === 'game'
 );
 ```
+In this way, we can keep forward compatibility for the old version RoCket.Chat apps.
