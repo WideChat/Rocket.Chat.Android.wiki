@@ -30,4 +30,4 @@ In this way, we can keep forward compatibility for the old version Rocket.Chat a
 ### Game List
 ![image](https://user-images.githubusercontent.com/32427260/61555415-f2ae4d80-aa91-11e9-9736-41a251b99d4a.png)
 
-The "Game Center" renders all the activated games as a game list. The users could choose some interesting games to play here.
+The "Game Center" renders all the activated games to a game list. The users could choose some interesting games to play here.
