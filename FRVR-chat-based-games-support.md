@@ -8,7 +8,7 @@ A quick list on the items we talked in July 12 meeting:
 - Cross promoting games mechanism - enable games to switch between themselves ([FBInstant.swtichGameAsync](https://developers.facebook.com/docs/games/instant-games/sdk/fbinstant6.3));  this means one UI app must be able to invoke another UI app with state transfer;  furthermore, it means that from a user-experience perspective the app changes within the iFrame/webview WITHOUT opening and closing or other distractive effects
 - Optimize strategy in CDN caching of static and semi-static assets; to be worked out with FRVR
 
-## The prototype of "Game Center"
+## The prototype of Rocket.Chat "Game Center"
 ### "Game Center" button
 If the installed games' amount is not zero, the Rocket.Chat will render a "Game Center" button on the tab bar of the top-right corner, as shown in the below:
 
