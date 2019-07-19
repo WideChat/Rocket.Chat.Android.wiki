@@ -19,9 +19,9 @@ In order to add game support for our current [Apps.Engine](https://github.com/Ro
 
 **app.json forward compatibility considerations**: In terms of the previous version Rocket.Chat apps don't have `category` key declared in the `app.json`. With the following code, we avoid forward incompatibility issue:
 ```js
-	const activatedGames = data.apps.filter((app) =>
-		app.status === 'manually_enabled'
-		&& app.category // if "category" key is undefined, we regard it as a non-game
-		&& app.category === 'game'
-	);
+const activatedGames = data.apps.filter((app) =>
+	app.status === 'manually_enabled'
+	&& app.category // if "category" key is undefined, we regard it as a non-game
+	&& app.category === 'game'
+);
 ```
