@@ -16,3 +16,12 @@ The Rocket.Chat will render a "Game Center" button on the tab bar of the top-rig
 
 ### "game" category
 In order to add game support for our current [Apps.Engine](https://github.com/RocketChat/Rocket.Chat.Apps-engine) framework. We can add a new property "category" in the [app.json](https://gist.github.com/lolimay/a7af73bb9bf26ea2035445fbfe59d1a8) file. In this way, we can distinguish games from the installed Rocket.Chat apps much more easily and could put them in the Game Center.
+
+**app.json forward compatibility considerations**: In terms of the previous version Rocket.Chat apps don't have `category` key declared in the `app.json`. With the following code, we avoid forward incompatibility issue:
+```js
+	const activatedGames = data.apps.filter((app) =>
+		app.status === 'manually_enabled'
+		&& app.category // if "category" key is undefined, we regard it as a non-game
+		&& app.category === 'game'
+	);
+```
