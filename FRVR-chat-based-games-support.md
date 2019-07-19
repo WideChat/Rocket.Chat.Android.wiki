@@ -10,6 +10,6 @@ A quick list on the items we talked in July 12 meeting:
 
 ## The prototype of Rocket.Chat "Game Center"
 ### "Game Center" button
-If the installed games' amount is not zero, the Rocket.Chat will render a "Game Center" button on the tab bar of the top-right corner, as shown in the below:
+If the enabled games' count by admin is not zero, the Rocket.Chat will render a "Game Center" button on the tab bar of the top-right corner, as shown in the below:
 
 <kbd>![image](https://user-images.githubusercontent.com/32427260/61538710-9127b800-aa6c-11e9-893c-81fc1b1d39b5.png)</kbd>
