@@ -10,6 +10,7 @@
 4. [Service Accounts Login method](https://github.com/bhardwajaditya/Rocket.Chat/pull/7)
 5. [Service Accounts Directory feature and subscription method](https://github.com/bhardwajaditya/Rocket.Chat/pull/8)
 4. [Service Accounts Sidenav type](https://github.com/bhardwajaditya/Rocket.Chat/pull/9)
+5. [Service Accounts Notifications](https://github.com/bhardwajaditya/Rocket.Chat/pull/10)
 
 # Misc: 
 Repo: [bhardwajaditya/Rocket.Chat](https://github.com/bhardwajaditya/Rocket.Chat)
@@ -45,7 +46,7 @@ Repo: [bhardwajaditya/Rocket.Chat](https://github.com/bhardwajaditya/Rocket.Chat
 - [X] Modifying search methods for service accounts
 
 ##### Week 3
-- [ ] Adding broadcast feature for service accounts
+- [X] Adding broadcast feature for service accounts
 - [ ] Service Accounts info page
 - [X] Implementing method to subscribe a service account
 
@@ -53,10 +54,10 @@ Repo: [bhardwajaditya/Rocket.Chat](https://github.com/bhardwajaditya/Rocket.Chat
 ---
 ##### Week 1
 - [ ] Implement UI for service accounts user info page
-- [ ] Refactoring service accounts login popover to add additional info
+- [X] Refactoring service accounts login popover to add additional info
 
 ##### Week 2
-- [ ] Implementing method to send notifications of service account to owner
+- [X] Implementing method to send notifications of service account to owner
 - [ ] Writing tests for cumulative features and testing on multiple devices
 
 ##### Week 3
