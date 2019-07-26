@@ -22,6 +22,7 @@
 * [Add a param of type in createDiscussion](https://github.com/shubhsherl/Rocket.Chat/pull/4)
 * [SyncDB: with an Outgoing Webhook](https://github.com/shubhsherl/Rocket.Chat/pull/5)
 * [Fetch User with token](https://github.com/shubhsherl/Rocket.Chat/pull/6)
+* [Add msg action and code improvements](https://github.com/shubhsherl/Rocket.Chat/pull/7)
 
 ### Ghost
 * [Add authentication API](https://github.com/shubhsherl/Ghost/pull/1)
@@ -32,6 +33,8 @@
 * [Remove unnecessary API endpoints and model](https://github.com/shubhsherl/Ghost/pull/6)
 * [Redefine roles](https://github.com/shubhsherl/Ghost/pull/7)
 * [New Theme](https://github.com/shubhsherl/Ghost/pull/8)
+* [Add tests](https://github.com/shubhsherl/Ghost/pull/9)
+* [Add private posts](https://github.com/shubhsherl/Ghost/pull/10)
 
 ### Ghost-Admin
 * [Add Settings and User from RC](https://github.com/shubhsherl/Ghost-Admin/pull/1)
@@ -42,6 +45,8 @@
 * [Remove uncessasary routes and pages](https://github.com/shubhsherl/Ghost-Admin/pull/6)
 * [Redefine roles](https://github.com/shubhsherl/Ghost-Admin/pull/7)
 * [New Theme](https://github.com/shubhsherl/Ghost-Admin/pull/8)
+* [Add tests](https://github.com/shubhsherl/Ghost-Admin/pull/9)
+* [Add private post](https://github.com/shubhsherl/Ghost-Admin/pull/10)
 
 ### Casper
 Default theme for Ghost(Now secondary theme in our version, maybe deprecated in future).
