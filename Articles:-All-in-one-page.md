@@ -13,6 +13,7 @@
 * [Collaboration with a Channel](https://drive.google.com/file/d/1es1UKuhLE7ehCjqBPLfgqYmFy-4pF8ie/view?usp=sharing).
 * [Role of Editor and Contributor](https://drive.google.com/file/d/12DLWUMhKYshuFc-Wh-MyVU9WnsKGBsPF/view?usp=sharing).
 * [New Theme](https://drive.google.com/file/d/1_JgmIy805G33bIXrPT5W7QWmTchJWoLC/view?usp=sharing).
+* [Private post](https://drive.google.com/file/d/1I6hel9gH6cgKSorQeM2efVLI7iJOs2fs/view?usp=sharing)
 ## Issues
 
 ## Pulls Requests
