@@ -55,4 +55,5 @@ Default theme for our Version of Ghost.
 ## Misc
 * Social Feature [dashboard](https://github.com/WideChat/Rocket.Chat.Android/projects/7).
 * My [Dashboard](https://github.com/shubhsherl/Rocket.Chat/projects/1) for Articles Project.
+* [Roles in Ghost](https://github.com/shubhsherl/Ghost/wiki/Roles-in-Ghost-and-RC).
 * [Setup local dev env](https://github.com/shubhsherl/Ghost/wiki/Setting-up-Ghost-integrated-with-Rocket-Chat.).
