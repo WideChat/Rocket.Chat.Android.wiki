@@ -10,4 +10,4 @@ https://slides.com/amishmittal/newsfeed/
 2. [Follow Method and database updates #2](https://github.com/fliptrail/Rocket.Chat/pull/2)
 3. [Relaying of message for Newsfeed #3](https://github.com/fliptrail/Rocket.Chat/pull/3)
 4. [Change Schema to new proposed method #4](https://github.com/fliptrail/Rocket.Chat/pull/4)
-5. [Summarization of messages based on time and original channel #5] (https://github.com/fliptrail/Rocket.Chat/pull/5)
+5. [Summarization of messages based on time and original channel #5](https://github.com/fliptrail/Rocket.Chat/pull/5)
