@@ -1,6 +1,8 @@
 # Documents
 * [Design Document](https://docs.google.com/document/d/15qI82SHUKrcqRJXDJFM60oVoXRTt8OEpx3xOdJ5fTIo/edit)
 * [GSOC Proposal with Milestones](https://docs.google.com/document/d/1tPyjQ14_kDfBwJkdYYRZnsox2q2-vm9hREVM1o96CTg/edit?usp=sharing)
+* [Mid-term Presentation](https://docs.google.com/presentation/d/1g_UizR1qcX28zwQeEuogcjlUfiuTC5bqL0SMDiEyRg0/edit?usp=sharing)
+* [Mid-term Video Demo](https://drive.google.com/file/d/159n7Oo0EDajqSuWLQoMWGjG6mijEl25V/view?usp=sharing)
 
 # Pull Requests: 
 #### They include required demo videos also.
