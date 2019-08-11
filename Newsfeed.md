@@ -6,7 +6,7 @@ Mid-term presentation:
 https://slides.com/amishmittal/newsfeed/
 
 Mid term video demo:
-https://drive.google.com/file/d/159n7Oo0EDajqSuWLQoMWGjG6mijEl25V/view?usp=sharing
+https://drive.google.com/open?id=1-mU9Rp3oTJQ3s8e06haIWy0Qx5eay-1o
 
 ### Pull Requests
 1. [Enabling and disabling of newsfeed, displaying of newsfeed #1](https://github.com/fliptrail/Rocket.Chat/pull/1)
