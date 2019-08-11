@@ -5,6 +5,9 @@ My GSoC Proposal for Newsfeed: https://docs.google.com/document/d/1GvRcVPmUL5rjg
 Mid-term presentation:
 https://slides.com/amishmittal/newsfeed/
 
+Mid term video demo:
+https://drive.google.com/file/d/159n7Oo0EDajqSuWLQoMWGjG6mijEl25V/view?usp=sharing
+
 ### Pull Requests
 1. [Enabling and disabling of newsfeed, displaying of newsfeed #1](https://github.com/fliptrail/Rocket.Chat/pull/1)
 2. [Follow Method and database updates #2](https://github.com/fliptrail/Rocket.Chat/pull/2)
