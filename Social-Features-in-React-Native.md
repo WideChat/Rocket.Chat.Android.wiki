@@ -32,6 +32,6 @@ Since the URL for articles(ghost) is different, we decided to add webviews inste
 * Co-ordinate with Service Accounts on the server to complete the switching between the service accounts.(One tap Login)
 * Write Detox Tests.
 # Misc: 
-Repo: [kailash0311/Rocket.Chat.ReactNative](https:github.com/Kailash0311/Rocket.Chat.ReactNative)
-[MidTerm Presentation](https://docs.google.com/presentation/d/1ZTIGjaUvun1FYEwqbyw9Kz2e8DMXET_77whDSAk5euc/edit?usp=sharing)
-[MidTerm Video Demo](https://drive.google.com/file/d/1hM7msDUUlM8PP3nV6Lh4Ns8fR7NNsfs2/view?usp=sharing)
+* Repo: [kailash0311/Rocket.Chat.ReactNative](https:github.com/Kailash0311/Rocket.Chat.ReactNative)
+* [MidTerm Presentation](https://docs.google.com/presentation/d/1ZTIGjaUvun1FYEwqbyw9Kz2e8DMXET_77whDSAk5euc/edit?usp=sharing)
+* [MidTerm Video Demo](https://drive.google.com/file/d/1hM7msDUUlM8PP3nV6Lh4Ns8fR7NNsfs2/view?usp=sharing)
