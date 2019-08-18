@@ -1,69 +1,41 @@
-## 1. How to successfully run ui-test on circleci
-In order to run UI tests for every code change, I have created a new job in our present workflow which will set up the emulator and run the UI tests on it. The tests are running fine locally (real devices/emulator), but having some memory issues when running on circleci. 
+![GSoC 2019](https://musescore.org/sites/musescore.org/files/Capture%20d%27e%CC%81cran%202016-03-01%2009.48.11_0.png)
 
-I have tried all the solutions mentioned online but nothing is working in our case. I had tried around [60+](https://circleci.com/gh/GOVINDDIXIT) different memory combinations but again the build is red.  
-I have also set up the circleci locally on my Linux machine and to the wonder, the build is running fine. Maybe the reason is that it is having 8gb ram and the circleci provides us 4gb of memory on FOSS plan. I have also made the fellow developers aware of the issue but again we have no improvement on it. It will be great if you can suggest some way out or any other option we can have for this task.
-I am looking for the views of the team what should be done in this case.  
+# GSoC 2019 Final Submission Report
 
-The error which I am facing is:
+- **Student**: Govind Dixit
+- **Github**: [@GOVINDDIXIT](https://github.com/GOVINDDIXITr) 
+- **Organisation**: [Rocket.Chat](https://rocket.chat/)
 
-> Compilation with Kotlin compile daemon was not successful
-> java.rmi.UnmarshalException: Error unmarshaling return header; nested exception is: java.io.EOFException
+## Project Goal:
+*The project goal is to establish a test infrastructure which supports unit testing, UI testing and Integration testing.
+Unit tests and UI tests will be written for the android project to test the new features and code changes in the project
+before getting merged in the main repository. The goal is to confirm that no new code gets merged unless it passes all the tests
+that will be run at build time i.e. the new code works as designed and does not cause any regression issues by breaking other
+functionality/tests. The test infrastructure will be designed in a way that adding new tests or updating old test will be easy and 
+it will tell the developer what method or function or Which piece of code is causing the error or tests to fail. So It will be easy
+to find the error and the developer can fix that. Proper test automation consists of the generation of test coverage reports as it
+helps in identifying the areas of missing test coverage. So the generation of test reports will be done which will help in finding the codebase which is missing test coverage .*
 
-> Unable to clear jar cache after compilation, maybe daemon is already down: java.rmi.ConnectException: Connection refused to host: 127.0.0.1; nested exception is: 
-> 	java.net.ConnectException: Connection refused (Connection refused)
-> Could not connect to kotlin daemon. Using fallback strategy.
+**GSoC Project link**: https://summerofcode.withgoogle.com/projects/#6439263770509312
 
-> Task :app:compilePlayDebugAndroidTestKotlin FAILED
 
-I tried to search for a fix online and got to know that I am not alone, everyone else who tries the similar task is facing this issue 
-### Official Issue trackers
-- The issue is already reported at official CircleCI issue tracker [here](https://discuss.circleci.com/t/circleci-2-0-android-with-kotlin/17531)
-- For the above post, they have suggested that updating to kotlin 1.2.20 has solved for them but we are already using kotlin 1.3.31 and still facing this issue.
-- A similar issue is already reported at JetBrains issue tracker [here](https://youtrack.jetbrains.com/issue/KT-15562#comment=27-2609199)
-- The same issue is also mentioned at one more place at circleci [here](https://discuss.circleci.com/t/circleci-2-0-android-build-in-android-docker-image-fails-both-on-cloud-and-cli/25288) They are suggesting a memory combination with some code change in gradle.build the changes are added and the combination is also tried but they don't work. 
+## My Contributions:
 
-### StackOverflow
-- [Solution 1](https://stackoverflow.com/questions/44429723/kotlin-compiler-in-android-application-connection-refused-to-host-127-0-0-1) This answer suggests a workaround disable the Gradle daemon for the build, turning off the incremental compilation. I have tried this but it doesn't work.
-- [Solution 2](https://stackoverflow.com/questions/55939204/circleci-error-unmarshaling-return-header-nested-exception-is) This issue is similar to our issue and suggests some memory changes tried this but nothing new happens.
-- Apart from the above-mentioned solutions, I have also tried various others but it does not work. I even asked a question of my own describing our situation [here](https://stackoverflow.com/questions/56568702/circleci-2-0-error-unmarshaling-return-header-nested-exception-is) Someone suggested that he solved this problem on his local machine by increasing the memory.
+## [Rocket.Chat Android](https://github.com/RocketChat/Rocket.Chat.Android)
 
-After trying all the possible solution and even asking the question on StackOverflow and getting a similar reply, I personally lead to a conclusion that we cannot run the UI test with 4 GB on circleci. This can be the reason why there are no or very few open source project which is actually running the espresso UI tests on circleci. Though I am still eager to know from others that if there is any possibility that we can run the UI test within 4 GB limit.
+- Issues: [Link](https://github.com/WideChat/Rocket.Chat.Android/issues?utf8=✓&q=is%3Aissue+author%3AGOVINDDIXIT)
+- Pull Requests: [Link](https://github.com/GOVINDDIXIT/Rocket.Chat.Android/pulls?utf8=✓&q=is%3Aissue+author%3AGOVINDDIXIT)
+- Commits: [Link](https://github.com/GOVINDDIXIT/Rocket.Chat.Android/commits/develop?author=GOVINDDIXIT)
 
-Since the build is not successful online so the coverage reports for the UI tests are also not generated by codecov. So for that, I have created a static site in order to view the reports. It will help in tracking the progress of the project for now. We can switch to codecov reports back once the UI test build become green.  
-Site: [coverage reports](https://govinddixit.github.io/Code-Coverage-Reports/)
+### Blogs:
 
-## 2. How to test private methods
-#### In our presenters we are having three types of methods:
-- Public Coroutines methods 
-- Private methods which are used in coroutines methods
-- Public methods which are not using coroutines
+- [Unified code coverage for both UI and unit tests](https://android.jlelse.eu/unified-code-coverage-reports-for-both-unit-and-ui-tests-e7c954a4e8ac)
+- [How to Unit test private methods in Java and Kotlin](https://medium.com/mindorks/how-to-unit-test-private-methods-in-java-and-kotlin-d3cae49dccd)
 
-We have decided to not to test the coroutines method as the current codebase doesn't support it and require some major refactoring to be done for that.
-I have already created unit tests for the public methods which are not using coroutines.
-So now the only problem left is how to test the private methods which are used in coroutine methods.  
+### Tests Coverage Reports:
+[Coverage Reports](https://govinddixit.github.io/Code-Coverage-Reports/)
 
-#### For this, I have introduced three approaches:
-1. To copy the private methods to the test class and then tests them from there.
-2. To create a new public method for each class which will contain all the private methods of that class and then tests the private methods using it like this.
-```
-    fun enablePrivateMethodsForTesting(currentServer: String, userName: String, token: Token) {
-        setupConnectionInfo(currentServer)
-        saveAccount(userName)
-        saveToken(token)
-    }
-```
+### Scope of Future Developments to the project
+*All the work planned for this GSoC project is done but there is still a scope of future improvements. Currently Coroutine methods
+are not unit tested because of the project limitation (Current Codebase doesn't support Coroutine testing) But at the same time all the coroutine methods are very well tested using UI tests. I have built an infrastructure so that writing new tests and updating old tests in future will be easy.* 
 
-```
-    @Test
-    fun check_account_is_saved(){
-        loginPresenter.enablePrivateMethodsForTesting(currentServer, userName, token)
-        verify(saveAccountInteractor).save(account)
-    }
-
-```
-
-3. To change the access specifier of private methods and make them public.
-
-Each way has its own impact on code coverage. I am looking for the views of the team on it so that we can choose the best way out of it and also any other option if have missed.
- 
