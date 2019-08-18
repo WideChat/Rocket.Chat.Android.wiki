@@ -13,6 +13,7 @@
 5. [Service Accounts Directory feature and subscription method](https://github.com/bhardwajaditya/Rocket.Chat/pull/8)
 4. [Service Accounts Sidenav type](https://github.com/bhardwajaditya/Rocket.Chat/pull/9)
 5. [Service Accounts Notifications](https://github.com/bhardwajaditya/Rocket.Chat/pull/10)
+6. [Service Accounts Broadcast Rate limiter](https://github.com/bhardwajaditya/Rocket.Chat/pull/14)
 
 # Misc: 
 Repo: [bhardwajaditya/Rocket.Chat](https://github.com/bhardwajaditya/Rocket.Chat)
