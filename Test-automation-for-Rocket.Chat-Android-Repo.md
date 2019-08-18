@@ -5,7 +5,7 @@
 - **Student**: Govind Dixit
 - **Github**: [@GOVINDDIXIT](https://github.com/GOVINDDIXITr) 
 - **Organisation**: [Rocket.Chat](https://rocket.chat/)
-- **Mentor**: [Eric Rosenthal](), [James Hepburn]()
+- **Mentor**: [Eric Rosenthal](https://github.com/ear-dev), [James Hepburn](https://github.com/jaytat0)
 
 ## Project Goal:
 *The project goal is to establish a test infrastructure which supports unit testing, UI testing and Integration testing.
