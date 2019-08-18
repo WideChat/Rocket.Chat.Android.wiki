@@ -10,3 +10,6 @@
 * [Datepicker Element using blocks in Android Client](https://www.youtube.com/watch?v=1U18zAyda7w)
 * [Install Bots through App](https://www.youtube.com/watch?v=svc22xGE370&t=27s)
 * [Install Bots through Slash Command](https://www.youtube.com/watch?v=svc22xGE370&t=27s)
+* [Install Bots through Manifest File using Apps](https://www.youtube.com/watch?v=ogkpoeqjFJ0&feature=youtu.be)
+* [Install Single Bot through Manifest File](https://www.youtube.com/watch?v=Xrr2XlsZ3TY&feature=youtu.be)
+
