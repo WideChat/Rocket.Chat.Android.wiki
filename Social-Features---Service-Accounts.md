@@ -17,7 +17,7 @@
 7. [Service account configurable approval process](https://github.com/bhardwajaditya/Rocket.Chat/pull/12)
 8. [Service Accounts bugs fixed](https://github.com/bhardwajaditya/Rocket.Chat/pull/13)
 9. [Service Accounts Broadcast Rate limiter](https://github.com/bhardwajaditya/Rocket.Chat/pull/14)
-
+10. [Service Accounts Tests](https://github.com/bhardwajaditya/Rocket.Chat/pull/15)
 # Misc: 
 Repo: [bhardwajaditya/Rocket.Chat](https://github.com/bhardwajaditya/Rocket.Chat)
 
