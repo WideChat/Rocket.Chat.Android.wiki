@@ -3,7 +3,8 @@
 # GSoC 2019 Final Submission Report
 
 - **Student**: Govind Dixit
-- **Github**: [@GOVINDDIXIT](https://github.com/GOVINDDIXITr) 
+- **Github**: [@GOVINDDIXIT](https://github.com/GOVINDDIXIT) 
+- **LinkedIn:** [Govind Dixit](https://www.linkedin.com/in/govind-dixit-58708413a/)
 - **Organisation**: [Rocket.Chat](https://rocket.chat/)
 - **Mentor**: [Eric Rosenthal](https://github.com/ear-dev), [James Hepburn](https://github.com/jaytat0)
 
