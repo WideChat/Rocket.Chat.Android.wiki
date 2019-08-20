@@ -143,7 +143,7 @@ Example:
 
 There are several Block Elements available where some provide static content and some provide interactive content. These Block elements can be used inside the block types like section and action blocks. The different types of Block elements are 
 * Button
-* Menu
+* Image
 * Overflow
 * DatePicker
 
@@ -204,9 +204,10 @@ A confirm object that defines an optional confirmation dialog after the button i
   </tr>
 </table>
 
-**Menu Element**
+**Image Element**
 
-A select menu, creates a drop down menu with a list of options for a user to choose a static list of options passed in when defining the element.. On choosing an option a response payload goes to the app.
+An element to insert an image - this element can be used in section only. If you want a block with only an image in it, you're looking for the image block.
+
 
 Fields in menu with static_option:
 
@@ -220,52 +221,25 @@ Fields in menu with static_option:
     <td>type 
 
 
-placeholder
+image_url
 
+alt_text
 
-action_id
-
-
-
-options
-
-
-
-initial_option
-
-
-
-Confirm </td>
+</td>
     <td>String
-
-
-Object
 
 
 String
 
 
-
-Object[]
-
-
-
-Object
-
-
-
+String
 Object</td>
-    <td>For a menu element the type would be static_select
+    <td>The type of element. In this case type is always image.
 
-The placeholder text shown on the menu item
+The URL of the image to be displayed.
 
-Id for the action which is unique to every action. This is used to identify the source
-
-An array of option object. Option object contains fields like text, value, url.
-
-Optional Object which is selected when the menu initially loads.
-
-A confirm object that defines an optional confirmation dialog after the button is clicked.</td>
+A plain-text summary of the image. This should not contain any markup.
+</td>
   </tr>
 </table>
 
