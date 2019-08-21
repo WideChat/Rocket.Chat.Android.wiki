@@ -32,6 +32,7 @@ The goal of this project is to enhance Rocket.Chat apps.engine to make RocketCha
 
 ## Rocket.Chat Games Foundation (FRVR Games Support)
 ### Part 1 externalComponent
+Only the main changes are listed below:
 1. [**The Work in Apps.engine Repo**](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/131)
     - [Implement the interface IExternalComponentsExtend](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/131/commits/be51ecad053cbc0e739f021e5db4f10e97374c93)
     - [Implement AppExternalComponentManager](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/131/commits/b7fc06e83c3f65e923b2ca0e18252bd565460934)
@@ -40,23 +41,27 @@ The goal of this project is to enhance Rocket.Chat apps.engine to make RocketCha
     - [Add new rest api apps/games](https://github.com/RocketChat/Rocket.Chat/pull/15111/commits/a48444f3c9e9429877b37538079d80b720f2dc00)
     - [Add gameModal for game's presentaion](https://github.com/RocketChat/Rocket.Chat/pull/15111/commits/9b45211d47d3915a4cf6a21a6ef4cca81d0c5858)
 ### Part 2 AppEmbeddedSDK
+Only the main changes are listed below:
 1. [**The Work in Apps.engine Repo**](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/132)
     - [Add AppEmbeddedSDK](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/132/commits/b9e3eba8ea6fd6523524d881308b4e84aa15bfe9)
 2. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15140)
     - [Add SDK Handler to solve requests from the game](https://github.com/RocketChat/Rocket.Chat/pull/15140)
 ### Part 3 WebHooks
+Only the main changes are listed below:
 1. [**The Work in Apps.engine Repo**](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/132)
     - [Add IWebHooks interface](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/132/commits/111579d64570b82583fdb4a8d85a1929d1795126)
 2. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15140)
     - [Add webhooks handler](https://github.com/RocketChat/Rocket.Chat/pull/15140/commits/364115952b2941f975a180d36fdbbdf64d0cdccf)
     - [Post events to target webhook urls](https://github.com/RocketChat/Rocket.Chat/pull/15140/commits/980c5d2ba62a9f47ba30bed0582d1e19c5e6e27d)
 ### Part 4 Invitations
+Only the main changes are listed below:
 1. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15179)
     - [Add invite friends button](https://github.com/RocketChat/Rocket.Chat/pull/15179/commits/e77894ae1bc3bdc91f6434630c0fb9a94cc6ff05)
     - [Add invite friends modal](https://github.com/RocketChat/Rocket.Chat/pull/15179/commits/caf9fcfe761af8a175a7262c552849836e4a6d44)
     - [Implement Invite Players](https://github.com/RocketChat/Rocket.Chat/pull/15179/commits/0d0161983136c98950a4276ca2f9335e1e0ab961)
 
 ### Part 5 Persistence
+Only the main changes are listed below:
 1. [**The Work in Apps.engine Repo**](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/134)
     - [Add appId to IExternalComponent interface](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/134/commits/832a2545d4e9be5bbcb828b2f9e3986ac91a2068)
 2. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15140)
