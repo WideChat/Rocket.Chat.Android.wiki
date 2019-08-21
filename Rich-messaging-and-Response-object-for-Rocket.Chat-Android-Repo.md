@@ -35,5 +35,5 @@
 * [Implementation of creating users through App.engine](https://github.com/Cool-fire/Rocket.Chat.Apps-engine/pull/2)
 
 ## New Repos
-* [Rocket.Chat App to test the installation through Apps.Engine](https://github.com/Cool-fire/bbot-blocks-testbot)
-* [Repo for Bbot to test the Blocks support in Android client](https://github.com/Cool-fire/RocketChat-Bot-App)
+* [Rocket.Chat App to test the installation through Apps.Engine](https://github.com/Cool-fire/RocketChat-Bot-App) 
+* [Repo for Bbot to test the Blocks support in Android client](https://github.com/Cool-fire/bbot-blocks-testbot)
