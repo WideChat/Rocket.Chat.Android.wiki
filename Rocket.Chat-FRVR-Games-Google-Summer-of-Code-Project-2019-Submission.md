@@ -67,3 +67,6 @@ The main changes are listed below:
 2. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15223)
     - [Apply currentExternalComponent to maintain the opened externalComponent state](https://github.com/RocketChat/Rocket.Chat/pull/15223/commits/ba94ec65a1548d768d7a65c28bd0788f57cdbe13)
     - [Implement server side externalComponent persistence lib](https://github.com/RocketChat/Rocket.Chat/pull/15223/commits/19d1bb11bf5b145d6c69d10bd8eee3dc6a6fe31c)
+    - [Update server side externalComponent persistence](https://github.com/RocketChat/Rocket.Chat/pull/15223/commits/d78a3aa8bdf0a39f5873746fe43dbc9f5c49a04e)
+    - [Add client side externalComponent persistence](https://github.com/RocketChat/Rocket.Chat/pull/15223/commits/e32f637397d5da12ef6e745000fb6329c606a2a3)
+    - [Update AppEmbeddedSDk persistence endpoints](https://github.com/RocketChat/Rocket.Chat/pull/15223/commits/20e124296e25f65f34ed8a6952d97a710f6d9840)
