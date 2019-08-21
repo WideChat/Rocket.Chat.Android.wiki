@@ -19,7 +19,7 @@ The goal of this project is to enhance Rocket.Chat apps.engine to make RocketCha
 2. [\[FRVR\] Rocket.Chat AppEmbeddedSDK & WebHooks](https://s3.amazonaws.com/uploads.use1.cloud.rocket.chat/eoRXMCHBbQCdDnrke/uploads/iXiA6d2H43iemzEJo/WAZSBAxoyXkLv8NPr/CwWCjzabssh85fqFf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAILPK6SHTK5RJZLHQ%2F20190821%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20190821T102422Z&X-Amz-Expires=120&X-Amz-Signature=15c3c1afc9c9089bd6b8305403e7323bcda09f1b02bea52bafd572505152bcc3&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22AppEmbeddedSDK%26WebHooks_demo.mp4%22)
 3. [\[FRVR\] Single Player Mode Basketball in Rocket.Chat](https://s3.amazonaws.com/uploads.use1.cloud.rocket.chat/eoRXMCHBbQCdDnrke/uploads/iXiA6d2H43iemzEJo/WAZSBAxoyXkLv8NPr/bWswWYRZ5wqu4ZEQS?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAILPK6SHTK5RJZLHQ%2F20190821%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20190821T102533Z&X-Amz-Expires=120&X-Amz-Signature=6333184b4e8273e5abb6b9c9a6988e51d6f1ae16564984eb7620cbcd92f6c2bf&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22frvr_basketball_in_RocketChat.mp4%22)
 1. [\[Koji\] Button War Game Demostration](https://drive.google.com/file/d/1HMi9WHxP2KJKMDz-0vtAd-dv7s6ieIxg/view?usp=sharing)
-6. [Live Demo Server](https://frvrexperimental.rocket.chat)
+6. [Live Demo](https://frvrexperimental.rocket.chat)
 
 ## Contributions
 1. [Merged Pull Requests](https://github.com/pulls?q=is:pr+org:RocketChat+author:lolimay+is:merged)
@@ -56,3 +56,7 @@ The goal of this project is to enhance Rocket.Chat apps.engine to make RocketCha
     - [Add invite friends modal](https://github.com/RocketChat/Rocket.Chat/pull/15179/commits/caf9fcfe761af8a175a7262c552849836e4a6d44)
     - [Implement Invite Players](https://github.com/RocketChat/Rocket.Chat/pull/15179/commits/0d0161983136c98950a4276ca2f9335e1e0ab961)
 
+### Part 5 Persistence
+1. [**The Work in Apps.engine Repo**](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/134)
+    - [Add appId to IExternalComponent interface](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/134/commits/832a2545d4e9be5bbcb828b2f9e3986ac91a2068)
+2. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15140)
