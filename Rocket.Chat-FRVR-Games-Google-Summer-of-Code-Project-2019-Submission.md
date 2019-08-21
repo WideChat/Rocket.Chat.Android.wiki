@@ -1,5 +1,6 @@
 # Project : FRVR Games
 ## Student: Shiqi Mei (@lolimay)
+- [LinkedIn](https://www.linkedin.com/in/shiqi-mei-121a26191/)
 - [GitHub](https://github.com/lolimay)
 - [Email](lolimay@lolimay.cn)
 ## Mentors: [Peter Lepeska](https://github.com/bizzbyster), [Douglas Gubert](https://github.com/d-gubert), [Karan Bedi](https://github.com/kb0304)
@@ -54,3 +55,4 @@ The goal of this project is to integrate HTML5 games into Rocket.Chat.
     - [Add invite friends button](https://github.com/RocketChat/Rocket.Chat/pull/15179/commits/e77894ae1bc3bdc91f6434630c0fb9a94cc6ff05)
     - [Add invite friends modal](https://github.com/RocketChat/Rocket.Chat/pull/15179/commits/caf9fcfe761af8a175a7262c552849836e4a6d44)
     - [Implement Invite Players](https://github.com/RocketChat/Rocket.Chat/pull/15179/commits/0d0161983136c98950a4276ca2f9335e1e0ab961)
+
