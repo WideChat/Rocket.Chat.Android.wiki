@@ -6,7 +6,7 @@
 ## Mentors: [Peter Lepeska](https://github.com/bizzbyster), [Douglas Gubert](https://github.com/d-gubert), [Karan Bedi](https://github.com/kb0304)
 ![](https://camo.githubusercontent.com/2be6849d08b5f17f86ff2b91ee7cd138565f8c2d/68747470733a2f2f312e62702e626c6f6773706f742e636f6d2f2d542d6a45634b63334549632f584a5658556c6457454a492f41414141414141414234552f4d716b312d585051304c4575656d413136535855513467626558776a6944464477434c63424741732f73313630302f47536f432532422d253242566572746963616c253242576964652532422d25324247726179253242546578742532422d253242576869746525324242472e706e67)
 
-The goal of this project is to integrate HTML5 games into Rocket.Chat. 
+The goal of this project is to enhance Rocket.Chat apps.engine to make RocketChat support chat-based games.
 
 ## Documents
 1. [Game Center:  Adding Interactive UI Games to Rocket.Chat Apps](https://docs.google.com/document/d/1uZqsbGpVtjyMoT-bF7MfYx5aJtmCzNeleCNb2gwC-Tk/edit#heading=h.e2g8img74vvt)
