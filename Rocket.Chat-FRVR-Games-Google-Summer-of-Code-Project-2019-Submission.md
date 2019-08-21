@@ -64,4 +64,6 @@ The main changes are listed below:
 The main changes are listed below:
 1. [**The Work in Apps.engine Repo**](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/134)
     - [Add appId to IExternalComponent interface](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/134/commits/832a2545d4e9be5bbcb828b2f9e3986ac91a2068)
-2. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15140)
+2. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15223)
+    - [Apply currentExternalComponent to maintain the opened externalComponent state](https://github.com/RocketChat/Rocket.Chat/pull/15223/commits/ba94ec65a1548d768d7a65c28bd0788f57cdbe13)
+    - [Implement server side externalComponent persistence lib](https://github.com/RocketChat/Rocket.Chat/pull/15223/commits/19d1bb11bf5b145d6c69d10bd8eee3dc6a6fe31c)
