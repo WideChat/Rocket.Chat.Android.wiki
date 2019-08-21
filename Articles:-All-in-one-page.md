@@ -1,8 +1,9 @@
-## Progress
+## Important Links
+* Documentation: [Ghost](https://github.com/shubhsherl/Ghost/wiki/Modifications-in-Ghost-codebase), [Rocket.Chat](https://github.com/shubhsherl/Rocket.Chat/wiki/Modifications-in-Rocket.chat-codebase)
 * [Milestone](https://drive.google.com/open?id=1tzt9GXYKPzyUHNdYX2yvi5BDeVhSxcPk)
-* [Original Proposal:Strapi](https://drive.google.com/open?id=1B2HcOEAraCY6kldLhhsmZpwOtFsi3bJL)
 * Mid Term Presentation: [GSoC Demo Presentation](https://docs.google.com/presentation/d/1FcBSMdZ2c_JU7khAvhEtr6H8bDJtG5L0S41j5CUcCeI/edit#slide=id.g5d65c33f22_0_165)
 * Mid Term Presentation Demo Video: [GSoC Demo Video](https://drive.google.com/file/d/1Pt5k8zrXNi1l-aNP-0_hkD2Jcev-ZHDd/view?usp=sharing)
+* [Original Proposal:Strapi](https://drive.google.com/open?id=1B2HcOEAraCY6kldLhhsmZpwOtFsi3bJL)
 
 ## Design Documents
 * [Demo Presentation](https://docs.google.com/presentation/d/1FcBSMdZ2c_JU7khAvhEtr6H8bDJtG5L0S41j5CUcCeI/edit?usp=sharing).
