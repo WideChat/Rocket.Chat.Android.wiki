@@ -45,7 +45,7 @@ The main changes are listed below:
 1. [**The Work in Apps.engine Repo**](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/132)
     - [Add AppEmbeddedSDK](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/132/commits/b9e3eba8ea6fd6523524d881308b4e84aa15bfe9)
 2. [**The Work in Rocket.Chat Repo**](https://github.com/RocketChat/Rocket.Chat/pull/15140)
-    - [Add SDK Handler to solve requests from the game](https://github.com/RocketChat/Rocket.Chat/pull/15140)
+    - [Add SDK Handler to solve requests from the game](https://github.com/RocketChat/Rocket.Chat/pull/15140/commits/5cab7b97c18bdf50b691c550a7c9775b25e1339b)
 ### Part 3 WebHooks
 The main changes are listed below:
 1. [**The Work in Apps.engine Repo**](https://github.com/RocketChat/Rocket.Chat.Apps-engine/pull/132)
