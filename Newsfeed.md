@@ -14,3 +14,4 @@ https://drive.google.com/open?id=1-mU9Rp3oTJQ3s8e06haIWy0Qx5eay-1o
 3. [Relaying of message for Newsfeed #3](https://github.com/fliptrail/Rocket.Chat/pull/3)
 4. [Change Schema to new proposed method #4](https://github.com/fliptrail/Rocket.Chat/pull/4)
 5. [Summarization of messages based on time and original channel #5](https://github.com/fliptrail/Rocket.Chat/pull/5)
+6. [Jump to original message from newsfeed #6](https://github.com/fliptrail/Rocket.Chat/pull/6)
