@@ -18,6 +18,8 @@
 8. [Service Accounts bugs fixed](https://github.com/bhardwajaditya/Rocket.Chat/pull/13)
 9. [Service Accounts Broadcast Rate limiter](https://github.com/bhardwajaditya/Rocket.Chat/pull/14)
 10. [Service Accounts Tests](https://github.com/bhardwajaditya/Rocket.Chat/pull/15)
+11. [Service Accounts creation button location changed](https://github.com/bhardwajaditya/Rocket.Chat/pull/16)
+12. [Service Accounts Transfer](https://github.com/bhardwajaditya/Rocket.Chat/pull/17)
 # Misc: 
 Repo: [bhardwajaditya/Rocket.Chat](https://github.com/bhardwajaditya/Rocket.Chat)
 
