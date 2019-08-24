@@ -27,6 +27,7 @@
 * [SyncDB: with an Outgoing Webhook](https://github.com/shubhsherl/Rocket.Chat/pull/5)
 * [Fetch User with token](https://github.com/shubhsherl/Rocket.Chat/pull/6)
 * [Add msg action and code improvements](https://github.com/shubhsherl/Rocket.Chat/pull/7)
+* [Remove some callbacks](https://github.com/shubhsherl/Rocket.Chat/pull/8)
 
 ### Ghost
 * [Add authentication API](https://github.com/shubhsherl/Ghost/pull/1)
@@ -39,6 +40,7 @@
 * [New Theme](https://github.com/shubhsherl/Ghost/pull/8)
 * [Add tests](https://github.com/shubhsherl/Ghost/pull/9)
 * [Add private posts](https://github.com/shubhsherl/Ghost/pull/10)
+* [FINAL: Use MongoDB from RC](https://github.com/shubhsherl/Ghost/pull/11)
 
 ### Ghost-Admin
 * [Add Settings and User from RC](https://github.com/shubhsherl/Ghost-Admin/pull/1)
@@ -51,6 +53,10 @@
 * [New Theme](https://github.com/shubhsherl/Ghost-Admin/pull/8)
 * [Add tests](https://github.com/shubhsherl/Ghost-Admin/pull/9)
 * [Add private post](https://github.com/shubhsherl/Ghost-Admin/pull/10)
+* [FINAL: Use Mongo directly from RC](https://github.com/shubhsherl/Ghost-Admin/pull/11)
+
+#### Ghost-CLI
+* RC-Ghost-CLI source code: [ghost-cli](https://github.com/shubhsherl/Ghost-CLI)
 
 ### Casper
 Default theme for Ghost(Now secondary theme in our version, maybe deprecated in future).
