@@ -25,7 +25,8 @@ helps in identifying the areas of missing test coverage. So the generation of te
 ## [Rocket.Chat Android](https://github.com/RocketChat/Rocket.Chat.Android)
 
 - Issues: [Link](https://github.com/WideChat/Rocket.Chat.Android/issues?utf8=✓&q=is%3Aissue+author%3AGOVINDDIXIT)
-- Pull Requests: [Link](https://github.com/GOVINDDIXIT/Rocket.Chat.Android/pulls?utf8=✓&q=is%3Aissue+author%3AGOVINDDIXIT)
+- Module Wise Pull Requests: [Link](https://github.com/GOVINDDIXIT/Rocket.Chat.Android/pulls?utf8=✓&q=is%3Aissue+author%3AGOVINDDIXIT)
+- Complete Pull Request: [Link](https://github.com/RocketChat/Rocket.Chat.Android/pull/2465)
 - Commits: [Link](https://github.com/GOVINDDIXIT/Rocket.Chat.Android/commits/develop?author=GOVINDDIXIT)
 
 ### Blogs:
