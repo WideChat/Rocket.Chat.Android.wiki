@@ -17,7 +17,7 @@ The goal of this project is to enhance Rocket.Chat apps.engine to make RocketCha
 1. [\[FRVR\] externalComponent Implementation](https://drive.google.com/file/d/1Pv0WJd71lZIYpcNILb3O6Zwh0vrp8Xrj/view?usp=sharing)
 1. [\[FRVR\] Rocket.Chat Game Invitation](https://drive.google.com/file/d/1Sqm3L4xE7um4BpUR8ikGpmeKixQyamh-/view?usp=sharing)
 2. [\[FRVR\] Rocket.Chat AppEmbeddedSDK & WebHooks](https://s3.amazonaws.com/uploads.use1.cloud.rocket.chat/eoRXMCHBbQCdDnrke/uploads/iXiA6d2H43iemzEJo/WAZSBAxoyXkLv8NPr/CwWCjzabssh85fqFf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAILPK6SHTK5RJZLHQ%2F20190821%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20190821T102422Z&X-Amz-Expires=120&X-Amz-Signature=15c3c1afc9c9089bd6b8305403e7323bcda09f1b02bea52bafd572505152bcc3&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22AppEmbeddedSDK%26WebHooks_demo.mp4%22)
-3. [\[FRVR\] Single Player Mode Basketball in Rocket.Chat]((https://drive.google.com/file/d/13JtE0QIiQy_xVGkqNkYeNd_Uk5fyo58h/view?usp=sharing)
+3. [\[FRVR\] Single Player Mode Basketball in Rocket.Chat](https://drive.google.com/file/d/13JtE0QIiQy_xVGkqNkYeNd_Uk5fyo58h/view?usp=sharing)
 1. [\[Koji\] Button War Game Demostration](https://drive.google.com/file/d/1HMi9WHxP2KJKMDz-0vtAd-dv7s6ieIxg/view?usp=sharing)
 6. [Live Demo](https://frvrexperimental.rocket.chat)
 
